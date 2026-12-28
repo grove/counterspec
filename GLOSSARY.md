@@ -721,6 +721,15 @@ A traceable relationship between predecessor and successor **Gate Conditions**, 
 **Evidence Reuse Assessment**:
 Evidence-based determination of whether earlier **Evidence** remains applicable and sufficient for a successor requirement, considering provenance, scope, premises, conditions, reliability and the actual examination or assessment that produced it. Evidence reuse is distinct from transferring a prior condition assessment or **Validation Result**.
 
+**Policy Transition Record**:
+The auditable record of an authorized **Policy Evolution** between identified predecessor and successor policies, including authority, rationale, material **Assurance Context** changes, **Policy Impact Assessment**, **Condition Correspondence**, evidence reuse, affected decisions and risk acceptances, and additional obligations. It preserves historical policy and assessment identities.
+
+**Policy Transition Plan**:
+An identified plan for the additional examination, investigation, adjudication and reassessment obligations arising from an authorized policy transition. It preserves predecessor review bindings and checkpoints and identifies the successor policy before new examinations intended to meet it.
+
+**Successor Policy Evaluation**:
+A distinct **Validation Gate** evaluation against a newly authorized successor **Validation Policy**, using established applicable prior and additional evidence, with its own **Validation Record**. It preserves predecessor results and does not retrospectively substitute the successor criteria into earlier evaluations.
+
 **Validation Result**:
 A recorded outcome of evaluating a **Validation Gate**, bound to its specification snapshot, policy, scope and supporting assurance package. Pass means all applicable mandatory conditions are established as satisfied; Fail means at least one is demonstrably violated; Unresolved means satisfaction is insufficiently established without an established failing condition. Not evaluated is distinct from Unresolved.
 
