@@ -407,7 +407,7 @@ The logical review role that examines findings, supporting or conflicting eviden
 The presentation of consolidated findings, preserved contributions, evidence, uncertainty, coverage limitations, and outstanding decision needs to the adjudication process.
 
 **Review Completion**:
-A **Review Run** having reached its specified stopping conditions. Completion is distinct from adjudicating its findings and satisfying the specification validation gate.
+A **Review Run** having reached its specified stopping conditions, with its actual coverage and limitations recorded. Completion, a limited or interrupted examination, adjudicating findings, and satisfying the specification validation gate are distinct outcomes.
 
 **Examination Method**:
 A concrete way of challenging a specification, claim, premise, or relationship in pursuit of a **Critic Mandate**, such as searching for counterexamples, competing interpretations, incompatible obligations, or grounding failures.
@@ -429,3 +429,21 @@ The organization of related **Findings**, equivalent claims, shared evidence dep
 
 **Review Package**:
 The auditable collection or references to the **Review Baseline**, **Review Configuration**, plan and actual coverage, original review records, consolidated findings and contributions, evidence, limitations, unresolved factual questions, and decisions for **Adjudication Handoff**.
+
+**Review Round**:
+An identifiable examination or follow-up within a review, undertaken for a stated objective against an applicable **Review Baseline**, with disclosure history and outcomes preserved. Further rounds do not automatically constitute **Independent Initial Examinations**.
+
+**Decision Request**:
+An explicit question necessitating authorized judgment or permission, with affected snapshot, items and findings, relevant evidence and uncertainty, possible alternatives and consequences where known, and the authority required. It is distinct from a **Finding** or a factual investigation.
+
+**Baseline Change**:
+A change to a **Review Baseline**, including material specification, scope, or contextual changes that require an explicitly identified successor baseline and reassessment of affected work. Earlier records are not silently rewritten or carried forward as if conditions were unchanged.
+
+**Stopping Reason**:
+The recorded reason a review examination stops or pauses, such as planned work accounted for, no further justified investigation within the plan, awaiting a human decision, exhausted resource budget, or external limitation. It does not itself establish specification validation.
+
+**Review Checkpoint**:
+A preserved account of review progress sufficient to resume responsibly across sessions, including baseline, plan, completed and sealed examinations, findings, evidence, gaps, pending investigations or decisions, and applicable resource and information boundaries.
+
+**Protocol Invariant**:
+A property required of CounterSpec's own **Adversarial Review Protocol** across applicable executions, irrespective of harness, execution strategy, review rounds, or representation. It is distinct from an invariant of a specification being reviewed.
