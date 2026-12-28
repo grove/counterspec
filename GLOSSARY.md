@@ -265,11 +265,20 @@ The specification material and relationships to which a participant's **Authorsh
 **Authorship Lineage**:
 The traceable continuity of **Authorship** through successive **Specification Snapshots**, preserving attribution to retained semantics independently of changes in wording or item identity and preserving historical contributions that have been replaced.
 
+**Authorship Provenance**:
+Traceable **Evidence** of a participant's substantive semantic contribution, its adoption, contributor identity and relevant **Authorship Scope** and **Authorship Lineage**. Missing provenance is distinct from established non-authorship.
+
+**Authorship Assessment**:
+An evidence-based determination of a participant's **Authorship** for identified specification material in an identified **Specification Snapshot**. Its outcome is Author (authorship established), Non-author (non-authorship sufficiently established), or Unestablished (insufficient evidence to determine authorship eligibility).
+
 **Critic**:
 A review role whose purpose is to identify and substantiate material specification defects and uncertainty rather than independently approve intent or seek agreement or disagreement for its own sake.
 
 **Non-Author Critic**:
 A **Critic** without **Authorship** of the material being independently examined. Non-authorship is distinct from **Context Isolation**, **Model Diversity** and other dimensions of **Adversarial Independence**; it alone does not establish independent examination.
+
+**Non-Author Eligibility**:
+Sufficiently established non-authorship for an identified **Review Scope**, based on an applicable **Authorship Assessment**. It is distinct from satisfying the other conditions of **Adversarial Independence**; an Unestablished authorship assessment does not establish eligibility.
 
 **Critic Mandate**:
 A **Critic**'s designated focus and methodological responsibility within a review, potentially derived from one or more classes in the **Defect Taxonomy**. It is an emphasis, not an exclusive restriction on relevant discoveries.
