@@ -448,8 +448,17 @@ Fact-finding and examination performed by an authorized agent within the **Revie
 **Coverage Record**:
 An account of the actually examined items, defect classes, methods, outcomes, limitations, and completion of an examination. An empty finding list is distinct from an absent, incomplete, or failed examination.
 
+**Examination Attempt**:
+An individually identifiable execution of a **Critic**'s examination against an identified **Review Baseline**.
+
 **Disclosure Boundary**:
-The separation between initially isolated examinations and subsequent collaborative review, after planned initial examinations have been accounted for and available original records preserved.
+The information boundary of an **Examination Attempt** separating initially isolated examination from exposure to peer conclusions. Disclosure and exposure history remain attributable to the attempt and participant; a new **Review Round** does not erase prior exposure.
+
+**Disclosure Cohort**:
+A planned group of initially isolated **Examination Attempts** sharing a **Collective Sealing Barrier**.
+
+**Collective Sealing Barrier**:
+The condition that all planned initial attempts in a **Disclosure Cohort** are accounted for and their available original records preserved before releasing peer conclusions to its critics for collaborative examination.
 
 **Finding Consolidation**:
 The organization of related **Findings**, equivalent claims, shared evidence dependencies, and evidenced causal relationships, preserving original contributions, uncertainty, and dissent without itself deciding disposition or resolution.
@@ -458,7 +467,7 @@ The organization of related **Findings**, equivalent claims, shared evidence dep
 The auditable collection or references to the **Review Baseline**, **Review Configuration**, plan and actual coverage, original review records, consolidated findings and contributions, evidence, limitations, unresolved factual questions, and decisions for **Adjudication Handoff**.
 
 **Review Round**:
-An identifiable examination or follow-up within a review, undertaken for a stated objective against an applicable **Review Baseline**, with disclosure history and outcomes preserved. Further rounds do not automatically constitute **Independent Initial Examinations**.
+An identifiable examination or follow-up within a review, undertaken for a stated objective against an applicable **Review Baseline**, with its plan, disclosure history and outcomes preserved. Further rounds may include fresh isolated **Examination Attempts** after earlier disclosure, but do not automatically constitute **Independent Initial Examinations** or retrospectively change earlier coverage or records.
 
 **Decision Request**:
 An explicit question necessitating authorized judgment or permission, with affected snapshot, items and findings, relevant evidence and uncertainty, possible alternatives and consequences where known, and the authority required. It is distinct from a **Finding** or a factual investigation.
