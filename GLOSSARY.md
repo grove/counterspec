@@ -278,7 +278,7 @@ Structured scrutiny of recorded initial findings, their supporting evidence, pre
 A review information boundary that prevents a **Critic** from receiving peer conclusions or verdicts before its **Independent Initial Examination** is recorded, while preserving access to the shared **Review Baseline** and authorized investigative context. It does not establish independence of models or underlying evidence.
 
 **Sealed Review Record**:
-The preserved original record of a critic's **Independent Initial Examination** before disclosure of peer findings. Post-disclosure confirmations, challenges and revisions remain distinguishable from the initial record; sealing does not require cryptographic storage.
+The preserved original record of a critic's **Independent Initial Examination**, including its available findings and coverage, before disclosure of peer findings. Post-disclosure confirmations, challenges and revisions remain distinguishable from the initial record; sealing does not require cryptographic storage.
 
 **Common Evidence Dependency**:
 An underlying source, premise, shared tool output, or other evidential dependency on which multiple examinations rely. Shared dependencies limit what may be claimed as **Evidence Independence**.
@@ -408,3 +408,24 @@ The presentation of consolidated findings, preserved contributions, evidence, un
 
 **Review Completion**:
 A **Review Run** having reached its specified stopping conditions. Completion is distinct from adjudicating its findings and satisfying the specification validation gate.
+
+**Examination Method**:
+A concrete way of challenging a specification, claim, premise, or relationship in pursuit of a **Critic Mandate**, such as searching for counterexamples, competing interpretations, incompatible obligations, or grounding failures.
+
+**Self-Falsification**:
+A critic's attempt to challenge or refute its own suspected defect through relevant evidence and reasoning before presenting it as substantiated. It is distinct from independent cross-examination.
+
+**Autonomous Investigation**:
+Fact-finding and examination performed by an authorized agent within the **Review Plan**, scope, capabilities, and access boundaries, without silently changing the specification or assuming authority over human intent.
+
+**Coverage Record**:
+An account of the actually examined items, defect classes, methods, outcomes, limitations, and completion of an examination. An empty finding list is distinct from an absent, incomplete, or failed examination.
+
+**Disclosure Boundary**:
+The separation between initially isolated examinations and subsequent collaborative review, after planned initial examinations have been accounted for and available original records preserved.
+
+**Finding Consolidation**:
+The organization of related **Findings**, equivalent claims, shared evidence dependencies, and evidenced causal relationships, preserving original contributions, uncertainty, and dissent without itself deciding disposition or resolution.
+
+**Review Package**:
+The auditable collection or references to the **Review Baseline**, **Review Configuration**, plan and actual coverage, original review records, consolidated findings and contributions, evidence, limitations, unresolved factual questions, and decisions for **Adjudication Handoff**.
