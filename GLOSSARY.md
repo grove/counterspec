@@ -301,8 +301,17 @@ A **Grounding Defect** involving an established failure to satisfy an applicable
 **Unsupported Inference**:
 A **Grounding Defect** in which a purported **Derivation** does not follow from its stated premises or sources.
 
+**Dependency Boundary**:
+The semantic responsibility boundary relative to which relied-upon capabilities, behaviors and constraints are classified as external.
+
+**External Dependency**:
+A relied-upon capability, behavior or constraint supplied outside the applicable **Dependency Boundary**, regardless of ownership.
+
+**Third-party Dependency**:
+An **External Dependency** supplied by an organizationally independent party.
+
 **Invalid External Dependency**:
-A **Grounding Defect** in which a relied-upon external capability or constraint does not apply as assumed under the applicable conditions.
+A **Grounding Defect** in which applicable evidence or examinable reasoning establishes that a relied-upon **External Dependency** does not provide the capability, behavior or constraint assumed by the specification under applicable conditions.
 
 ### Intent alignment defect classes
 
