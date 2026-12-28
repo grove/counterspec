@@ -600,3 +600,27 @@ A passing **Validation Result** bounded by its applicable intended use, scope, p
 
 **Proceed Authorization**:
 An **Authorized Decision** permitting a downstream activity within the decision-maker's mandate, potentially notwithstanding a non-passing **Validation Result**. It does not alter the evidence, gate criteria, or original validation result.
+
+**Gate Condition**:
+An individual criterion of a **Validation Policy** whose applicability and satisfaction are evaluated against the identified **Specification Snapshot**, use, scope and supporting evidence.
+
+**Gate Condition Assessment**:
+The evidence-based assessment of a **Gate Condition** as satisfied, violated, unresolved, or not applicable, with supporting rationale and justified exclusions. Applicable mandatory conditions determine the **Validation Result** without averaging their assessments.
+
+**Non-waivable Condition**:
+A **Gate Condition** that cannot be treated as satisfied through **Risk Acceptance** or **Proceed Authorization**, including foundational integrity requirements and applicable mandatory constraints beyond the decision-maker's **Authority**.
+
+**Blocking Finding**:
+A **Finding** that prevents a passing **Validation Result** under the applicable **Validation Policy**, because it establishes a violation or leaves a mandatory condition unresolved. Blocking is distinct from the finding's **Severity Assessment** or **Finding Disposition**.
+
+**Residual Risk**:
+Risk or material uncertainty remaining after examination, adjudication, correction or mitigation, within an identified scope and intended use. Its acceptance does not establish the truth or resolution of the underlying claim.
+
+**Residual Risk Assessment**:
+An assessment of individual, cumulative and interacting **Residual Risks**, including their applicability, materiality, consequences, permitted acceptance, mitigations, conditions and reassessment triggers.
+
+**Default Validation Policy**:
+CounterSpec's conservative baseline **Validation Policy** for independent adversarial review, requiring sufficient coverage, adjudication and risk-sensitive treatment of findings and uncertainty. Explicitly authorized, versioned policies may adapt the baseline without waiving foundational integrity requirements.
+
+**Validation Coverage Assessment**:
+Evaluation of evidenced **Review Coverage**, examination methods and limitations against the coverage and independence requirements of the applicable **Validation Policy**. A justified focused scope is distinct from inadequate examination of a mandatory scope.
