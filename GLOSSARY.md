@@ -330,7 +330,7 @@ The degree to which applicable, examinable **Evidence** or reasoning substantiat
 The relative urgency or order in which a **Finding** warrants attention, considering its context, consequences and other relevant review or decision needs. It is distinct from **Severity**.
 
 **Finding Disposition**:
-A recorded determination about how a **Finding** is to be handled, distinct from the truth of its claim or whether the underlying concern has been addressed. Administrative closure, deferral, consolidation, and risk acceptance do not by themselves establish correction.
+A recorded determination about how a **Finding** is to be handled, with applicable rationale and authority, distinct from the truth of its claim or whether the underlying concern has been addressed. Administrative closure, deferral, consolidation, and risk acceptance do not by themselves establish correction.
 
 **Finding Resolution**:
 The state or outcome of addressing the underlying concern represented by a **Finding**. Verified resolution identifies the applicable snapshot and supporting evidence; a disposition such as **Risk Acceptance** does not by itself establish that the underlying defect has been corrected.
@@ -458,3 +458,21 @@ Evaluation of a claim's **Evidential State** against applicable evidence, condit
 
 **Delegated Authority**:
 Explicitly granted permission for an agent or role to make particular determinations or apply previously authorized decisions within defined boundaries. It does not confer authority over unstated intent, new trade-offs, unsupported factual claims, or risk acceptance beyond that mandate.
+
+**Adjudication Rationale**:
+The traceable justification for an evidential judgment or **Finding Disposition**, identifying applicable conditions, supporting or opposing evidence, reasoning, uncertainty, and required decision authority as relevant.
+
+**Evidence Reconciliation**:
+Investigation of an **Evidence Conflict** to establish whether apparently incompatible evidence addresses the same claim under the same applicable conditions. Conflicts that cannot be justified as reconciled remain visible.
+
+**Decision Record**:
+An auditable record of an **Authorized Decision**, identifying the question, affected snapshot, scope, items and findings, evidence and uncertainty, alternatives where relevant, decision, rationale, decision-maker, authority, date, conditions and reconsideration triggers.
+
+**Proposed Specification Revision**:
+A suggested change to a **Specification** intended to address a finding or express a decision. It is distinct from authorization to make that change and from verified **Finding Resolution**.
+
+**Authorized Specification Revision**:
+A revision made or approved within applicable **Authority** or **Delegated Authority**, resulting in an identifiable successor **Specification Snapshot**. Authorization does not by itself establish that the associated findings are resolved.
+
+**Risk Acceptance Record**:
+A **Decision Record** documenting a **Risk Acceptance**, including affected findings and scope, evidential state and severity, accepting authority, rationale, conditions or mitigations, residual uncertainty and reassessment triggers.
