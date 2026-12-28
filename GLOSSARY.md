@@ -313,6 +313,15 @@ Positive **Evidence** concerning the establishment and actual operation of an ap
 **Isolation Evidence Threshold**:
 The minimum evidential requirements for establishing **Context Isolation** under the applicable protocol, **Execution Mode** and **Validation Policy**. The underlying obligation is mode-neutral; its evidential realization may differ by execution mode and may be strengthened by an applicable authorized policy without waiving foundational integrity.
 
+**Isolation Evidence Profile**:
+The mode-specific evidential realization of the common **Isolation Evidence Threshold**, covering participant, attempt, cohort and baseline identity, actual supplied context and authorized access, relevant information-transfer controls and their observed operation, original-record preservation and disclosure ordering, and material limitations. Different modes may provide equivalent evidence without identical representations.
+
+**Custody Attestation**:
+An attributable account by a custodian who directly observed or performed information handling, supported by relevant examinable handoff, context, access, preservation and disclosure evidence. It is distinct from an unsupported assertion of isolation.
+
+**Isolation Execution Trace**:
+A record of actual execution events and operation of controls relevant to establishing **Context Isolation**, including applicable context, access, input/output custody, session or controller activity, sealing, disclosure and failure events. A description of intended configuration alone is not a trace of actual execution.
+
 **Isolation Assessment**:
 An evidence-based assessment of **Context Isolation** for an identified **Examination Attempt** or **Disclosure Cohort**, evaluating applicable **Isolation Evidence** against the relevant **Isolation Evidence Threshold** and distinguishing established satisfaction, demonstrated violation and insufficient establishment.
 
