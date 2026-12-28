@@ -836,6 +836,15 @@ A **Held-Out Evaluation Corpus** reserved for current or planned controlled eval
 **Evaluation Storage Boundary**:
 The enforced separation between publishable evaluation assets, protected benchmark material and restricted **Reference Assessments**.
 
+**Evaluation Custodian**:
+The logical role responsible for authorized custody, access control and disclosure of protected evaluation material.
+
+**Controlled Case Disclosure**:
+Authorized release of benchmark subject material to an evaluated configuration under established experimental exposure conditions.
+
+**Answer Isolation Evidence**:
+Evidence supporting the claim that reference answers remained inaccessible to evaluated reviewers during the applicable evaluation.
+
 **Public Evaluation Asset**:
 Evaluation material authorized for publication without compromising active held-out evaluation integrity.
 
@@ -847,6 +856,9 @@ Assessment of defect claims without disclosure of their producing experimental c
 
 **Experiment Manifest**:
 A documented description of benchmark and reference versions, experimental configurations, resources, execution, evaluation procedures and outcomes sufficient to examine or repeat an experiment under specified conditions.
+
+**Protected Evaluation Manifest**:
+A restricted manifest binding exact evaluation assets, versions, partitions and custody information without prematurely exposing protected material.
 
 **Evaluation Acceptance Criterion**:
 A predefined criterion for judging whether experimental evidence supports a practically meaningful improvement, equivalence, inferiority, or an inconclusive result, considering quality, costs, false claims, protocol conformance and uncertainty. It is established before held-out evaluation and is distinct from validating an individual specification.
