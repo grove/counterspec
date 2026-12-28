@@ -439,6 +439,12 @@ The logical review role that examines findings, supporting or conflicting eviden
 **Assessment Independence**:
 The independence of an evidential or validation assessment from conflicting contributions and responsibilities, including **Authorship** of the material being assessed. Disclosure of a conflict or **Role Overlap** alone does not establish independence.
 
+**Author-Associated Assessment**:
+An assessment in which a **Specification Author** evaluates material within their **Authorship Scope**. It may contribute useful evidence and reasoning but is not itself an independent assessment of that material.
+
+**Independent Assessment Review**:
+Substantive scrutiny of an assessment, its evidence and reasoning by a participant with **Non-Author Eligibility** for the assessed scope and applicable **Assessment Independence**. It independently assesses the merits rather than merely endorsing the conclusion.
+
 **Role Overlap**:
 Participation by the same actor in multiple logical roles within an assurance workflow. It is distinct from decision authority and does not by itself establish or invalidate independence.
 
@@ -489,6 +495,9 @@ An auditable record of **Disclosure Cohort** membership, planned and actual **Ex
 
 **Finding Consolidation**:
 The organization of related **Findings**, equivalent claims, shared evidence dependencies, and evidenced causal relationships, preserving original contributions, uncertainty, and dissent without itself deciding disposition or resolution.
+
+**Finding Consolidator**:
+The logical role responsible for **Finding Consolidation**, preserving original claims, evidence, independently adjudicable concerns, contributions, and dissent. It is distinct from **Evidential Adjudication** and does not itself establish dismissal or corrective resolution.
 
 **Review Package**:
 The auditable collection or references to the **Review Baseline**, **Review Configuration**, plan and actual coverage, original review records, consolidated findings and contributions, evidence, limitations, unresolved factual questions, and decisions for **Adjudication Handoff**.
