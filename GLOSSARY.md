@@ -904,6 +904,12 @@ Evaluation of evidenced **Review Coverage**, examination methods and limitations
 **Minimum Coverage Floor**:
 The minimum applicable substantive examination coverage required by the applicable **Validation Policy**.
 
+**Coverage Reconciliation**:
+The traceable comparison of applicable review obligations against established **Substantive Examinations**, reusable evidence, exclusions and outstanding gaps.
+
+**Coverage Adequacy**:
+Established satisfaction of applicable coverage requirements for an identified **Assurance Context** and **Review Scope**. It does not establish detection completeness.
+
 **Validation Record**:
 The auditable record of a **Validation Gate** evaluation, binding its **Validation Result** to the identified specification snapshot, policy version, intended use, scope, condition assessments, evidence, review and adjudication packages, limitations, residual risks, evaluator, timing and revalidation triggers.
 
