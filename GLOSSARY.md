@@ -757,8 +757,17 @@ The recorded reason a review examination stops or pauses, such as planned work a
 **Pre-adjudication Decision Request**:
 A **Decision Request** requiring authorized human determination before applicable adjudication, routed without bypassing disclosure or authority boundaries.
 
+**Escalation Routing**:
+Controlled transfer of a **Decision Request** to an applicable authorized recipient, limited by authority, access permissions and disclosure boundaries.
+
+**Decision Escalation Record**:
+A traceable account of a **Decision Request**, routing, applicable authority, permitted context, response, disclosure events and resulting review actions.
+
 **Review Blocker**:
 An unresolved condition preventing authorized or meaningful continuation of affected review work.
+
+**Review Resumption Assessment**:
+Examination of whether paused review work may continue under its existing baseline, attempt identity, authority, context continuity and independence conditions, or requires reassessment or a new attempt.
 
 **Review Checkpoint**:
 A preserved account of review progress sufficient to resume responsibly across sessions, including baseline, plan, completed and sealed examinations, findings, evidence, gaps, pending investigations or decisions, and applicable resource and information boundaries.
