@@ -376,3 +376,35 @@ The preserved record of material changes to a **Finding**, including prior asses
 
 **Finding Decision Link**:
 A traceable relationship between a **Finding** and one or more questions or decisions concerning its resolution. Several findings may inform one decision, and closing a decision ticket does not itself establish **Finding Resolution**.
+
+## Adversarial protocol
+
+**Review Run**:
+An identifiable execution of CounterSpec's **Adversarial Review Protocol** against a particular **Review Baseline** and **Review Configuration**. It is distinct from subsequent runs or reassessments against other baselines.
+
+**Adversarial Review Protocol**:
+The ordered logical review phases from **Review Intake** and planning through independent examination, preservation of initial records, cross-examination, consolidation, and handoff for adjudication. Its information and responsibility boundaries are independent of a particular orchestration implementation.
+
+**Review Intake**:
+Establishment of the **Review Baseline** and known sources, authority, authorized investigation capabilities, scope, limitations, and unresolved questions needed for meaningful review.
+
+**Review Plan**:
+The intended examination of a **Review Baseline**, identifying **Critic Mandates**, targeted defect coverage, available methods, investigation boundaries, and resource budgets. Intended coverage is distinct from observed **Review Coverage**.
+
+**Review Coverage**:
+The examination actually performed against a **Review Scope**, including the items, defect classes, methods, and limitations relevant to the review's claims of assurance. Planned or attempted coverage does not imply complete or successful detection.
+
+**Review Coordinator**:
+The logical role responsible for review protocol integrity, shared baseline, critic assignment, preservation of original records, information boundaries, and disclosure of limitations. Coordination does not confer authority over specification intent or correctness.
+
+**Investigator**:
+The logical review role that gathers and examines authorized **Evidence** or factual premises relevant to a review. It does not independently settle choices of intent or priorities.
+
+**Adjudicator**:
+The logical review role that examines findings, supporting or conflicting evidence, and competing arguments to facilitate their disposition within applicable authority. It does not assume human authority over intent or risk.
+
+**Adjudication Handoff**:
+The presentation of consolidated findings, preserved contributions, evidence, uncertainty, coverage limitations, and outstanding decision needs to the adjudication process.
+
+**Review Completion**:
+A **Review Run** having reached its specified stopping conditions. Completion is distinct from adjudicating its findings and satisfying the specification validation gate.
