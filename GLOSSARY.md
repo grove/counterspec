@@ -431,6 +431,9 @@ A **Successor Finding** representing a concern that was previously addressed and
 **Revalidation**:
 Examination of a finding's applicability or resolution against an explicitly identified **Specification Snapshot**, using applicable evidence and relevant conditions, including affected dependencies and potential regressions where relevant. Earlier acceptance or resolution does not automatically transfer to changed semantics.
 
+**Compositional Revalidation**:
+Establishing assurance for a successor **Specification Snapshot** through established applicable predecessor evidence, additional examination of changed and impacted material, finding **Revalidation**, and a successor-specific **Gate Revalidation** or gate evaluation, rather than automatically repeating the entire review. The composite assurance package must establish all applicable scope and policy requirements; a focused review alone does not establish whole-specification assurance.
+
 **Finding History**:
 The preserved record of material changes to a **Finding**, including prior assessments and dispositions, actors, timing, rationale, evidence, and authority where applicable. Corrections and later contributions do not silently overwrite the original record.
 
@@ -546,6 +549,15 @@ An explicit question necessitating authorized judgment or permission, with affec
 
 **Baseline Change**:
 A change to a **Review Baseline**, including material specification, scope, or contextual changes that require an explicitly identified successor baseline and reassessment of affected work. Earlier records are not silently rewritten or carried forward as if conditions were unchanged.
+
+**Change Impact Assessment**:
+Assessment of semantic changes between identified **Specification Snapshots** and their effects on specification material, relationships, decisions, premises, dependencies, invariants, evidence and potential regressions. It is distinct from merely identifying textual differences.
+
+**Impacted Scope**:
+Specification material and relationships whose examination, evidence applicability or assurance may be affected by a change, including unchanged material affected through dependencies and new or removed material.
+
+**Delta Review**:
+Fresh examination of changed and **Impacted Scope** against an identified successor **Review Baseline**. It is distinct from verification of a claimed correction to an existing finding and does not by itself establish assurance of unexamined scope.
 
 **Stopping Reason**:
 The recorded reason a review examination stops or pauses, such as planned work accounted for, no further justified investigation within the plan, awaiting a human decision, exhausted resource budget, or external limitation. It does not itself establish specification validation.
