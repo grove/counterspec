@@ -1079,6 +1079,9 @@ The designated portable representation of a logical artifact category, independe
 **Artifact Representation Inventory**:
 A traceable mapping of logical artifact categories to their **Canonical Target Representations**, embedding relationships or authoritative external references.
 
+**Representation Coverage**:
+Accounting for required logical artifact categories through designated target representations, structured embedding or authoritative references.
+
 **Artifact Payload**:
 The original content of an artifact, distinguishable from structured metadata and provenance records describing it.
 
@@ -1090,6 +1093,9 @@ A structured record identifying a collection of artifacts, their versions, membe
 
 **Artifact Reference**:
 A traceable link to an identifiable artifact or source, preserving the relevant version, provenance and relationship.
+
+**Artifact Reference Integrity**:
+Preservation of identifiable artifact references, relevant versions, provenance, relationships and applicable access boundaries during interchange.
 
 **Artifact Schema**:
 A versioned structural contract for representing a type of structured **Portable Artifact**, including its required fields and relationships. Structural conformance does not establish the truth, authority or epistemic adequacy of its contents.
@@ -1117,6 +1123,9 @@ An identified description of a CounterSpec release's applicable component versio
 
 **Artifact Compatibility**:
 The ability to exchange or interpret versions of a **Portable Artifact** without losing required meaning, identity, provenance or relationships. Versions requiring conversion or reassessment are distinguishable from directly compatible versions.
+
+**Artifact Migration Record**:
+A traceable account of an artifact conversion, including source and destination versions, preservation of meaning and any limitations or reassessment requirements.
 
 **Adapter Conformance**:
 An evidence-based assessment of a **Harness Adapter** against its applicable **Harness Adapter Contract** and supported environment versions, including static, interoperability, protocol and failure-path obligations. It does not establish conformance of every review execution or comparative review effectiveness.
