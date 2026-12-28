@@ -54,6 +54,9 @@ _Avoid_: Implementation requirement (when referring to the underlying rule)
 A **Specification Item** expressing a proposition about the relevant context or system on which the **Specification** relies, whose truth must not be presumed solely because it appears in the specification.
 _Avoid_: Verified fact (unless independently established)
 
+**Unestablished Premise**:
+A relied-upon proposition whose truth or falsity has not been established by applicable **Evidence** or reasoning.
+
 **Unknown**:
 A **Specification Item** expressing an unresolved question or uncertainty relevant to the **Specification** that may require investigation or a human decision.
 _Avoid_: Assumption (when no proposition has been adopted)
@@ -204,6 +207,9 @@ _Avoid_: Unverified assumption (when falsity is not established)
 
 **Grounding Obligation**:
 An applicable requirement concerning the justification, provenance or verification of a specification claim.
+
+**Grounding Assessment**:
+Evidence-based assessment of an applicable **Grounding Obligation** and its satisfaction, distinguishing established violation from insufficiently established satisfaction.
 
 **Grounding Gap**:
 A **Grounding Defect** involving an established failure to satisfy an applicable **Grounding Obligation**. A gap does not establish that the underlying claim is false; an unverified premise alone does not establish an obligation violation.
@@ -454,6 +460,9 @@ The preserved record of material changes to a **Finding**, including prior asses
 
 **Finding Decision Link**:
 A traceable relationship between a **Finding** and one or more questions or decisions concerning its resolution. Several findings may inform one decision, and closing a decision ticket does not itself establish **Finding Resolution**.
+
+**Finding–Condition Link**:
+A traceable relationship identifying how a **Finding** informs the assessment of a specific **Gate Condition**.
 
 ## Adversarial protocol
 
