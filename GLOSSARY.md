@@ -257,7 +257,13 @@ The shared, versioned review contract identifying a **Specification Snapshot**, 
 A human or agent participant that materially shapes the semantic content of a **Specification**. Attribution concerns the actual contributor and relevant session continuity, not merely a shared underlying AI model, formal ownership, **Authority**, or the person committing the text.
 
 **Authorship**:
-The relationship between a **Specification Author** and the material in a **Specification** to which that participant made a substantive semantic contribution. Approval, coordination or shared model identity alone does not establish authorship.
+The relationship between a **Specification Author** and the material in a **Specification** to which that participant made a substantive semantic contribution. Approval, coordination or shared model identity alone does not establish authorship. Discovering a defect, making an unadopted proposal or mechanically applying an established decision does not alone establish authorship; a substantive adopted semantic contribution does.
+
+**Authorship Scope**:
+The specification material and relationships to which a participant's **Authorship** applies, including relationships whose examination requires assessing that participant's substantive contribution.
+
+**Authorship Lineage**:
+The traceable continuity of **Authorship** through successive **Specification Snapshots**, preserving attribution to retained semantics independently of changes in wording or item identity and preserving historical contributions that have been replaced.
 
 **Critic**:
 A review role whose purpose is to identify and substantiate material specification defects and uncertainty rather than independently approve intent or seek agreement or disagreement for its own sake.
@@ -273,6 +279,9 @@ A **Critic**'s initial examination of the **Review Baseline** without exposure t
 
 **Self-Review**:
 Examination performed by a **Specification Author** of the material under review. It can contribute useful feedback but does not count as independent criticism of the author's own work.
+
+**Mixed-Scope Examination**:
+An examination containing both **Self-Review** of authored material and non-author examination of other material. Its respective scopes are distinguishable; partial non-author examination is not fully independent examination of the entire scope.
 
 **Methodological Diversity**:
 The use of different investigative and reasoning techniques or **Critic Mandates** to examine the same **Review Baseline**, distinct from differences in agent or model identity.
