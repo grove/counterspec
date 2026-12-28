@@ -440,6 +440,9 @@ A participant responsible for assessing a finding's applicability or verified re
 **Compositional Revalidation**:
 Establishing assurance for a successor **Specification Snapshot** through established applicable predecessor evidence, additional examination of changed and impacted material, finding **Revalidation**, and a successor-specific **Gate Revalidation** or gate evaluation, rather than automatically repeating the entire review. The composite assurance package must establish all applicable scope and policy requirements; a focused review alone does not establish whole-specification assurance.
 
+**Composite Coverage Record**:
+Traceable accounting of all applicable successor review obligations through established applicable predecessor evidence, fresh examination, **Correction Verification** where relevant, and justified non-applicability. Coverage gaps require additional examination rather than unsupported assurance.
+
 **Finding History**:
 The preserved record of material changes to a **Finding**, including prior assessments and dispositions, actors, timing, rationale, evidence, and authority where applicable. Corrections and later contributions do not silently overwrite the original record.
 
@@ -559,6 +562,9 @@ A change to a **Review Baseline**, including material specification, scope, or c
 **Change Impact Assessment**:
 Assessment of semantic changes between identified **Specification Snapshots** and their effects on specification material, relationships, decisions, premises, dependencies, invariants, evidence and potential regressions. It is distinct from merely identifying textual differences.
 
+**Editorial Immateriality Assessment**:
+Assessment establishing that a revision does not materially change specification semantics or assurance conditions, including relevant qualifiers, references, relationships and dependencies. A claim of editorial immateriality requires substantive eligible non-author assessment; unestablished immateriality is not an exemption from impact assessment or applicable review.
+
 **Impacted Scope**:
 Specification material and relationships whose examination, evidence applicability or assurance may be affected by a change, including unchanged material affected through dependencies and new or removed material.
 
@@ -567,6 +573,9 @@ Fresh examination of changed and **Impacted Scope** against an identified succes
 
 **Delta Review Cohort**:
 A **Disclosure Cohort** undertaking fresh independent examination of changed and **Impacted Scope** against a successor **Review Baseline**, under the applicable independence, context isolation and disclosure requirements.
+
+**Revalidation Plan**:
+A snapshot-specific plan identifying predecessor and successor snapshots, applicable authorized **Validation Policy**, **Impacted Scope**, proposed evidence reuse, additional examination, **Correction Verification**, coverage reconciliation and successor gate evaluation responsibilities. Further material revisions require renewed impact assessment and applicable replanning.
 
 **Stopping Reason**:
 The recorded reason a review examination stops or pauses, such as planned work accounted for, no further justified investigation within the plan, awaiting a human decision, exhausted resource budget, or external limitation. It does not itself establish specification validation.
