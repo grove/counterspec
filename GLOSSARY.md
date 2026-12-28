@@ -671,3 +671,18 @@ Semantic assessment of whether a **Decision Need** corresponds to an existing de
 
 **Decision Return**:
 The handoff of an external decision workflow's resolution to CounterSpec's adjudication process, with its provenance, authority, applicable scope, rationale, conditions and links to the originating **Decision Referral** or **Decision Need**. Receipt or ticket closure alone establishes neither an applicable **Authorized Decision** nor verified **Finding Resolution**.
+
+**Decision Workflow Contract**:
+The portable semantic contract of a **Decision Workflow Integration** for discovering, matching, referring, linking, returning and reconciling decision-related artifacts without requiring a particular tracker, agent harness or representation.
+
+**Integration Authority Mode**:
+The permitted operational scope of a **Decision Workflow Integration**, expressed as read-only, proposal, or authorized write access. Operational permission does not itself confer authority to substantively resolve a decision.
+
+**Integration Reconciliation**:
+The assessment of linked artifacts and their observed revisions to identify discrepancies, stale or missing references, duplicate referrals, conflicting changes and outstanding integration obligations. It does not equate external workflow state with **Finding Resolution** or **Validation Result**.
+
+**Integration Limitation**:
+A restriction, failure or unresolved discrepancy of a **Decision Workflow Integration** that affects its ability to exchange or establish relevant information, access, provenance or authorized changes. It is disclosed and assessed for its effect on adjudication and validation rather than assumed to be resolved.
+
+**Integration Invariant**:
+A required property of applicable decision workflow integrations protecting independence, canonical ownership, authority, traceability, identity, lifecycle distinctions, scope and integrity.
