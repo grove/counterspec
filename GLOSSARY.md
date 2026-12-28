@@ -768,3 +768,21 @@ An examination of whether a claimed property meaningfully exercises its intended
 
 **Logical Implication**:
 A logical relationship in which a conclusion holds whenever its identified premises hold under the applicable interpretation and scope. Establishing the implication does not independently establish the truth or authorization of those premises.
+
+**Formal Analysis Result**:
+The recorded logical outcome of an identified **Formal Analysis**, distinguishing established or refuted properties, satisfiable or unsatisfiable constraints, explicitly bounded conclusions and inconclusive analysis according to the question examined. An unperformed analysis is distinct from an inconclusive result, and a bounded result does not establish an unrestricted guarantee without justified completeness.
+
+**Model Fidelity Assessment**:
+Assessment of how a **Formal Representation** corresponds to the relevant semantics of its **Specification Snapshot**, including traceability, selected interpretations, preserved qualifiers and conditions, introduced premises and excluded behaviors. Correct analysis of a representation does not itself establish its fidelity.
+
+**Formal Abstraction**:
+A deliberate representation of selected behaviors or relationships within a **Formalization Scope**, omitting or simplifying some details. Its exact, overapproximating, underapproximating or unestablished relationship to the represented semantics and applicable property-preservation conditions bound transferable conclusions.
+
+**Model Counterexample**:
+An admissible case or behavior within a **Formal Representation** that violates an examined property under its stated premises. It is distinct from an established **Counterexample** to the underlying specification or a substantiated defect claim.
+
+**Counterexample Applicability Assessment**:
+Assessment of whether a **Model Counterexample** corresponds to an applicable specification scenario, preserving the relevant premises, modeled behavior, traceability, property, evidence and material consequences. It distinguishes applicable challenges from abstraction artifacts and concerns whose applicability remains unestablished.
+
+**Formal Analysis Record**:
+The auditable record of a **Formal Analysis**, identifying the specification snapshot, representation/version, formalization scope, property, premises, fidelity assessment, abstraction, bounds, method and configuration, result, available proof or witness evidence, limitations, dependencies and reassessment triggers. It supplies traceable evidence to the existing **Evidence Record** model rather than replacing it.
