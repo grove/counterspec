@@ -143,3 +143,5 @@
 | D31 | L25 | Surgically redacted inline historical provenance tokens preserving normative text |
 | D31 | L34 | Surgically redacted inline historical provenance tokens preserving normative text |
 | D31 | L36 | Minimized **Status:**/**Boundary:** historical provenance note |
+
+> **Post-QC01 RV0 Addendum (applied prior to commit `552b161ee17a329c9c42ae33fc5442ab42476e01`):** After QC01's intake assessment (`QC01-INTAKE-ASSESSMENT.md`), `D14`–`D31` `L7` entries above were updated to retain normative `**Decision scope relations:**` (including `D20`'s *"refines D04 (Grounding Gap only, no new defect class)"*) while stripping historical CF/DN/adjudication prefixes, and the additional residual tokens flagged by QC01 (`INV-02`, `959fbdc9`, `Run 001 / Adjudication 001`, bare `CF`, `VP-G04`, `114/52/166`, `A2`, `Part 1` hint) were scrubbed to `0 hits` on the broadened leakage scan in §3.

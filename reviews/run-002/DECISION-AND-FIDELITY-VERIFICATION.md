@@ -48,7 +48,7 @@ All 12 resolution comment bodies (`#2`–`#13`) were verified zero-drift at RV0 
   2. `CHANGE-REGISTER.md` `CR-42` item 5 states `"ONLY the 4 targeted glossary updates"` while enumerating `5`–`6` updated concepts + `1` added (`CHANGE-IMPACT-ASSESSMENT.md` states `"+1 new, 5 updated vs D31"`).
   3. `ADJUDICATION-REGISTER.md` `CF29` Summary Table L56 records A2 `uphold` / `Low (dissent preserved: Med)`, while body text L314–317 retains stale A1 text (`V03`, verified `V02-XC01`).
 - **`21/21` Fidelity Proposals (`CR-19`–`CR-39`):** Detailed row-by-row verification in [V03-provisional.md](verification/V03-provisional.md) §3.2:
-  - **Cleanly applied (`10/21`):** `CR-20`, `CR-25` *(minor glossary parenthetical)*, `CR-27` *(raw SHA timestamps un-reverified)*, `CR-30` *(P1 link)*, `CR-31`, `CR-32`, `CR-33`, `CR-35`, `CR-36`, `CR-37`, `CR-38`, `CR-39` — note: **12** rows cleanly applied (`12` of `21`: `CR-20`, `25`, `27`, `30`, `31`, `32`, `33`, `35`, `36`, `37`, `38`, `39`), **`9` partial/regressed** (`CR-19`, `21`, `22`, `23`, `24`, `26`, `28`, `29`, `34`).
+  - **Cleanly applied (`12/21`):** `CR-20`, `CR-25` *(minor glossary parenthetical)*, `CR-27` *(raw SHA timestamps un-reverified)*, `CR-30` *(P1 link)*, `CR-31`, `CR-32`, `CR-33`, `CR-35`, `CR-36`, `CR-37`, `CR-38`, `CR-39`; **`9/21` partial/regressed** (`CR-19`, `21`, `22`, `23`, `24`, `26`, `28`, `29`, `34`).
 
 ---
 
