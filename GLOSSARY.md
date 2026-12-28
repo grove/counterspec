@@ -136,6 +136,9 @@ An **Authorized Decision** accepting specified residual risk or uncertainty with
 **Risk Acceptance Eligibility**:
 Whether the applicable **Validation Policy** permits acceptance of an identified residual risk under its established severity, conditions and applicable constraints.
 
+**Risk Acceptance Applicability**:
+Established validity of a **Risk Acceptance** for the current snapshot, **Assurance Context**, policy, authority, conditions and residual risk.
+
 **Critical Risk Acceptance**:
 An explicitly authorized **Risk Acceptance** of Critical residual risk under an applicable **Adapted Validation Policy**, subject to heightened evidential, authority and assurance requirements.
 
@@ -897,6 +900,9 @@ Assessment of a **Finding**'s applicability, evidential support, severity, resol
 
 **Validation Blocking Matrix**:
 The explicit decision rules mapping finding and risk assessment inputs to condition-level outcomes under the applicable **Validation Policy**.
+
+**Risk Eligibility Record**:
+A traceable account of individual and cumulative risk assessments, applicable decision rules, acceptance determinations and resulting condition assessments.
 
 **Blocking Uncertainty**:
 **Material Uncertainty** that prevents establishing satisfaction of an applicable mandatory **Gate Condition**.
