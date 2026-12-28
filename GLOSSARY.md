@@ -47,6 +47,15 @@ _Avoid_: Goal, preference (when an obligation is intended)
 **Requirement Modality**:
 The normative force of an obligation, prohibition, recommendation or permission expressed by a specification provision.
 
+**Applicability Qualifier**:
+A condition or restriction governing the circumstances in which a **Normative Provision** applies.
+
+**Normative Exception**:
+An authorized, explicitly bounded departure from an otherwise applicable **Normative Provision**.
+
+**Modality Conflict**:
+An incompatibility or ambiguity concerning the normative force of potentially applicable specification provisions.
+
 **Invariant**:
 A **Requirement** expressing a property that must always hold within its applicable scope.
 _Avoid_: Requirement (when the always-holds distinction matters)
