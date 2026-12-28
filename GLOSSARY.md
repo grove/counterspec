@@ -16,6 +16,12 @@ _Avoid_: Current spec (when referring to a reviewed version)
 The explicitly bounded portion of a **Specification Snapshot** being examined. Review coverage is limited to this scope; **Review Context** is distinct.
 _Avoid_: Whole-spec review (when only a subset is examined)
 
+**Review Unit**:
+An identifiable semantic item, relationship or examination obligation within a **Review Scope**.
+
+**Review Scope Inventory**:
+A traceable enumeration of the **Review Units** and cross-cutting examination obligations within an identified **Review Scope**.
+
 **Review Context**:
 Material relevant to examining a **Review Scope** but not itself within that scope. It can supply evidence or reveal cross-boundary defects without becoming covered by the review.
 _Avoid_: Review Scope (when referring to supporting material)
@@ -882,6 +888,9 @@ An explicitly authorized, versioned **Validation Policy** that modifies default 
 
 **Validation Coverage Assessment**:
 Evaluation of evidenced **Review Coverage**, examination methods and limitations against the coverage and independence requirements of the applicable **Validation Policy**. A justified focused scope is distinct from inadequate examination of a mandatory scope.
+
+**Minimum Coverage Floor**:
+The minimum applicable substantive examination coverage required by the applicable **Validation Policy**.
 
 **Validation Record**:
 The auditable record of a **Validation Gate** evaluation, binding its **Validation Result** to the identified specification snapshot, policy version, intended use, scope, condition assessments, evidence, review and adjudication packages, limitations, residual risks, evaluator, timing and revalidation triggers.
