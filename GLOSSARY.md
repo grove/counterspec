@@ -712,3 +712,18 @@ A versioned structural contract for representing a type of structured **Portable
 
 **Execution Mode**:
 The way the CounterSpec protocol is coordinated, such as human-mediated manual execution, native agent-harness coordination or external automated execution. Applicable protocol and independence requirements remain in force regardless of mode.
+
+**Harness Adapter Contract**:
+The portable logical obligations for loading and binding core instructions, establishing context boundaries, executing assigned roles within authority and budgets, preserving and disclosing original records, transferring artifacts and checkpoints, and reporting limitations. A **Harness Adapter** realizes these obligations without changing their semantics.
+
+**Harness Capability Profile**:
+An identified description of the capabilities of an execution environment relevant to CounterSpec, including context isolation, artifact preservation, permitted investigation tools, human interaction, resumption and integrations. A declared capability is distinct from evidenced satisfaction of an obligation in a particular run.
+
+**Capability Assessment**:
+Assessment of the requirements of an applicable protocol and policy against available and authorized capabilities, including equivalent alternative execution modes and unavailable or unestablished capabilities. It does not substitute for assessment of actual **Protocol Conformance**.
+
+**Cross-harness Execution**:
+Execution of portions of a CounterSpec review across different **Agent Harnesses**, preserving the shared **Review Baseline**, role mandates, appropriate information boundaries, individual execution provenance and portable outputs. Harness heterogeneity does not itself establish independence or empirical effectiveness.
+
+**Execution Limitation**:
+A restriction, failure or unestablished capability affecting an execution's ability to fulfil an applicable obligation of the **Harness Adapter Contract**, protocol or policy. It is recorded and assessed for its effect on conformance, adjudication and validation rather than silently waived.
