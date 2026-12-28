@@ -156,3 +156,65 @@ A **Specification Defect** in the factual premises, evidence, assumptions, deriv
 
 **Intent Alignment Defect**:
 A **Specification Defect** in the correspondence between expressed requirements or policies and the authorized intent or desired outcomes they are meant to capture.
+
+### Semantic defect classes
+
+**Ambiguity**:
+A **Semantic Defect** in which two or more plausible **Interpretations** of a statement lead to materially different meaning or behavior.
+
+**Imprecision**:
+A **Semantic Defect** in which material conditions, boundaries, or criteria are insufficiently defined to establish the intended obligation or outcome.
+
+**Terminology Inconsistency**:
+A **Semantic Defect** in which conflicting uses or meanings of terms materially alter interpretation within or across relevant contexts.
+
+### Logical defect classes
+
+**Contradiction**:
+A **Logical Defect** in which simultaneously applicable obligations or constraints cannot be jointly satisfied.
+
+**Infeasibility**:
+A **Logical Defect** in which no compliant solution is possible under applicable, established constraints, rather than merely difficult or expensive.
+
+**Vacuity**:
+A **Logical Defect** in which a property holds trivially without establishing or meaningfully exercising its intended guarantee, for example because a relevant antecedent is unreachable.
+
+### Coverage defect classes
+
+**Omission**:
+A **Coverage Defect** in which a necessary requirement, condition, or scenario is absent, as distinguished from **Intentional Freedom**.
+
+**Underconstraint**:
+A **Coverage Defect** in which the **Specification** permits materially undesirable behavior.
+
+**Overconstraint**:
+A **Coverage Defect** in which the **Specification** prohibits legitimate behavior that the applicable intent and constraints should permit.
+
+**Missing Progress Property**:
+A **Coverage Defect** in which the system can satisfy its specified constraints while indefinitely failing to accomplish a required outcome. It may also constitute an **Omission** or **Underconstraint**.
+
+### Grounding defect classes
+
+**False Assumption**:
+A **Grounding Defect** in which applicable **Evidence** establishes that a relied-upon **Assumption** is false.
+_Avoid_: Unverified assumption (when falsity is not established)
+
+**Grounding Gap**:
+A **Grounding Defect** in which justification necessary to substantiate a material claim is absent or insufficient. The gap does not establish that the underlying claim is false.
+
+**Unsupported Inference**:
+A **Grounding Defect** in which a purported **Derivation** does not follow from its stated premises or sources.
+
+**Invalid External Dependency**:
+A **Grounding Defect** in which a relied-upon external capability or constraint does not apply as assumed under the applicable conditions.
+
+### Intent alignment defect classes
+
+**Incorrect Requirement**:
+An **Intent Alignment Defect** in which a **Requirement** demonstrably diverges from authorized intent.
+
+**Policy Misapplication**:
+An **Intent Alignment Defect** in which an applicable **Policy** is incorrectly interpreted, translated, or applied beyond its authority or scope.
+
+**Goal Displacement**:
+An **Intent Alignment Defect** in which satisfaction of a **Requirement**, metric, or proxy fails to fulfill the underlying **Goal** it is intended to represent.
