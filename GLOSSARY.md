@@ -660,6 +660,12 @@ The traceable justification for an evidential judgment or **Finding Disposition*
 **Evidence Reconciliation**:
 Investigation of an **Evidence Conflict** to establish whether apparently incompatible evidence addresses the same claim under the same applicable conditions. Conflicts that cannot be justified as reconciled remain visible.
 
+**Dispute Outcome**:
+The justified result of a dispute examination, distinguishing reconciliation, an established determination, a required human decision or an unresolved dispute. It is distinct from a finding's evidential state, disposition and corrective resolution.
+
+**Dispute Resolution Record**:
+The auditable account of a dispute's clarification, investigation, assessment, outcome, preserved dissent and assurance implications.
+
 **Decision Record**:
 An auditable record of an **Authorized Decision**, identifying the question, affected snapshot, scope, items and findings, evidence and uncertainty, alternatives where relevant, decision, rationale, decision-maker, authority, date, conditions and reconsideration triggers.
 
