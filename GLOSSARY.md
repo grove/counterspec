@@ -307,6 +307,15 @@ Structured scrutiny of recorded initial findings, their supporting evidence, pre
 **Context Isolation**:
 A review information boundary that prevents a **Critic** from receiving peer conclusions or verdicts before its **Independent Initial Examination** is recorded, while preserving access to the shared **Review Baseline** and authorized investigative context. It does not establish independence of models or underlying evidence. Earlier peer conclusions remain withheld from newly isolated attempts unless necessary shared context includes them; such exposure is recorded and examination of disclosed claims is distinguished from **Independent Discovery**.
 
+**Isolation Evidence**:
+Positive **Evidence** concerning the establishment and actual operation of an applicable **Context Isolation** boundary, including relevant controls and observations of their execution. A declared capability or absence of detected breaches without adequate observation is not sufficient by itself.
+
+**Isolation Evidence Threshold**:
+The minimum evidential requirements for establishing **Context Isolation** under the applicable protocol, **Execution Mode** and **Validation Policy**. The underlying obligation is mode-neutral; its evidential realization may differ by execution mode and may be strengthened by an applicable authorized policy without waiving foundational integrity.
+
+**Isolation Assessment**:
+An evidence-based assessment of **Context Isolation** for an identified **Examination Attempt** or **Disclosure Cohort**, evaluating applicable **Isolation Evidence** against the relevant **Isolation Evidence Threshold** and distinguishing established satisfaction, demonstrated violation and insufficient establishment.
+
 **Sealed Review Record**:
 The preserved original record of a critic's **Independent Initial Examination**, including its available findings and coverage, before disclosure of peer findings. Post-disclosure confirmations, challenges and revisions remain distinguishable from the initial record; sealing does not require cryptographic storage.
 
