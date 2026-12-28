@@ -662,3 +662,12 @@ A review of accumulated decisions and an evolving specification, bounded to an i
 
 **Specification Review**:
 A review of an identified **Specification Snapshot** within a stated scope, including preparation for a **Validation Gate** where applicable. Review completion is distinct from a passing **Validation Result**.
+
+**Decision Referral**:
+A structured handoff of an identified **Decision Need** to a decision-making workflow, preserving its question, originating snapshot, affected items, related findings, evidence and uncertainty, relevant alternatives, material consequences, authority and dependencies.
+
+**Decision Matching**:
+Semantic assessment of whether a **Decision Need** corresponds to an existing decision question or resolution within the applicable scope and context. Matching can identify equivalent, related, distinct or previously resolved questions without conflating individual findings or relying solely on wording.
+
+**Decision Return**:
+The handoff of an external decision workflow's resolution to CounterSpec's adjudication process, with its provenance, authority, applicable scope, rationale, conditions and links to the originating **Decision Referral** or **Decision Need**. Receipt or ticket closure alone establishes neither an applicable **Authorized Decision** nor verified **Finding Resolution**.
