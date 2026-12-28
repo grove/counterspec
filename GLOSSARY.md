@@ -443,6 +443,12 @@ Substantive examination of a **Severity Assessment** or proposed change against 
 **Severity Downgrade Confirmation**:
 Explicit confirmation by an authorized human of an independently assessed **Consequential Severity Change** that lowers the assessed severity and relaxes applicable policy requirements. It is distinct from factual substantiation and **Risk Acceptance**.
 
+**Severity Dispute**:
+An unresolved, reasoned disagreement concerning the contextual consequences of a **Finding** or its appropriate **Severity Assessment**.
+
+**Severity Assessment Record**:
+The auditable account of a **Severity Assessment** or **Severity Reassessment**, including evidence, rationale, authority, policy implications, challenge history and applicable confirmation.
+
 **Proposed Next Action**:
 A suggested investigation, clarification, human decision, specification revision, or formal analysis associated with a **Finding**, distinct from authorized action or **Finding Resolution**.
 
