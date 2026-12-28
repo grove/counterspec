@@ -452,7 +452,7 @@ Fact-finding and examination performed by an authorized agent within the **Revie
 An account of the actually examined items, defect classes, methods, outcomes, limitations, and completion of an examination. An empty finding list is distinct from an absent, incomplete, or failed examination.
 
 **Examination Attempt**:
-An individually identifiable execution of a **Critic**'s examination against an identified **Review Baseline**.
+An individually identifiable execution of a **Critic**'s examination against an identified **Review Baseline**. A resumed attempt retains its identity when its context continuity and information boundaries can be established; otherwise a separately identified attempt has its own eligibility, exposure and outcome records.
 
 **Disclosure Boundary**:
 The information boundary of an **Examination Attempt** separating initially isolated examination from exposure to peer conclusions. Disclosure and exposure history remain attributable to the attempt and participant; a new **Review Round** does not erase prior exposure.
@@ -467,7 +467,16 @@ A planned group of initially isolated **Examination Attempts** sharing a **Colle
 **Disclosure Cohorts** operating at overlapping times while maintaining their separate **Disclosure Boundaries** and **Collective Sealing Barriers**, including when one cohort is in collaborative examination while another remains isolated.
 
 **Collective Sealing Barrier**:
-The condition that all planned initial attempts in a **Disclosure Cohort** are accounted for and their available original records preserved before releasing peer conclusions to its critics for collaborative examination.
+The condition that all planned initial attempts in a **Disclosure Cohort** are accounted for and their available original records preserved before releasing peer conclusions to its critics for collaborative examination. Completed, incomplete, failed, cancelled and missing attempts are explicitly accounted for; successful completion of every attempt is not required, and actual coverage limitations remain visible.
+
+**Disclosure Event**:
+An identifiable release of information to a participant or **Examination Attempt**, with its scope and provenance.
+
+**Disclosure Breach**:
+An established violation of an applicable **Disclosure Boundary** or **Collective Sealing Barrier**. It affects claims of independence and coverage that rely on the violated boundary; insufficient evidence of isolation is distinct from an established breach.
+
+**Disclosure Record**:
+An auditable record of **Disclosure Cohort** membership, planned and actual **Examination Attempts**, **Exposure History**, preservation of original records, sealing and **Disclosure Events**, including interruptions and applicable limitations.
 
 **Finding Consolidation**:
 The organization of related **Findings**, equivalent claims, shared evidence dependencies, and evidenced causal relationships, preserving original contributions, uncertainty, and dissent without itself deciding disposition or resolution.
