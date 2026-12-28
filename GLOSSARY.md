@@ -330,13 +330,13 @@ The degree to which applicable, examinable **Evidence** or reasoning substantiat
 The relative urgency or order in which a **Finding** warrants attention, considering its context, consequences and other relevant review or decision needs. It is distinct from **Severity**.
 
 **Finding Disposition**:
-A recorded determination about how a **Finding** is to be handled, distinct from the truth of its claim or whether the underlying concern has been addressed.
+A recorded determination about how a **Finding** is to be handled, distinct from the truth of its claim or whether the underlying concern has been addressed. Administrative closure, deferral, consolidation, and risk acceptance do not by themselves establish correction.
 
 **Finding Resolution**:
-The state or outcome of addressing the underlying concern represented by a **Finding**. A disposition such as **Risk Acceptance** does not by itself establish that the underlying defect has been corrected.
+The state or outcome of addressing the underlying concern represented by a **Finding**. Verified resolution identifies the applicable snapshot and supporting evidence; a disposition such as **Risk Acceptance** does not by itself establish that the underlying defect has been corrected.
 
 **Finding Identity**:
-An identifiable reference to a **Finding** that remains stable as its classification, evidence, or disposition evolves.
+An identifiable reference to a **Finding** that remains stable as its classification, evidence, or disposition evolves within its original snapshot-bound claim.
 
 **Finding Claim**:
 The precise assertion or concern expressed by a **Finding**, including relevant conditions, assumptions, expected behavior or governing constraint, alleged divergence, and material consequences. It is distinguishable from the evidence and reasoning offered in its support.
@@ -355,3 +355,24 @@ A contextually justified assessment of **Severity** assuming the alleged defect 
 
 **Proposed Next Action**:
 A suggested investigation, clarification, human decision, specification revision, or formal analysis associated with a **Finding**, distinct from authorized action or **Finding Resolution**.
+
+**Duplicate Finding**:
+A **Finding** whose underlying adjudicable claim is semantically equivalent to another finding under the applicable snapshot, scope, and conditions. Shared terminology, class, or root cause alone does not establish duplication.
+
+**Finding Relationship**:
+An explicitly represented connection between findings, such as duplicate, causal, dependency, conflicting, related, superseding, or recurring claims, with an appropriate rationale or evidence. Proposed relationships remain distinguishable from established ones.
+
+**Successor Finding**:
+A **Finding** linked to an earlier finding when a revised formulation or changed **Specification Snapshot** warrants a new record. The original finding and its review history remain traceable.
+
+**Recurring Finding**:
+A **Successor Finding** representing a concern that was previously addressed and has reappeared under a later **Specification Snapshot**.
+
+**Revalidation**:
+Examination of a finding's applicability or resolution against an explicitly identified **Specification Snapshot**, using applicable evidence and relevant conditions. Earlier acceptance or resolution does not automatically transfer to changed semantics.
+
+**Finding History**:
+The preserved record of material changes to a **Finding**, including prior assessments and dispositions, actors, timing, rationale, evidence, and authority where applicable. Corrections and later contributions do not silently overwrite the original record.
+
+**Finding Decision Link**:
+A traceable relationship between a **Finding** and one or more questions or decisions concerning its resolution. Several findings may inform one decision, and closing a decision ticket does not itself establish **Finding Resolution**.
