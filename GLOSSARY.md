@@ -868,6 +868,9 @@ The limits of activities permitted by an applicable authorization, including sco
 **Gate Condition**:
 An individual criterion of a **Validation Policy** whose applicability and satisfaction are evaluated against the identified **Specification Snapshot**, use, scope and supporting evidence.
 
+**Risk Eligibility Condition**:
+A **Gate Condition** governing whether applicable findings and residual risks satisfy the authorized **Validation Policy**'s risk criteria.
+
 **Gate Condition Assessment**:
 The evidence-based assessment of a **Gate Condition** as satisfied, violated, unresolved, or not applicable, with supporting rationale and justified exclusions. Applicable mandatory conditions determine the **Validation Result** without averaging their assessments.
 
@@ -882,6 +885,12 @@ A mandatory **Gate Condition** that cannot be satisfied through exceptions or **
 
 **Blocking Finding**:
 A **Finding** that prevents a passing **Validation Result** under the applicable **Validation Policy**, because it establishes a violation or leaves a mandatory condition unresolved. Blocking is distinct from the finding's **Severity Assessment** or **Finding Disposition**.
+
+**Finding Risk Assessment**:
+Assessment of a **Finding**'s applicability, evidential support, severity, resolution and remaining risk against applicable risk eligibility requirements.
+
+**Validation Blocking Matrix**:
+The explicit decision rules mapping finding and risk assessment inputs to condition-level outcomes under the applicable **Validation Policy**.
 
 **Blocking Uncertainty**:
 **Material Uncertainty** that prevents establishing satisfaction of an applicable mandatory **Gate Condition**.
