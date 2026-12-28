@@ -727,3 +727,15 @@ Execution of portions of a CounterSpec review across different **Agent Harnesses
 
 **Execution Limitation**:
 A restriction, failure or unestablished capability affecting an execution's ability to fulfil an applicable obligation of the **Harness Adapter Contract**, protocol or policy. It is recorded and assessed for its effect on conformance, adjudication and validation rather than silently waived.
+
+**Release Manifest**:
+An identified description of a CounterSpec release's applicable component versions, including skills, role mandates, protocols, artifact schemas, policies, adapters, integration contracts and declared compatibility requirements.
+
+**Artifact Compatibility**:
+The ability to exchange or interpret versions of a **Portable Artifact** without losing required meaning, identity, provenance or relationships. Versions requiring conversion or reassessment are distinguishable from directly compatible versions.
+
+**Adapter Conformance**:
+An evidence-based assessment of a **Harness Adapter** against its applicable **Harness Adapter Contract** and supported environment versions, including static, interoperability, protocol and failure-path obligations. It does not establish conformance of every review execution or comparative review effectiveness.
+
+**Portability Invariant**:
+A required property of the **Portable Core** and its applicable execution and integration realizations protecting dependency direction, canonical semantics, artifact identity, authority, independence, limitation disclosure, continuity and evidence-bounded compatibility claims.
