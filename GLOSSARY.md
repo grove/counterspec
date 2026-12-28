@@ -431,6 +431,12 @@ A **Successor Finding** representing a concern that was previously addressed and
 **Revalidation**:
 Examination of a finding's applicability or resolution against an explicitly identified **Specification Snapshot**, using applicable evidence and relevant conditions, including affected dependencies and potential regressions where relevant. Earlier acceptance or resolution does not automatically transfer to changed semantics.
 
+**Correction Verification**:
+Evidence-based examination of whether a claimed revision addresses an existing finding against a specified successor **Specification Snapshot**, including affected dependencies and potential regressions where relevant. Author-supplied evidence may contribute but does not on its own constitute independent verification.
+
+**Revalidation Assessor**:
+A participant responsible for assessing a finding's applicability or verified resolution against an identified successor **Specification Snapshot**. Eligibility to provide independent assurance is determined by the applicable non-author and independence requirements.
+
 **Compositional Revalidation**:
 Establishing assurance for a successor **Specification Snapshot** through established applicable predecessor evidence, additional examination of changed and impacted material, finding **Revalidation**, and a successor-specific **Gate Revalidation** or gate evaluation, rather than automatically repeating the entire review. The composite assurance package must establish all applicable scope and policy requirements; a focused review alone does not establish whole-specification assurance.
 
@@ -558,6 +564,9 @@ Specification material and relationships whose examination, evidence applicabili
 
 **Delta Review**:
 Fresh examination of changed and **Impacted Scope** against an identified successor **Review Baseline**. It is distinct from verification of a claimed correction to an existing finding and does not by itself establish assurance of unexamined scope.
+
+**Delta Review Cohort**:
+A **Disclosure Cohort** undertaking fresh independent examination of changed and **Impacted Scope** against a successor **Review Baseline**, under the applicable independence, context isolation and disclosure requirements.
 
 **Stopping Reason**:
 The recorded reason a review examination stops or pauses, such as planned work accounted for, no further justified investigation within the plan, awaiting a human decision, exhausted resource budget, or external limitation. It does not itself establish specification validation.
