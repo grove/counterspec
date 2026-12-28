@@ -574,6 +574,9 @@ A **Review Run** having reached its specified stopping conditions, with its actu
 **Examination Method**:
 A concrete way of challenging a specification, claim, premise, or relationship in pursuit of a **Critic Mandate**, such as searching for counterexamples, competing interpretations, incompatible obligations, or grounding failures.
 
+**Substantive Examination**:
+An evidence-supported application of an appropriate **Examination Method** to an identified review obligation.
+
 **Self-Falsification**:
 A critic's attempt to challenge or refute its own suspected defect through relevant evidence and reasoning before presenting it as substantiated. It is distinct from independent cross-examination.
 
@@ -582,6 +585,15 @@ Fact-finding and examination performed by an authorized agent within the **Revie
 
 **Coverage Record**:
 An account of the actually examined items, defect classes, methods, outcomes, limitations, and completion of an examination. An empty finding list is distinct from an absent, incomplete, or failed examination.
+
+**Coverage Exclusion**:
+An explicitly justified exclusion from applicable review obligations, consistent with the **Review Scope** and **Validation Policy**. It is distinct from failing to examine applicable mandatory material.
+
+**Coverage Gap**:
+An established absence of required substantive examination coverage.
+
+**Coverage Evidence Gap**:
+Insufficient evidence to establish that required examination coverage was achieved.
 
 **Examination Attempt**:
 An individually identifiable execution of a **Critic**'s examination against an identified **Review Baseline**. A resumed attempt retains its identity when its context continuity and information boundaries can be established; otherwise a separately identified attempt has its own eligibility, exposure and outcome records.
