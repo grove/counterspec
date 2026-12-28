@@ -310,3 +310,27 @@ The extent to which different **Critics** contribute additional distinct, valida
 
 **Reasoned Dissent**:
 A supported objection or alternative interpretation that remains unresolved despite other reviewers' conclusions. Its evidential merits remain examinable independently of the number of critics holding either position.
+
+## Findings model
+
+**Finding**:
+An identifiable review record expressing one coherent, independently adjudicable material claim or concern about a **Specification Snapshot** within its **Review Scope**, including suspected or substantiated defects, evidence conflicts, or material uncertainty. It is distinct from the underlying defect and anchors the claimed affected items, relationships, or missing behavior.
+_Avoid_: Specification Defect (when referring to the record rather than the underlying flaw)
+
+**Review Contribution**:
+An identifiable discovery, corroboration, challenge, qualification, or other relevant contribution associated with a **Finding**, traceable to its critic, review examination, and supporting evidence. Consolidation must preserve individual contributions and their independence provenance.
+
+**Consolidated Finding**:
+A **Finding** that brings together multiple **Review Contributions** or records concerning the same adjudicable claim without erasing original evidence, independent discoveries, uncertainty, or reasoned dissent.
+
+**Evidential Support**:
+The degree to which applicable, examinable **Evidence** or reasoning substantiates the claim expressed in a **Finding**. It is distinct from severity, priority, disposition, and resolution.
+
+**Priority**:
+The relative urgency or order in which a **Finding** warrants attention, considering its context, consequences and other relevant review or decision needs. It is distinct from **Severity**.
+
+**Finding Disposition**:
+A recorded determination about how a **Finding** is to be handled, distinct from the truth of its claim or whether the underlying concern has been addressed.
+
+**Finding Resolution**:
+The state or outcome of addressing the underlying concern represented by a **Finding**. A disposition such as **Risk Acceptance** does not by itself establish that the underlying defect has been corrected.
