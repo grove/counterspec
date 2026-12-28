@@ -133,6 +133,9 @@ A determination made by a human with the relevant **Authority** over intent, pol
 **Risk Acceptance**:
 An **Authorized Decision** accepting specified residual risk or uncertainty within applicable policy and the decision-maker's **Authority**, preserving the finding, evidence, severity, rationale and residual uncertainty. It is distinct from **Proceed Authorization**. It does not transform an unverified **Assumption** or **Hypothesis** into an established fact, establish correction, or automatically pass a validation gate.
 
+**Risk Acceptance Eligibility**:
+Whether the applicable **Validation Policy** permits acceptance of an identified residual risk under its established severity, conditions and applicable constraints.
+
 **Critical Risk Acceptance**:
 An explicitly authorized **Risk Acceptance** of Critical residual risk under an applicable **Adapted Validation Policy**, subject to heightened evidential, authority and assurance requirements.
 
@@ -472,6 +475,9 @@ Explicit confirmation by an authorized human of an independently assessed **Cons
 
 **Severity Dispute**:
 An unresolved, reasoned disagreement concerning the contextual consequences of a **Finding** or its appropriate **Severity Assessment**.
+
+**Policy-Relevant Severity Uncertainty**:
+Uncertainty or disagreement about **Severity** that materially affects the treatment required by the applicable **Validation Policy**.
 
 **Severity Assessment Record**:
 The auditable account of a **Severity Assessment** or **Severity Reassessment**, including evidence, rationale, authority, policy implications, challenge history and applicable confirmation.
@@ -897,6 +903,9 @@ The explicit decision rules mapping finding and risk assessment inputs to condit
 
 **Residual Risk**:
 Risk or material uncertainty remaining after examination, adjudication, correction or mitigation, within an identified scope and intended use. Its acceptance does not establish the truth or resolution of the underlying claim.
+
+**Unaccepted Residual Risk**:
+**Residual Risk** for which no applicable, valid **Risk Acceptance** has been established.
 
 **Residual Risk Assessment**:
 An assessment of individual, cumulative and interacting **Residual Risks**, including their applicability, materiality, consequences, permitted acceptance, mitigations, conditions and reassessment triggers.
