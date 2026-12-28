@@ -786,3 +786,9 @@ Assessment of whether a **Model Counterexample** corresponds to an applicable sp
 
 **Formal Analysis Record**:
 The auditable record of a **Formal Analysis**, identifying the specification snapshot, representation/version, formalization scope, property, premises, fidelity assessment, abstraction, bounds, method and configuration, result, available proof or witness evidence, limitations, dependencies and reassessment triggers. It supplies traceable evidence to the existing **Evidence Record** model rather than replacing it.
+
+**Formal Revalidation**:
+Reassessment of the applicability of a **Formal Representation**, **Formal Analysis Record** or associated logical assurance claim after relevant changes to represented items, interpretations, premises, properties, abstraction, methods or fidelity evidence. Prior records remain historically traceable, and retained assurance requires established applicability of its dependencies.
+
+**Formalization Invariant**:
+A required property of applicable CounterSpec formalization and analysis that protects fidelity, conditional assurance, result integrity, non-vacuity, counterexample applicability, independent evidence provenance, authority and evolution.
