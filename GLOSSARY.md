@@ -559,3 +559,27 @@ An evidence-based assessment of a **Review Run** against its applicable protocol
 
 **Cost per Distinct Valid Defect**:
 The computational or monetary resource expenditure of an evaluation divided by its number of distinct valid defect discoveries, with the cost unit and scope explicit. It is undefined when no valid defects are discovered.
+
+**Development Corpus**:
+Benchmark cases available for designing and refining CounterSpec's skills, prompts and review configurations, distinct from a held-out evaluation corpus.
+
+**Pilot Corpus**:
+Benchmark cases used to estimate variability, test experimental feasibility, and calibrate meaningful acceptance criteria before the held-out evaluation.
+
+**Held-Out Evaluation Corpus**:
+Benchmark cases reserved for evaluating frozen configurations and predefined criteria rather than tuning those configurations. Related specification variants remain separated from development and pilot cases by keeping their originating case families together.
+
+**Benchmark Contamination**:
+Exposure to or dependence on benchmark cases, reference answers, or related development material that undermines the intended independence of an evaluation. Possible contamination remains an evaluation limitation rather than being presumed absent.
+
+**Blinded Assessment**:
+Assessment of defect claims without disclosure of their producing experimental configuration where practical, using predefined semantic matching and substantiation criteria and preserving evaluator uncertainty or disagreement.
+
+**Experiment Manifest**:
+A documented description of benchmark and reference versions, experimental configurations, resources, execution, evaluation procedures and outcomes sufficient to examine or repeat an experiment under specified conditions.
+
+**Evaluation Acceptance Criterion**:
+A predefined criterion for judging whether experimental evidence supports a practically meaningful improvement, equivalence, inferiority, or an inconclusive result, considering quality, costs, false claims, protocol conformance and uncertainty. It is established before held-out evaluation and is distinct from validating an individual specification.
+
+**Evaluation Integrity Invariant**:
+A required condition of the evaluation methodology that protects answer isolation, fair comparison, honest treatment of unresolved and failed runs, predefined evaluation criteria, or evidence-bounded effectiveness claims.
