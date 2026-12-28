@@ -244,3 +244,32 @@ CounterSpec's versioned, extensible vocabulary of defect families and classes. A
 
 **Negative Control**:
 A specification example expected not to exhibit a particular defect class within its assessed scope, used to evaluate whether a critic incorrectly identifies legitimate behavior or uncertainty as a defect.
+
+## Adversarial independence
+
+**Adversarial Independence**:
+The degree to which specification critics examine a common review subject without improperly inheriting one another's conclusions or correlated assumptions. Its dimensions include context exposure, methods, mandates, models, evidence, and review roles; separate agents alone do not establish independence.
+
+**Review Baseline**:
+The shared, versioned review contract identifying a **Specification Snapshot**, **Review Scope**, and applicable constraints and relevant context. Independent critics examine the same baseline even when their investigations or methods differ.
+
+**Critic**:
+A review role whose purpose is to identify and substantiate material specification defects and uncertainty rather than independently approve intent or seek agreement or disagreement for its own sake.
+
+**Critic Mandate**:
+A **Critic**'s designated focus and methodological responsibility within a review, potentially derived from one or more classes in the **Defect Taxonomy**.
+
+**Independent Initial Examination**:
+A **Critic**'s initial examination of the **Review Baseline** without exposure to the conclusions of peer critics, producing a record before collaborative review.
+
+**Self-Review**:
+Examination performed by the author of the material under review. It can contribute useful feedback but does not count as independent criticism of the author's own work.
+
+**Methodological Diversity**:
+The use of different investigative and reasoning techniques or **Critic Mandates** to examine the same **Review Baseline**, distinct from differences in agent or model identity.
+
+**Independent Corroboration**:
+Support for a conclusion through meaningfully independent examinations or evidence, with dependencies and exposure made explicit. Repetition of a conclusion or reliance on the same premises does not by itself establish independent corroboration.
+
+**Cross-Examination**:
+Structured scrutiny of recorded initial findings, their supporting evidence, premises, and reasoning by other critics after the **Independent Initial Examination**.
