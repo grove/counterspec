@@ -61,3 +61,28 @@ _Avoid_: Assumption (when no proposition has been adopted)
 **Formal Representation**:
 An optional machine-checkable or mathematical expression of one or more **Specification Items**, traceable to the items it represents. Verification of the representation does not by itself validate the underlying human intent.
 _Avoid_: Validated specification (when referring only to a verified formal model)
+
+## Sources of truth
+
+**Authority**:
+A person, role, institution, or governing artifact with a legitimate mandate over a particular decision, policy, or rule within an explicit scope. Authority over intent or rules does not establish the truth of factual assertions.
+_Avoid_: Ground truth, infallible source
+
+**Evidence**:
+Information supporting or challenging a **Specification Item**, **Interpretation**, or other relevant claim. Its relevance and strength depend on the claim, context, applicability, and reliability.
+_Avoid_: Proof (unless a proof is actually established)
+
+**Epistemic Role**:
+The kind of support a source or claim can provide, such as an authorized decision, declared rule, empirical observation, expert judgment, logical conclusion, prior statement, or hypothesis. Sources are assessed in relation to the claim rather than by a universal ranking.
+
+**Descriptive Claim**:
+A statement about what is, was, or occurs under stated conditions, rather than what the intended system ought to do. Observed implementation behavior is not by itself a requirement.
+_Avoid_: Requirement (when only describing behavior)
+
+**Normative Claim**:
+A statement about what ought to be, such as a desired outcome, governing rule, or system obligation. Its authority or acceptance is distinct from the truth of any factual premises on which it relies.
+_Avoid_: Descriptive Claim
+
+**Derivation**:
+A conclusion inferred from identifiable premises through a stated reasoning or formal relationship, with an applicable scope. Its validity does not establish that the premises are factually true or authorized.
+_Avoid_: Verified fact (when the premises are unestablished)
