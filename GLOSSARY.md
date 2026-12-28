@@ -13,19 +13,23 @@ An immutable representation of the **Specification** at a particular version. Re
 _Avoid_: Current spec (when referring to a reviewed version)
 
 **Review Scope**:
-The explicitly bounded portion of a **Specification Snapshot** being examined, together with relevant surrounding context. Review coverage is limited to this scope.
+The explicitly bounded portion of a **Specification Snapshot** being examined. Review coverage is limited to this scope; **Review Context** is distinct.
 _Avoid_: Whole-spec review (when only a subset is examined)
+
+**Review Context**:
+Material relevant to examining a **Review Scope** but not itself within that scope. It can supply evidence or reveal cross-boundary defects without becoming covered by the review.
+_Avoid_: Review Scope (when referring to supporting material)
 
 **Source Statement**:
 An original statement in the material expressing a **Specification**, distinct from any meaning subsequently inferred from it.
 _Avoid_: Extracted requirement (when the statement has not been interpreted or classified)
 
 **Interpretation**:
-A proposed meaning or inference derived from one or more **Source Statements**, distinct from what was explicitly stated. An interpretation does not become an accepted requirement merely because an agent proposes it.
+A proposed meaning or inference derived from one or more **Source Statements**, distinct from what was explicitly stated. Competing interpretations may coexist until resolved; an interpretation does not become an accepted requirement merely because an agent proposes it.
 _Avoid_: Requirement (when acceptance has not been established)
 
 **Specification Item**:
-An individually identifiable semantic unit of a **Specification** that can be independently examined and traced to its **Source Statements** and any **Interpretations**. Its semantic type and acceptance status are distinct.
+An individually identifiable semantic unit of a **Specification Snapshot** that preserves its meaning and qualifiers and can be independently examined and traced to its **Source Statements** and **Interpretations**, or explicitly identified as lacking provenance. Its semantic type and **Acceptance Status** are distinct.
 
 **Acceptance Status**:
 The state of acceptance, challenge, or unresolvedness of a **Specification Item**, independent of its semantic type. Acceptance does not in itself establish that a claim is true or that the specification is correct.
@@ -53,3 +57,7 @@ _Avoid_: Verified fact (unless independently established)
 **Unknown**:
 A **Specification Item** expressing an unresolved question or uncertainty relevant to the **Specification** that may require investigation or a human decision.
 _Avoid_: Assumption (when no proposition has been adopted)
+
+**Formal Representation**:
+An optional machine-checkable or mathematical expression of one or more **Specification Items**, traceable to the items it represents. Verification of the representation does not by itself validate the underlying human intent.
+_Avoid_: Validated specification (when referring only to a verified formal model)
