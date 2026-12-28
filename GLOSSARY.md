@@ -369,7 +369,7 @@ A **Finding** linked to an earlier finding when a revised formulation or changed
 A **Successor Finding** representing a concern that was previously addressed and has reappeared under a later **Specification Snapshot**.
 
 **Revalidation**:
-Examination of a finding's applicability or resolution against an explicitly identified **Specification Snapshot**, using applicable evidence and relevant conditions. Earlier acceptance or resolution does not automatically transfer to changed semantics.
+Examination of a finding's applicability or resolution against an explicitly identified **Specification Snapshot**, using applicable evidence and relevant conditions, including affected dependencies and potential regressions where relevant. Earlier acceptance or resolution does not automatically transfer to changed semantics.
 
 **Finding History**:
 The preserved record of material changes to a **Finding**, including prior assessments and dispositions, actors, timing, rationale, evidence, and authority where applicable. Corrections and later contributions do not silently overwrite the original record.
@@ -476,3 +476,21 @@ A revision made or approved within applicable **Authority** or **Delegated Autho
 
 **Risk Acceptance Record**:
 A **Decision Record** documenting a **Risk Acceptance**, including affected findings and scope, evidential state and severity, accepting authority, rationale, conditions or mitigations, residual uncertainty and reassessment triggers.
+
+**Verified Finding Resolution**:
+An outcome supported by appropriate **Revalidation** evidence that a finding's underlying concern has been addressed within an identified successor **Specification Snapshot** and applicable scope. Authorization to revise, dismissal, deferral, or risk acceptance alone does not establish it.
+
+**Decision Reopening**:
+Reconsideration of an established **Decision Record** or **Risk Acceptance Record** when a material change, new evidence, altered authority, expiry, or other justified trigger affects its applicability. The earlier decision remains historically traceable.
+
+**Superseding Decision**:
+An **Authorized Decision** that replaces a prior decision within explicitly applicable scope while preserving the earlier record, authority, rationale, conditions and affected downstream dependencies.
+
+**Adjudication Completion**:
+Accounting for material findings within the adjudication scope, including their dispositions and any unresolved concerns, limitations, or decisions still required. It is distinct from verifying all corrections or passing a validation gate.
+
+**Adjudication Package**:
+The auditable collection or references to the **Review Package**, current findings and assessments, authorized decision and risk records, revalidation evidence, outstanding concerns and limitations for the validation gate. It is not itself a validation decision.
+
+**Adjudication Invariant**:
+A required property of applicable CounterSpec adjudications, including integrity of decision authority, status, dissent, verified resolution, risk acceptance, evolution, and validation handoff.
