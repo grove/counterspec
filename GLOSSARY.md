@@ -624,3 +624,15 @@ CounterSpec's conservative baseline **Validation Policy** for independent advers
 
 **Validation Coverage Assessment**:
 Evaluation of evidenced **Review Coverage**, examination methods and limitations against the coverage and independence requirements of the applicable **Validation Policy**. A justified focused scope is distinct from inadequate examination of a mandatory scope.
+
+**Validation Record**:
+The auditable record of a **Validation Gate** evaluation, binding its **Validation Result** to the identified specification snapshot, policy version, intended use, scope, condition assessments, evidence, review and adjudication packages, limitations, residual risks, evaluator, timing and revalidation triggers.
+
+**Gate Revalidation**:
+Reassessment of a **Validation Gate** and the applicability of its result when material changes to the snapshot, context, policy, evidence, authority, risks or other relevant conditions occur. It preserves historical validation records and is distinct from the **Revalidation** of an individual finding.
+
+**Validation Handoff**:
+The provision of an identified **Specification Snapshot**, its applicable **Validation Record**, constraints, assumptions, dependencies, accepted residual risks, restrictions and revalidation triggers to downstream activities. It does not itself confer **Proceed Authorization** or permit unrecorded changes.
+
+**Validation Invariant**:
+A required property of applicable CounterSpec validation gates protecting baseline identity, mandatory acceptance criteria, epistemic integrity, truthful examination records, authority, traceability, evolution or bounded assurance claims.
