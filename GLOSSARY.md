@@ -295,3 +295,18 @@ _Avoid_: Independent discovery (after exposure to the finding)
 
 **Derivative Agreement**:
 Acceptance or repetition of an existing conclusion without independently substantiating it. It is not **Independent Corroboration**.
+
+**Independent Multi-Agent Review**:
+A review involving at least two non-author critics separately examining a common **Review Baseline**, initially under **Context Isolation** with **Sealed Review Records** and traceable common evidence dependencies. Limited or compromised examinations cannot be represented as having met this independence contract.
+
+**Review Configuration**:
+The auditable characteristics of a particular review, including baseline, critic mandates, models or configurations where available, information exposure, evidence dependencies, and recorded outcomes.
+
+**Independence Limitation**:
+A **Review Limitation** affecting the independence or comparability of critic examinations, such as peer exposure, failed or missing examinations, unestablished isolation, or correlated dependencies.
+
+**Critic Complementarity**:
+The extent to which different **Critics** contribute additional distinct, validated defect discoveries rather than duplicating one another's results. Independent corroboration of a shared discovery is valuable but distinct from additional defect coverage.
+
+**Reasoned Dissent**:
+A supported objection or alternative interpretation that remains unresolved despite other reviewers' conclusions. Its evidential merits remain examinable independently of the number of critics holding either position.
