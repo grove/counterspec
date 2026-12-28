@@ -583,3 +583,20 @@ A predefined criterion for judging whether experimental evidence supports a prac
 
 **Evaluation Integrity Invariant**:
 A required condition of the evaluation methodology that protects answer isolation, fair comparison, honest treatment of unresolved and failed runs, predefined evaluation criteria, or evidence-bounded effectiveness claims.
+
+## Validation gate
+
+**Validation Gate**:
+An evidence-based evaluation of whether an identified **Specification Snapshot** satisfies the mandatory conditions of an applicable **Validation Policy** for its stated intended use and scope. Passing does not establish absolute correctness, completeness, or correctness of a future implementation.
+
+**Validation Policy**:
+A versioned, authorized set of acceptance criteria for a defined intended use and scope, including required examination and independence, blocking conditions, permitted residual risk and revalidation requirements. It is established before review and cannot be silently weakened to obtain a passing result.
+
+**Validation Result**:
+A recorded outcome of evaluating a **Validation Gate**, bound to its specification snapshot, policy, scope and supporting assurance package. Pass means all applicable mandatory conditions are established as satisfied; Fail means at least one is demonstrably violated; Unresolved means satisfaction is insufficiently established without an established failing condition. Not evaluated is distinct from Unresolved.
+
+**Qualified Pass**:
+A passing **Validation Result** bounded by its applicable intended use, scope, policy and disclosed permitted residual risks or restrictions. Pending mandatory conditions do not qualify for a pass.
+
+**Proceed Authorization**:
+An **Authorized Decision** permitting a downstream activity within the decision-maker's mandate, potentially notwithstanding a non-passing **Validation Result**. It does not alter the evidence, gate criteria, or original validation result.
