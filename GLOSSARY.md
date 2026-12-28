@@ -69,7 +69,7 @@ A person, role, institution, or governing artifact with a legitimate mandate ove
 _Avoid_: Ground truth, infallible source
 
 **Evidence**:
-Information supporting or challenging a **Specification Item**, **Interpretation**, or other relevant claim. Its relevance and strength depend on the claim, context, applicability, and reliability.
+Information supporting or challenging a **Specification Item**, **Interpretation**, or other relevant claim. Its relevance and strength depend on the claim, context, applicability, and reliability; changes to relevant versions or conditions may limit its continued applicability.
 _Avoid_: Proof (unless a proof is actually established)
 
 **Epistemic Role**:
@@ -105,3 +105,27 @@ _Avoid_: Established finding (when support is still insufficient)
 
 **Counterexample**:
 A case that violates a universal claim within its applicable scope and conditions, supported by independently examinable premises and reasoning. A hypothetical case resting on unverified premises is not an established counterexample to the claim as applied.
+
+**Authorized Decision**:
+A determination made by a human with the relevant **Authority** over intent, policy, priorities, or trade-offs. It may establish what has been decided within that scope, but does not by itself establish factual claims.
+
+**Risk Acceptance**:
+An **Authorized Decision** to proceed despite a specified unresolved risk or uncertainty within the decision-maker's authority. It does not transform an unverified **Assumption** or **Hypothesis** into an established fact.
+
+**Informational Authority**:
+A source's legitimate relevance to establishing a rule, fact, or constraint within its domain. It does not confer **Operational Authority** over CounterSpec or its agents.
+
+**Operational Authority**:
+Authorization to govern CounterSpec's review protocol, actions, or access. **Informational Authority** alone does not confer permission to direct those actions.
+
+**Review Limitation**:
+A material boundary or constraint on the assurance provided by a specification review, such as inaccessible evidence, unresolved conflicts, uncertain premises, or limits of coverage.
+
+**Normative Assurance**:
+Support for the conclusion that a **Specification Item** accurately expresses authorized intent or governing rules.
+
+**Empirical Assurance**:
+Support for the conclusion that a descriptive claim or factual premise is consistent with applicable **Evidence** about reality.
+
+**Logical Assurance**:
+Support for the validity of a **Derivation** or formal relationship given its identified premises and scope. It does not by itself establish normative or empirical assurance.
