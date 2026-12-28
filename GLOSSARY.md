@@ -23,3 +23,33 @@ _Avoid_: Extracted requirement (when the statement has not been interpreted or c
 **Interpretation**:
 A proposed meaning or inference derived from one or more **Source Statements**, distinct from what was explicitly stated. An interpretation does not become an accepted requirement merely because an agent proposes it.
 _Avoid_: Requirement (when acceptance has not been established)
+
+**Specification Item**:
+An individually identifiable semantic unit of a **Specification** that can be independently examined and traced to its **Source Statements** and any **Interpretations**. Its semantic type and acceptance status are distinct.
+
+**Acceptance Status**:
+The state of acceptance, challenge, or unresolvedness of a **Specification Item**, independent of its semantic type. Acceptance does not in itself establish that a claim is true or that the specification is correct.
+
+**Requirement**:
+A **Specification Item** expressing a proposed or accepted obligation on the intended system, including required behavior, constraints, or eventual outcomes.
+_Avoid_: Goal, preference (when an obligation is intended)
+
+**Invariant**:
+A **Requirement** expressing a property that must always hold within its applicable scope.
+_Avoid_: Requirement (when the always-holds distinction matters)
+
+**Goal**:
+A **Specification Item** expressing a desired outcome, which may motivate **Requirements** without itself imposing a binding obligation.
+_Avoid_: Requirement (unless an obligation is intended)
+
+**Policy**:
+A **Specification Item** expressing a governing rule from which **Requirements** may be derived while preserving traceability to the rule.
+_Avoid_: Implementation requirement (when referring to the underlying rule)
+
+**Assumption**:
+A **Specification Item** expressing a proposition about the relevant context or system on which the **Specification** relies, whose truth must not be presumed solely because it appears in the specification.
+_Avoid_: Verified fact (unless independently established)
+
+**Unknown**:
+A **Specification Item** expressing an unresolved question or uncertainty relevant to the **Specification** that may require investigation or a human decision.
+_Avoid_: Assumption (when no proposition has been adopted)
