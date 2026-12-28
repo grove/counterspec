@@ -1073,6 +1073,15 @@ The portable responsibilities of an agent role, including intended examination o
 **Portable Artifact**:
 An identifiable specification or assurance artifact whose meaning, applicable scope, identity, provenance and relevant version can be preserved across execution environments. Human-readable representations and structured records remain distinguishable from their canonical source.
 
+**Canonical Target Representation**:
+The designated portable representation of a logical artifact category, independent of its eventual concrete schema or storage implementation.
+
+**Artifact Representation Inventory**:
+A traceable mapping of logical artifact categories to their **Canonical Target Representations**, embedding relationships or authoritative external references.
+
+**Artifact Payload**:
+The original content of an artifact, distinguishable from structured metadata and provenance records describing it.
+
 **Artifact Schema**:
 A versioned structural contract for representing a type of structured **Portable Artifact**, including its required fields and relationships. Structural conformance does not establish the truth, authority or epistemic adequacy of its contents.
 
