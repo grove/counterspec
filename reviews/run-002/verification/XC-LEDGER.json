@@ -1,0 +1,29 @@
+{
+  "V01": {
+    "conv_id": "3ef60c5b-1f38-40d8-bd11-a29920204ea3",
+    "bytes": 10941,
+    "lines": 47,
+    "sha256": "8831de932d06aff072b4ca879823e41288c67ec8ff07dc54c1fa8dd6452adae7",
+    "git_blob": "3bfff85b7ad88f4a40bf0291d4e5849b2b2a54f3",
+    "web_queries_cum": 0,
+    "read_calls_cum": 55
+  },
+  "V02": {
+    "conv_id": "4874a8ef-09b0-429a-876b-c1e76df68c54",
+    "bytes": 17044,
+    "lines": 61,
+    "sha256": "aa30752cba471ad9eb5df32af31e8d9966f46e0a4e8ec0c88a7ee3c6c1b0f499",
+    "git_blob": "4ee7981282c9ca2b6b511e307edda27a89d81c60",
+    "web_queries_cum": 9,
+    "read_calls_cum": 33
+  },
+  "V03": {
+    "conv_id": "4a377d6e-b351-42b6-a05c-115a3cd683b1",
+    "bytes": 12388,
+    "lines": 53,
+    "sha256": "9af32d3eb6fa5d7e2a0add96d10a381d90cae9ca9ae5b98699238dfcaf551287",
+    "git_blob": "b1668d8512af0abea9694b760c719b9f0482536f",
+    "web_queries_cum": 0,
+    "read_calls_cum": 36
+  }
+}
