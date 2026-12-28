@@ -1,0 +1,308 @@
+{
+  "manifest_id": "CS-REV-002-BASELINE-MANIFEST",
+  "review_run": "CS-REV-002",
+  "revalidation_id": "CS-REVAL-001",
+  "plan_id": "CS-REVAL-001-PLAN-v1",
+  "policy_id": "VP-001 v2",
+  "transition_id": "CS-PT-001",
+  "authorization_id": "CS-REVAL-001-AUTH-001",
+  "snapshot_id": "CS-REV-001-B2",
+  "review_baseline": "CS-REV-002-B2",
+  "branch": "review/run-002-b2",
+  "authorized_base_commit": "5b17963a7a11711c61ff94d1bdd1b6aabf5f3c59",
+  "verified_utc": "2026-12-28T20:11:30Z",
+  "validation_gate_status": "Not evaluated",
+  "branch_state": {
+    "HEAD": "5b17963a7a11711c61ff94d1bdd1b6aabf5f3c59",
+    "main": "88b9a577a711c376b18c72cde50cf293102766d6",
+    "origin_main": "88b9a577a711c376b18c72cde50cf293102766d6",
+    "revision_run_001_b2": "0d5f1b65ce5288f58a03a6b2c26c88406a1e67da",
+    "origin_revision_run_001_b2": "0d5f1b65ce5288f58a03a6b2c26c88406a1e67da",
+    "origin_review_run_002_b2": "5b17963a7a11711c61ff94d1bdd1b6aabf5f3c59"
+  },
+  "ancestry_verified": true,
+  "ancestry_chain": [
+    "0b403909742a59febb2db633eb16c2673075a924",
+    "88b9a577a711c376b18c72cde50cf293102766d6",
+    "0e2d6bcb8536f9435c4f3acb82ed90ed459885d0",
+    "2471eaaac411f104656e21d07ca716e5791a719a",
+    "0d5f1b65ce5288f58a03a6b2c26c88406a1e67da",
+    "9a7449fff3b2c922276cf38d9ff79ae392489925",
+    "c25d4589369855099e6e84e89646375985051cfe",
+    "21869316738f2339f16d6a035d2b8ba3a9015b77",
+    "5b17963a7a11711c61ff94d1bdd1b6aabf5f3c59"
+  ],
+  "live_wayfinder_drift_check": {
+    "map_issue_1_state": "open",
+    "map_issue_1_body_sha_match": true,
+    "map_issue_1_comments": 0,
+    "decisions_checked": "30/30",
+    "decision_drift_count": 0,
+    "checked_via": "gh api (read-only)"
+  },
+  "binding_artifacts": {
+    "plan": {
+      "path": "reviews/run-002/PLAN.md",
+      "git_blob_sha": "4418a86276f173aa1ea87a8da23baf17ecd17475",
+      "sha256": "8ec0b5316627eb354f323c4d90517cc739a7d5b569b21513ee7f88db8816ef39",
+      "bytes": 37315,
+      "lines": 149
+    },
+    "policy_v2": {
+      "path": "reviews/run-002/VALIDATION-POLICY.md",
+      "git_blob_sha": "814fe884e17160e73b53d3661caae9bd0c05bd14",
+      "sha256": "14bd6155f33ec15eca2d31e84746d6c88ff955c2cb95f73438a4886ac26fc53f",
+      "bytes": 16371,
+      "lines": 59
+    },
+    "policy_transition": {
+      "path": "reviews/run-002/POLICY-TRANSITION-RECORD.md",
+      "git_blob_sha": "0b4d9852c28699b25a20a2f9518858146e1a13fb",
+      "sha256": "812e031d188926e59829a4a4da22a5a7f4842e1a79cc28d8a9eea3dfb4a79a34",
+      "bytes": 12659,
+      "lines": 62
+    },
+    "authorization": {
+      "path": "reviews/run-002/AUTHORIZATION.md",
+      "git_blob_sha": "5a060b7db26728a039cd347447ba93a5229e8e4b",
+      "sha256": "1a7e99e8f6a79e984aad1e6dffc5df33d7ed0f3db0145d1175b5403953d892df",
+      "bytes": 9927,
+      "lines": 55
+    },
+    "b2_spec": {
+      "path": "SPECIFICATION.md",
+      "git_blob_sha": "eba0c957d7a0b4fc1aa5c96c0d0699c81c1810a8",
+      "sha256": "9ac96ff86bb60bce591394cfdd5607efd658a136e63b5989899c2bf654d50557",
+      "bytes": 190344,
+      "lines": 972
+    },
+    "b2_glossary": {
+      "path": "GLOSSARY.md",
+      "git_blob_sha": "7be43fd5d47db03ef58fad35fe16ecbc8ccc60da",
+      "sha256": "719f4caebca5ce85a5cb0395946cdf547a18f696d3080962a2f47f456216ae12",
+      "bytes": 101999,
+      "lines": 1274
+    },
+    "b1_spec": {
+      "path": "SPECIFICATION.md",
+      "git_blob_sha": "626f06f5e55df0507c09931c59cceee4e9d040f0",
+      "sha256": "b4f2bee01498ecf39bc8128cd4061520b695c82c2f20e1133f9fcbb72dcc8e34",
+      "bytes": 98766,
+      "lines": 728
+    },
+    "b1_glossary": {
+      "path": "GLOSSARY.md",
+      "git_blob_sha": "bcd4dddaa1eb505381114db495534031a268697e",
+      "sha256": "5e89a6be387fc32965788c245fe0ba72e238b2b993ae0401fff3ca5061b2fa67",
+      "bytes": 63888,
+      "lines": 794
+    },
+    "policy_v1": {
+      "path": "reviews/run-001/VALIDATION-POLICY.md",
+      "git_blob_sha": "1e5f9c421f812dfa6ae9c3056f385352f7ca077e",
+      "sha256": "9f0a8df414de76ab54b1fe50c2d61cc02e94dfd76f412f21a7b940a7b075d259",
+      "bytes": 13811,
+      "lines": 73
+    },
+    "cp4_checkpoint": {
+      "path": "reviews/run-001/revision/CHECKPOINT-CP4-REVISION.md",
+      "git_blob_sha": "e0a13444d5734c5102434ddccd90c6ec6f082220",
+      "sha256": "32e46a6fc20d959c20f896f8bacd2fff5c3f537c25ffc971c893e981fff3f0ac",
+      "bytes": 9800,
+      "lines": 81
+    },
+    "b2_snapshot_json": {
+      "path": "reviews/run-001/revision/B2-SNAPSHOT.json",
+      "git_blob_sha": "757581a7f46c76dbd3d4566abb1a4d5679bb6fe3",
+      "sha256": "2c0798f0429bfc6211cc61660b30da33f11734ed9d81a6f405e05506327ddb03",
+      "bytes": 10562,
+      "lines": 343
+    },
+    "source_manifest": {
+      "path": "reviews/run-001/revision/SOURCE-MANIFEST.json",
+      "git_blob_sha": "a60c1a3ac9cd417fbdd3b92d25e25e173a598422",
+      "sha256": "261185bdae6111bcfebe3da5e337e431261a2dc75345cfefecdb40155dd9dcc1",
+      "bytes": 413620,
+      "lines": 1177
+    },
+    "change_register": {
+      "path": "reviews/run-001/revision/CHANGE-REGISTER.md",
+      "git_blob_sha": "38975f83a260be8d5d08b04efccd9bd4ae4bc026",
+      "sha256": "60bcf5e3dc69ed9f1477563aa8d0b121ea2d2f3759d42a23ee014a74fd8320c5",
+      "bytes": 72398,
+      "lines": 361
+    },
+    "change_impact_assessment": {
+      "path": "reviews/run-001/revision/CHANGE-IMPACT-ASSESSMENT.md",
+      "git_blob_sha": "91957e03358a45cddb773a98de00fafdf69c1813",
+      "sha256": "5534546d97494213c9d44fc5c5afb58acdf813d98b2d81d269b9887065ccc600",
+      "bytes": 17324,
+      "lines": 69
+    },
+    "investigations": {
+      "path": "reviews/run-001/revision/INVESTIGATIONS.md",
+      "git_blob_sha": "c7e82fc7368447d129a3403e74280fc7e24a823b",
+      "sha256": "df4d4aae1263d1f54b33744ae13a4c26d19475d018206380efefa9ab7311233e",
+      "bytes": 20855,
+      "lines": 119
+    },
+    "revalidation_inputs": {
+      "path": "reviews/run-001/revision/REVALIDATION-INPUTS.md",
+      "git_blob_sha": "4dca20113e267ec73d38ba7fccbdee06822ce9ab",
+      "sha256": "93aa099c535e1092d40f1a88c127569b7d526653e5314013218ff4e52a346672",
+      "bytes": 15726,
+      "lines": 93
+    },
+    "revision_package": {
+      "path": "reviews/run-001/revision/REVISION-PACKAGE.md",
+      "git_blob_sha": "833b3f652f5545751b13b2682776d0bc92363ab3",
+      "sha256": "1b60ea7d965dcdc7159e52660b25da7f4f1d0acab51e624b979e9407a6204693",
+      "bytes": 12763,
+      "lines": 81
+    },
+    "revision_config": {
+      "path": "reviews/run-001/revision/CONFIG-AND-AUTHORITY-RECORD.md",
+      "git_blob_sha": "ca120d0c0ae56e1034236aab4309bd2a7983a424",
+      "sha256": "609da0d1ca01e6e8bb1822ed17b14f939ef66aa6c3757b8799a72deb73e5a069",
+      "bytes": 10975,
+      "lines": 95
+    },
+    "run_001_plan": {
+      "path": "reviews/run-001/PLAN.md",
+      "git_blob_sha": "d49fdca63d6658aad414a2ccce192711cf9a3794",
+      "sha256": "f7634f97a8d0a5d28f058669655babfd3e82cc5c9ecf44e72a75017462f107ac",
+      "bytes": 33667,
+      "lines": 196
+    },
+    "run_001_consolidated_findings": {
+      "path": "reviews/run-001/CONSOLIDATED-FINDINGS.md",
+      "git_blob_sha": "ff8f312c3a1ff6b600f2c51adc9649c0916bfb22",
+      "sha256": "c8a531c8195a6ceeb5e3aa104634699d8e7a5773dedbf38850f01d899e8029bb",
+      "bytes": 76819,
+      "lines": 393
+    },
+    "adjudication_register": {
+      "path": "reviews/run-001/adjudication/ADJUDICATION-REGISTER.md",
+      "git_blob_sha": "422003cf772c2bdcc4a502008fe1bfbce4a3551e",
+      "sha256": "06eec1ded28d1b87094f25a39c2ea47a5d9335b73167d31b7ce55de8026c4fd2",
+      "bytes": 73522,
+      "lines": 388
+    }
+  },
+  "run_001_originals_and_xe": {
+    "reviews/run-001/originals/C01-original.md": {
+      "path": "reviews/run-001/originals/C01-original.md",
+      "git_blob_sha": "069bb95b642524f3873cd60689c7b7a50c3a7db2",
+      "sha256": "4aa70d625c0207e574c57c028b325a200a5d91347862adb7e94b360d824ed7a1",
+      "bytes": 148363,
+      "lines": 660
+    },
+    "reviews/run-001/originals/C02-original.md": {
+      "path": "reviews/run-001/originals/C02-original.md",
+      "git_blob_sha": "a27b88db4df67937b7fd5b6e0f6c2a553e77d266",
+      "sha256": "2277bd8b05e375750d90ab6a8842fb4e4f83b8d1ab30d12f0af83b7de32994ef",
+      "bytes": 127997,
+      "lines": 612
+    },
+    "reviews/run-001/originals/C03-original.md": {
+      "path": "reviews/run-001/originals/C03-original.md",
+      "git_blob_sha": "7e0194a37f5edc5799472e50d27defa7331bbd01",
+      "sha256": "5e26acea0d5ababd1f3a932d8214cf5a69a10ee6236ddf44fa21e7c4f78d3b50",
+      "bytes": 117835,
+      "lines": 494
+    },
+    "reviews/run-001/originals/C04-original.md": {
+      "path": "reviews/run-001/originals/C04-original.md",
+      "git_blob_sha": "5159902fc6a9872139a51706a0e73b2241b6ecb1",
+      "sha256": "06ae310557fafd83f965eb9f05c42fa8a2bc910e6c6cae25ceb229618665411d",
+      "bytes": 109699,
+      "lines": 445
+    },
+    "reviews/run-001/originals/C05-original.md": {
+      "path": "reviews/run-001/originals/C05-original.md",
+      "git_blob_sha": "f1cd79a9a46c756b6de0987e9943b6716b27f44a",
+      "sha256": "502e126de156ca2c95cbb936901730ecf7075c05600bc999ed2b656695e862b4",
+      "bytes": 98556,
+      "lines": 459
+    },
+    "reviews/run-001/cross-examination/C01-xe01.md": {
+      "path": "reviews/run-001/cross-examination/C01-xe01.md",
+      "git_blob_sha": "8f92d44e2da5078c8277955e4429eeac980413bd",
+      "sha256": "7faff14f03e32cdfa756728de41419e7545e72f330dc50546ae42def350c868c",
+      "bytes": 41545,
+      "lines": 299
+    },
+    "reviews/run-001/cross-examination/C02-xe01.md": {
+      "path": "reviews/run-001/cross-examination/C02-xe01.md",
+      "git_blob_sha": "f215fb26b31fea6f7913097ebfd39abd7a316b19",
+      "sha256": "7c985b12e233c1beb5fb7fa991d088ea9ac20383f9d4c991b9ba836ba4792f1d",
+      "bytes": 43067,
+      "lines": 250
+    },
+    "reviews/run-001/cross-examination/C03-xe01.md": {
+      "path": "reviews/run-001/cross-examination/C03-xe01.md",
+      "git_blob_sha": "7469a2bfb886496b257315bf081614942c797d9f",
+      "sha256": "2e85ab817dafd9a6b9eeb5783c7eed444b2e825927020153197f962a89ec372b",
+      "bytes": 45080,
+      "lines": 255
+    },
+    "reviews/run-001/cross-examination/C04-xe01.md": {
+      "path": "reviews/run-001/cross-examination/C04-xe01.md",
+      "git_blob_sha": "cc40f252d56b5edb14737c14f811288fe1313398",
+      "sha256": "eae968569961af244c42bc28f40b7073ed8a75df67a942850d13f305929e925a",
+      "bytes": 43104,
+      "lines": 309
+    },
+    "reviews/run-001/cross-examination/C05-xe01.md": {
+      "path": "reviews/run-001/cross-examination/C05-xe01.md",
+      "git_blob_sha": "0fc2d18b22523d880eb4d173b2eb7e80959e3c4d",
+      "sha256": "b18f6f528915264c636556768098b1114448188fb9527c45296cd7397ca74154",
+      "bytes": 42780,
+      "lines": 276
+    }
+  },
+  "clean_packet": {
+    "AUTHORITATIVE-DECISIONS-EXCERPTS.md": {
+      "path": "reviews/run-002/clean/AUTHORITATIVE-DECISIONS-EXCERPTS.md",
+      "bytes": 356470,
+      "lines": 2149,
+      "sha256": "9496bff650512471a07ab921c3dd3d118533facc3f810583fce3778f6cfd7cf8"
+    },
+    "GLOSSARY.md": {
+      "path": "reviews/run-002/clean/GLOSSARY.md",
+      "bytes": 101999,
+      "lines": 1274,
+      "sha256": "719f4caebca5ce85a5cb0395946cdf547a18f696d3080962a2f47f456216ae12"
+    },
+    "OPERATIONAL-POLICY-AND-MANDATES.md": {
+      "path": "reviews/run-002/clean/OPERATIONAL-POLICY-AND-MANDATES.md",
+      "bytes": 6688,
+      "lines": 50,
+      "sha256": "8ae68762f191f7f96982e10478af5290f41baee1dcfe347d67c1c7383b177893"
+    },
+    "SCOPE-INVENTORY.md": {
+      "path": "reviews/run-002/clean/SCOPE-INVENTORY.md",
+      "bytes": 22352,
+      "lines": 296,
+      "sha256": "38397ee652b6ac6f03a9e84c54f426ebec0ec1abd6c773597a0f39448368273c"
+    },
+    "SPECIFICATION.md": {
+      "path": "reviews/run-002/clean/SPECIFICATION.md",
+      "bytes": 190344,
+      "lines": 972,
+      "sha256": "9ac96ff86bb60bce591394cfdd5607efd658a136e63b5989899c2bf654d50557"
+    }
+  },
+  "reenumerated_scope": {
+    "requirement_groups": 130,
+    "named_invariants": 70,
+    "total_numbered_units": 200,
+    "markdown_tables": 36,
+    "glossary_concepts": 404,
+    "discrepancies_vs_b2_snapshot": 0
+  },
+  "authoritative_review_scope_inventory": "reviews/run-002/clean/SCOPE-INVENTORY.md",
+  "rv0_qc01_intake_conversation_id": "6d5c3d1e-b01a-460d-854e-06a5ce1a327f",
+  "rv0_transcript_auditability_verified": true,
+  "rv0_updated_utc": "2026-12-28T20:15:30Z"
+}
