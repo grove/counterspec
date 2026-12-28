@@ -110,7 +110,7 @@ A case that violates a universal claim within its applicable scope and condition
 A determination made by a human with the relevant **Authority** over intent, policy, priorities, or trade-offs. It may establish what has been decided within that scope, but does not by itself establish factual claims.
 
 **Risk Acceptance**:
-An **Authorized Decision** to proceed despite a specified unresolved risk or uncertainty within the decision-maker's authority. It does not transform an unverified **Assumption** or **Hypothesis** into an established fact.
+An **Authorized Decision** to proceed despite a specified unresolved risk or uncertainty within the decision-maker's authority, preserving the finding, evidence, severity, rationale and residual uncertainty. It does not transform an unverified **Assumption** or **Hypothesis** into an established fact, establish correction, or automatically pass a validation gate.
 
 **Informational Authority**:
 A source's legitimate relevance to establishing a rule, fact, or constraint within its domain. It does not confer **Operational Authority** over CounterSpec or its agents.
@@ -401,7 +401,7 @@ The logical role responsible for review protocol integrity, shared baseline, cri
 The logical review role that gathers and examines authorized **Evidence** or factual premises relevant to a review. It does not independently settle choices of intent or priorities.
 
 **Adjudicator**:
-The logical review role that examines findings, supporting or conflicting evidence, and competing arguments to facilitate their disposition within applicable authority. It does not assume human authority over intent or risk.
+The logical review role that examines findings, supporting or conflicting evidence, and competing arguments to facilitate their disposition within applicable authority. It does not assume human authority over intent or risk, and any relevant overlap with a contested finding's author must be disclosed.
 
 **Adjudication Handoff**:
 The presentation of consolidated findings, preserved contributions, evidence, uncertainty, coverage limitations, and outstanding decision needs to the adjudication process.
@@ -447,3 +447,14 @@ A preserved account of review progress sufficient to resume responsibly across s
 
 **Protocol Invariant**:
 A property required of CounterSpec's own **Adversarial Review Protocol** across applicable executions, irrespective of harness, execution strategy, review rounds, or representation. It is distinct from an invariant of a specification being reviewed.
+
+## Adjudication
+
+**Adjudication**:
+Evidence- and authority-based evaluation of a **Finding** and determination of its appropriate disposition, preserving the distinction between claim substantiation, authorized decisions, and verified resolution. It is not a majority vote or automatic specification validation.
+
+**Evidential Adjudication**:
+Evaluation of a claim's **Evidential State** against applicable evidence, conditions, reasoning, and counterevidence, including relevant **Reasoned Dissent**. It is distinct from deciding what ought to be done about the claim.
+
+**Delegated Authority**:
+Explicitly granted permission for an agent or role to make particular determinations or apply previously authorized decisions within defined boundaries. It does not confer authority over unstated intent, new trade-offs, unsupported factual claims, or risk acceptance beyond that mandate.
