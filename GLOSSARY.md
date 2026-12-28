@@ -90,6 +90,9 @@ _Avoid_: Descriptive Claim
 A conclusion inferred from identifiable premises through a stated reasoning or formal relationship, with an applicable scope. Its validity does not establish that the premises are factually true or authorized.
 _Avoid_: Verified fact (when the premises are unestablished)
 
+**Derivation Check**:
+Examination of whether a proposed conclusion follows from its identified premises under applicable logical relationships and conditions.
+
 **Provenance**:
 The traceable origin of **Evidence**, including source identity, relevant location, version or date, conditions, and known limitations where applicable. Missing or unverifiable provenance is distinct from established provenance.
 
@@ -101,6 +104,9 @@ An apparent incompatibility between evidence or conclusions relevant to the same
 
 **Evidential Dispute**:
 A reasoned disagreement concerning the support, applicability or logical implications of **Evidence** relevant to a claim.
+
+**Dispute Clarification**:
+Identification of the contested propositions, premises, applicable conditions and competing arguments underlying a dispute.
 
 **Material Uncertainty**:
 Insufficiently established information or interpretation whose resolution could materially affect a **Specification** or its assurance. Establishing the existence of uncertainty does not itself establish an underlying defect.
@@ -531,6 +537,9 @@ An assessment in which a **Specification Author** evaluates material within thei
 
 **Independent Assessment Review**:
 Substantive scrutiny of an assessment, its evidence and reasoning by a participant with **Non-Author Eligibility** for the assessed scope and applicable **Assessment Independence**. It independently assesses the merits rather than merely endorsing the conclusion. It considers relevant contrary evidence and conflicting contributions or responsibilities; post-disclosure assessment is distinct from independent initial examination.
+
+**Independent Dispute Assessor**:
+A participant with applicable **Non-Author Eligibility** and **Assessment Independence**, responsible for substantively examining a dispute without acting as a deciding vote.
 
 **Provisional Assessment**:
 A preliminary or limited assessment not yet established as satisfying the applicable requirements for a definitive evidential judgment or **Validation Result**. It may preserve useful evidence and reasoning without claiming definitive or independent assurance.
