@@ -830,6 +830,15 @@ Benchmark cases used to estimate variability, test experimental feasibility, and
 **Held-Out Evaluation Corpus**:
 Benchmark cases reserved for evaluating frozen configurations and predefined criteria rather than tuning those configurations. Related specification variants remain separated from development and pilot cases by keeping their originating case families together.
 
+**Active Held-Out Corpus**:
+A **Held-Out Evaluation Corpus** reserved for current or planned controlled evaluation whose required exposure protections remain in effect.
+
+**Evaluation Storage Boundary**:
+The enforced separation between publishable evaluation assets, protected benchmark material and restricted **Reference Assessments**.
+
+**Public Evaluation Asset**:
+Evaluation material authorized for publication without compromising active held-out evaluation integrity.
+
 **Benchmark Contamination**:
 Exposure to or dependence on benchmark cases, reference answers, or related development material that undermines the intended independence of an evaluation. Possible contamination remains an evaluation limitation rather than being presumed absent.
 
