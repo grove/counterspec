@@ -218,3 +218,29 @@ An **Intent Alignment Defect** in which an applicable **Policy** is incorrectly 
 
 **Goal Displacement**:
 An **Intent Alignment Defect** in which satisfaction of a **Requirement**, metric, or proxy fails to fulfill the underlying **Goal** it is intended to represent.
+
+### Applying the taxonomy
+
+**Defect Claim**:
+An assertion that a **Specification Defect** exists in a **Specification Snapshot**, referring to affected items, relationships, or missing behavior. It may be a **Hypothesis** for investigation or a **Substantiated Defect Claim**.
+
+**Substantiated Defect Claim**:
+A **Defect Claim** supported by class-appropriate evidence or examinable reasoning that establishes a material flaw under identified applicable conditions. It does not imply that every possible consequence or resolution has been established.
+
+**Materiality**:
+The relevance of an alleged flaw to intended behavior, applicable constraints, or the assurance provided by a specification. It is distinct from the magnitude of potential consequences.
+
+**Severity**:
+The magnitude or seriousness of the potential consequences of a **Specification Defect**, assessed in its context independently of defect classification and evidential support.
+
+**Root Cause**:
+An evidenced underlying defect or condition that gives rise to one or more **Defect Manifestations**.
+
+**Defect Manifestation**:
+A distinct expression or consequence of a **Specification Defect**, potentially sharing a **Root Cause** with other manifestations.
+
+**Defect Taxonomy**:
+CounterSpec's versioned, extensible vocabulary of defect families and classes. A **Specification Defect** may have overlapping or provisional classifications, or remain unclassified when the taxonomy is insufficient.
+
+**Negative Control**:
+A specification example expected not to exhibit a particular defect class within its assessed scope, used to evaluate whether a critic incorrectly identifies legitimate behavior or uncertainty as a defect.
