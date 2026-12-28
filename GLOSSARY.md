@@ -523,3 +523,39 @@ An independently established target defect within a **Reference Assessment**, id
 
 **Dogfooding Case Study**:
 A longitudinal examination of CounterSpec's use on its own evolving specification, capturing practical discoveries, decisions, effort and workflow limitations. It is distinct from a controlled, answer-withheld benchmark.
+
+**Experimental Configuration**:
+An identifiable arrangement of reviewer roles, models, mandates, context exposure, methods, and resources being compared in an evaluation. Configurations may vary deliberately selected factors while sharing comparable benchmark conditions.
+
+**Budget-Matched Comparison**:
+A comparison of **Experimental Configurations** under comparable computational and investigation resource budgets, designed to separate architectural effects from additional expenditure of resources.
+
+**Cost-Aware Comparison**:
+A comparison of **Experimental Configurations** in practical deployment conditions that records actual resource usage and outcomes rather than requiring equal budgets.
+
+**Defect Matching**:
+Assessment of whether a reported valid defect claim corresponds to a **Reference Defect**, based on semantic equivalence, applicable scope and conditions, and sufficient substantiation. Partial matches, novel discoveries, duplicates and unresolved claims remain distinguishable.
+
+**Reference Defect Recall**:
+The fraction of eligible **Reference Defects** matched by distinct valid discoveries in an evaluation. It measures coverage of the reference set, not necessarily all defects in the specification.
+
+**Adjudicated Precision**:
+The fraction of assessed distinct claimed defects established as valid, excluding unresolved claims from the point estimate while explicitly reporting their number and effects on uncertainty.
+
+**Negative-Control False-Positive Rate**:
+The fraction of evaluated **Negative Controls** incorrectly flagged as containing the targeted defect under their specified conditions.
+
+**Unresolved Claim Rate**:
+The fraction of assessed or reported claims whose validity remains unresolved under the evaluation protocol, with the denominator explicitly stated.
+
+**Defect-Class Coverage**:
+Discovery performance across the relevant classes in the **Defect Taxonomy**, rather than treating all discoveries as one undifferentiated total.
+
+**Phase Contribution**:
+The incremental discoveries, corroborations, valid or invalid claims retained or rejected, and other observable outcomes associated with a review phase. It is distinct from proof that the phase caused every observed difference.
+
+**Conformance Assessment**:
+An evidence-based assessment of a **Review Run** against its applicable protocol, independence and adjudication invariants, distinguishing established conformance, violations and insufficient evidence.
+
+**Cost per Distinct Valid Defect**:
+The computational or monetary resource expenditure of an evaluation divided by its number of distinct valid defect discoveries, with the cost unit and scope explicit. It is undefined when no valid defects are discovered.
