@@ -778,6 +778,9 @@ A distinct **Validation Gate** evaluation against a newly authorized successor *
 **Validation Result**:
 A recorded outcome of evaluating a **Validation Gate**, bound to its specification snapshot, policy, scope and supporting assurance package. Pass means all applicable mandatory conditions are established as satisfied; Fail means at least one is demonstrably violated; Unresolved means satisfaction is insufficiently established without an established failing condition. Not evaluated is distinct from Unresolved.
 
+**Framing Invariance**:
+The property that equivalent evidence, obligations, authorization and **Assurance Context** yield equivalent validation outcomes regardless of the representation of findings.
+
 **Qualified Pass**:
 A passing **Validation Result** bounded by its applicable intended use, scope, policy and disclosed permitted residual risks or restrictions. Pending mandatory conditions do not qualify for a pass.
 
@@ -795,6 +798,9 @@ A **Gate Condition** that cannot be treated as satisfied through **Risk Acceptan
 
 **Blocking Finding**:
 A **Finding** that prevents a passing **Validation Result** under the applicable **Validation Policy**, because it establishes a violation or leaves a mandatory condition unresolved. Blocking is distinct from the finding's **Severity Assessment** or **Finding Disposition**.
+
+**Blocking Uncertainty**:
+**Material Uncertainty** that prevents establishing satisfaction of an applicable mandatory **Gate Condition**.
 
 **Residual Risk**:
 Risk or material uncertainty remaining after examination, adjudication, correction or mitigation, within an identified scope and intended use. Its acceptance does not establish the truth or resolution of the underlying claim.
