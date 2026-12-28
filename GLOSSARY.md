@@ -125,13 +125,16 @@ A case that violates a universal claim within its applicable scope and condition
 A determination made by a human with the relevant **Authority** over intent, policy, priorities, or trade-offs. It may establish what has been decided within that scope, but does not by itself establish factual claims.
 
 **Risk Acceptance**:
-An **Authorized Decision** to proceed despite a specified unresolved risk or uncertainty within the decision-maker's authority, preserving the finding, evidence, severity, rationale and residual uncertainty. It does not transform an unverified **Assumption** or **Hypothesis** into an established fact, establish correction, or automatically pass a validation gate.
+An **Authorized Decision** accepting specified residual risk or uncertainty within applicable policy and the decision-maker's **Authority**, preserving the finding, evidence, severity, rationale and residual uncertainty. It is distinct from **Proceed Authorization**. It does not transform an unverified **Assumption** or **Hypothesis** into an established fact, establish correction, or automatically pass a validation gate.
 
 **Informational Authority**:
 A source's legitimate relevance to establishing a rule, fact, or constraint within its domain. It does not confer **Operational Authority** over CounterSpec or its agents.
 
 **Operational Authority**:
 Authorization to govern CounterSpec's review protocol, actions, or access. **Informational Authority** alone does not confer permission to direct those actions.
+
+**Binding Operational Constraint**:
+An applicable constraint governing whether a particular activity may legitimately take place.
 
 **Review Limitation**:
 A material boundary or constraint on the assurance provided by a specification review, such as inaccessible evidence, unresolved conflicts, uncertain premises, or limits of coverage.
@@ -843,6 +846,9 @@ The evidence-based assessment of a **Gate Condition** as satisfied, violated, un
 
 **Non-waivable Condition**:
 A **Gate Condition** that cannot be treated as satisfied through **Risk Acceptance** or **Proceed Authorization**, including foundational integrity requirements and applicable mandatory constraints beyond the decision-maker's **Authority**.
+
+**Assurance Integrity Condition**:
+A foundational **Non-waivable Condition** governing the truthfulness and evidential integrity of an assurance claim.
 
 **Blocking Finding**:
 A **Finding** that prevents a passing **Validation Result** under the applicable **Validation Policy**, because it establishes a violation or leaves a mandatory condition unresolved. Blocking is distinct from the finding's **Severity Assessment** or **Finding Disposition**.
