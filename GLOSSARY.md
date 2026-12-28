@@ -347,6 +347,9 @@ A supported objection or alternative interpretation that remains unresolved desp
 An identifiable review record expressing one coherent, independently adjudicable material claim or concern about a **Specification Snapshot** within its **Review Scope**, including suspected or substantiated defects, evidence conflicts, or material uncertainty. It is distinct from the underlying defect and anchors the claimed affected items, relationships, or missing behavior.
 _Avoid_: Specification Defect (when referring to the record rather than the underlying flaw)
 
+**Finding Originator**:
+A participant responsible for originating an identifiable **Finding**. This relationship is distinct from **Authorship** of the reviewed specification material.
+
 **Review Contribution**:
 An identifiable discovery, corroboration, challenge, qualification, or other relevant contribution associated with a **Finding**, traceable to its critic, review examination, and supporting evidence. Consolidation must preserve individual contributions and their independence provenance.
 
@@ -431,7 +434,13 @@ The logical role responsible for review protocol integrity, shared baseline, cri
 The logical review role that gathers and examines authorized **Evidence** or factual premises relevant to a review. It does not independently settle choices of intent or priorities.
 
 **Adjudicator**:
-The logical review role that examines findings, supporting or conflicting evidence, and competing arguments to facilitate their disposition within applicable authority. It does not assume human authority over intent or risk, and any relevant overlap with a contested finding's author must be disclosed.
+The logical review role that examines findings, supporting or conflicting evidence, and competing arguments to facilitate their disposition within applicable authority. It does not assume human authority over intent or risk, and relevant overlaps with a **Finding Originator** of a contested finding or a **Specification Author** of the assessed material must be disclosed.
+
+**Assessment Independence**:
+The independence of an evidential or validation assessment from conflicting contributions and responsibilities, including **Authorship** of the material being assessed. Disclosure of a conflict or **Role Overlap** alone does not establish independence.
+
+**Role Overlap**:
+Participation by the same actor in multiple logical roles within an assurance workflow. It is distinct from decision authority and does not by itself establish or invalidate independence.
 
 **Adjudication Handoff**:
 The presentation of consolidated findings, preserved contributions, evidence, uncertainty, coverage limitations, and outstanding decision needs to the adjudication process.
@@ -642,6 +651,9 @@ A required condition of the evaluation methodology that protects answer isolatio
 
 **Validation Gate**:
 An evidence-based evaluation of whether an identified **Specification Snapshot** satisfies the mandatory conditions of an applicable **Validation Policy** for its stated intended use and scope. Passing does not establish absolute correctness, completeness, or correctness of a future implementation.
+
+**Validation Evaluator**:
+The logical role responsible for assessing **Gate Conditions** against applicable evidence and deriving the **Validation Result** for the identified snapshot, scope, intended use and **Validation Policy**. It is distinct from the **Adjudicator**, experimental evaluation roles and human authority over intent, trade-offs or risk.
 
 **Validation Policy**:
 A versioned, authorized set of acceptance criteria for a defined intended use and scope, including required examination and independence, blocking conditions, permitted residual risk and revalidation requirements. It is established before review and cannot be silently weakened to obtain a passing result.
