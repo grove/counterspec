@@ -40,6 +40,15 @@ An individually identifiable semantic unit of a **Specification Snapshot** that 
 **Acceptance Status**:
 The authority-grounded adoption state of a **Specification Item**, distinct from evidential support, challenge, modality and correctness. Its logical states are Proposed (candidate awaiting authorized adoption), Accepted (adoption established through applicable authority), Rejected (adoption explicitly declined by applicable authority), Superseded (previously accepted item replaced by an applicable authorized decision), Unestablished (actual acceptance status cannot be established from available information), and Not applicable (the item does not express a proposition or provision eligible for adoption). Acceptance does not in itself establish factual truth or specification correctness.
 
+**Acceptance Transition**:
+A traceable change or reconciliation of **Acceptance Status** supported by applicable **Authority** or **Evidence** of existing authority.
+
+**Acceptance Provenance**:
+The identifiable decisions, authoritative sources, interpretations and derivations establishing an item's adoption state.
+
+**Acceptance Applicability**:
+The continued validity of an item's authorization within the relevant snapshot, scope, conditions and authority.
+
 **Challenge Status**:
 Whether an item is subject to an outstanding substantive challenge, independently of its **Acceptance Status**.
 
@@ -96,6 +105,9 @@ _Avoid_: Assumption (when no proposition has been adopted)
 
 **Unknown Resolution**:
 The evidenced or authorized resolution of an **Unknown**, preserving its history and links to resulting conclusions or **Specification Items**. An **Unknown** has the **Acceptance Status** Not applicable; its resolution is a distinct lifecycle.
+
+**Unknown Resolution Status**:
+The independent lifecycle state of an **Unknown**: Open (material uncertainty remains unresolved), Resolved (applicable evidence or an authorized decision answers the question), or Retired (the question is demonstrably no longer relevant within the identified scope, without claiming it was answered). A partially answered question remains Open while material uncertainty persists; previously resolved or retired questions may be reopened.
 
 **Formal Representation**:
 An optional machine-checkable or mathematical expression of one or more **Specification Items**, traceable to the items it represents. Verification of the representation does not by itself validate the underlying human intent.
