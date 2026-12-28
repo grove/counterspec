@@ -1082,6 +1082,15 @@ A traceable mapping of logical artifact categories to their **Canonical Target R
 **Artifact Payload**:
 The original content of an artifact, distinguishable from structured metadata and provenance records describing it.
 
+**Structured Artifact Record**:
+A schema-governed, machine-readable representation of the logical contents or metadata of a **Portable Artifact**.
+
+**Artifact Manifest**:
+A structured record identifying a collection of artifacts, their versions, membership and relationships.
+
+**Artifact Reference**:
+A traceable link to an identifiable artifact or source, preserving the relevant version, provenance and relationship.
+
 **Artifact Schema**:
 A versioned structural contract for representing a type of structured **Portable Artifact**, including its required fields and relationships. Structural conformance does not establish the truth, authority or epistemic adequacy of its contents.
 
