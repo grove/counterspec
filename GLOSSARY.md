@@ -425,6 +425,15 @@ A qualitative characterization of **Evidential Support**: unassessed, insufficie
 **Severity Assessment**:
 A contextually justified assessment of **Severity** assuming the alleged defect claim is valid, expressed as critical, high, medium, low, or unknown. Severity is not a measure of evidential confidence.
 
+**Adjudicated Severity Assessment**:
+A **Severity Assessment** established through evidence-based adjudication under applicable authority and independence requirements.
+
+**Severity Threshold**:
+A severity-category boundary at which an applicable **Validation Policy** assigns materially different treatment.
+
+**Consequential Severity Change**:
+A revision of a **Severity Assessment** that materially affects applicable blocking, risk acceptance or disposition requirements.
+
 **Proposed Next Action**:
 A suggested investigation, clarification, human decision, specification revision, or formal analysis associated with a **Finding**, distinct from authorized action or **Finding Resolution**.
 
