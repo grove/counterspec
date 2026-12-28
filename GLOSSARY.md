@@ -49,6 +49,15 @@ The identifiable decisions, authoritative sources, interpretations and derivatio
 **Acceptance Applicability**:
 The continued validity of an item's authorization within the relevant snapshot, scope, conditions and authority.
 
+**Acceptance Record**:
+An auditable account of a **Specification Item**'s **Acceptance Status**, provenance, scope, conditions, history and outstanding challenges.
+
+**Acceptance Applicability Assessment**:
+Examination of whether an existing authorization remains applicable to an identified item, snapshot and context.
+
+**Acceptance Integrity**:
+Preservation of valid adoption semantics, authority, epistemic separation, challenge history and traceability across specification evolution.
+
 **Challenge Status**:
 Whether an item is subject to an outstanding substantive challenge, independently of its **Acceptance Status**.
 
