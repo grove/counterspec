@@ -662,7 +662,7 @@ Participation by the same actor in multiple logical roles within an assurance wo
 The presentation of consolidated findings, preserved contributions, evidence, uncertainty, coverage limitations, and outstanding decision needs to the adjudication process.
 
 **Review Completion**:
-A **Review Run** having reached its specified stopping conditions, with its actual coverage and limitations recorded. Completion, a limited or interrupted examination, adjudicating findings, and satisfying the specification validation gate are distinct outcomes.
+A **Review Run** having reached a completed **Stopping Reason** (planned examination accounted for, or no further justified authorized investigation within the plan), with its actual coverage and limitations recorded. Completion is distinct from a paused run (awaiting human decision), a stopped-incomplete run (exhausted resource budget or external limitation), adjudicating findings, and satisfying the specification validation gate.
 
 **Examination Method**:
 A concrete way of challenging a specification, claim, premise, or relationship in pursuit of a **Critic Mandate**, such as searching for counterexamples, competing interpretations, incompatible obligations, or grounding failures.
@@ -728,7 +728,7 @@ The auditable collection or references to the **Review Baseline**, **Review Conf
 An identifiable examination or follow-up within a review, undertaken for a stated objective against an applicable **Review Baseline**, with its plan, disclosure history and outcomes preserved. Further rounds may include fresh isolated **Examination Attempts** after earlier disclosure, but do not automatically constitute **Independent Initial Examinations** or retrospectively change earlier coverage or records.
 
 **Decision Request**:
-An explicit question necessitating authorized judgment or permission, with affected snapshot, items and findings, relevant evidence and uncertainty, possible alternatives and consequences where known, and the authority required. It is distinct from a **Finding** or a factual investigation.
+An explicit question necessitating authorized judgment or permission, with affected snapshot, items and findings, relevant evidence and uncertainty, possible alternatives and consequences where known, and the authority required. It shares a traceable logical core with **Decision Referral** (see **Request–Referral Correspondence**), with adjudication references optional for pre-adjudication requests and required for workflow referrals; it is distinct from a **Finding** or a factual investigation.
 
 **Baseline Change**:
 A change to a **Review Baseline**, including material specification, scope, or contextual changes that require an explicitly identified successor baseline and reassessment of affected work. Earlier records are not silently rewritten or carried forward as if conditions were unchanged.
@@ -752,7 +752,7 @@ A **Disclosure Cohort** undertaking fresh independent examination of changed and
 A snapshot-specific plan identifying predecessor and successor snapshots, applicable authorized **Validation Policy**, **Impacted Scope**, proposed evidence reuse, additional examination, **Correction Verification**, coverage reconciliation and successor gate evaluation responsibilities. Further material revisions require renewed impact assessment and applicable replanning.
 
 **Stopping Reason**:
-The recorded reason a review examination stops or pauses, such as planned work accounted for, no further justified investigation within the plan, awaiting a human decision, exhausted resource budget, or external limitation. It does not itself establish specification validation.
+The recorded reason a review examination stops or pauses, partitioned into completed reasons (planned examination accounted for; no further justified authorized investigation), paused/awaiting-input reasons (awaiting a human decision), and stopped-incomplete reasons (exhausted resource budget; external limitation). Only completed reasons satisfy **Review Completion**, and no stopping reason by itself establishes specification validation.
 
 **Pre-adjudication Decision Request**:
 A **Decision Request** requiring authorized human determination before applicable adjudication, routed without bypassing disclosure or authority boundaries.
@@ -888,7 +888,7 @@ Discovery performance across the relevant classes in the **Defect Taxonomy**, ra
 The incremental discoveries, corroborations, valid or invalid claims retained or rejected, and other observable outcomes associated with a review phase. It is distinct from proof that the phase caused every observed difference.
 
 **Conformance Assessment**:
-An evidence-based assessment of a **Review Run** against its applicable protocol, independence and adjudication invariants, distinguishing established conformance, violations and insufficient evidence.
+An evidence-based assessment of a **Review Run** against all applicable CounterSpec invariants exercised in that run—including protocol, independence, adjudication, portability, formalization, validation, and integration invariants—distinguishing established conformance, violations and insufficient evidence.
 
 **Cost per Distinct Valid Defect**:
 The computational or monetary resource expenditure of an evaluation divided by its number of distinct valid defect discoveries, with the cost unit and scope explicit. It is undefined when no valid defects are discovered.
@@ -1111,7 +1111,7 @@ Traceable semantic relationships between **Decision Requests**, **Decision Needs
 Assessment of outstanding and answered **Decision Requests** against applicable authority, scope, evidence, existing decisions and remaining **Decision Needs**.
 
 **Decision Referral**:
-A structured handoff of an identified **Decision Need** to a decision-making workflow, preserving its question, originating snapshot, affected items, related findings, evidence and uncertainty, relevant alternatives, material consequences, authority and dependencies.
+A structured post-adjudication handoff of an identified **Decision Need** to a decision-making workflow, preserving its question, originating snapshot, affected items, related findings, adjudication references, evidence and uncertainty, relevant alternatives, material consequences, authority, dependencies, and any originating **Decision Request** references (see **Request–Referral Correspondence**).
 
 **Escalation Integrity**:
 Preservation of timing, disclosure, authority, review continuity, traceability and reconciliation requirements throughout decision escalation.
@@ -1203,7 +1203,7 @@ Execution of portions of a CounterSpec review across different **Agent Harnesses
 A restriction, failure or unestablished capability affecting an execution's ability to fulfil an applicable obligation of the **Harness Adapter Contract**, protocol or policy. It is recorded and assessed for its effect on conformance, adjudication and validation rather than silently waived.
 
 **Release Manifest**:
-An identified description of a CounterSpec release's applicable component versions, including skills, role mandates, protocols, artifact schemas, policies, adapters, integration contracts and declared compatibility requirements.
+An identified description of a CounterSpec release's applicable component versions, including skills, role mandates, protocols, artifact schemas, policies, versioned **Defect Taxonomy**, canonical glossary vocabulary, adapters, integration contracts and declared compatibility requirements.
 
 **Artifact Compatibility**:
 The ability to exchange or interpret versions of a **Portable Artifact** without losing required meaning, identity, provenance or relationships. Versions requiring conversion or reassessment are distinguishable from directly compatible versions.
@@ -1260,6 +1260,9 @@ An admissible case or behavior within a **Formal Representation** that violates 
 
 **Counterexample Applicability Assessment**:
 Assessment of whether a **Model Counterexample** corresponds to an applicable specification scenario, preserving the relevant premises, modeled behavior, traceability, property, evidence and material consequences. It distinguishes applicable challenges from abstraction artifacts and concerns whose applicability remains unestablished.
+
+**Witness Applicability Assessment**:
+Assessment of whether an existential reachability, satisfiability, or non-vacuity witness in a **Formal Representation** (particularly under an overapproximation) corresponds to an admissible specification scenario under stated premises, distinguishing genuine specification witnesses from spurious abstraction artifacts and unestablished cases.
 
 **Formal Analysis Record**:
 The auditable record of a **Formal Analysis**, identifying the specification snapshot, representation/version, formalization scope, property, premises, fidelity assessment, abstraction, bounds, method and configuration, result, available proof or witness evidence, limitations, dependencies and reassessment triggers. It supplies traceable evidence to the existing **Evidence Record** model rather than replacing it.
