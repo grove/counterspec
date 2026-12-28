@@ -38,7 +38,10 @@ _Avoid_: Requirement (when acceptance has not been established)
 An individually identifiable semantic unit of a **Specification Snapshot** that preserves its meaning and qualifiers and can be independently examined and traced to its **Source Statements** and **Interpretations**, or explicitly identified as lacking provenance. Its semantic type and **Acceptance Status** are distinct.
 
 **Acceptance Status**:
-The state of acceptance, challenge, or unresolvedness of a **Specification Item**, independent of its semantic type. Acceptance does not in itself establish that a claim is true or that the specification is correct.
+The authority-grounded adoption state of a **Specification Item**, distinct from evidential support, challenge, modality and correctness. Its logical states are Proposed (candidate awaiting authorized adoption), Accepted (adoption established through applicable authority), Rejected (adoption explicitly declined by applicable authority), Superseded (previously accepted item replaced by an applicable authorized decision), Unestablished (actual acceptance status cannot be established from available information), and Not applicable (the item does not express a proposition or provision eligible for adoption). Acceptance does not in itself establish factual truth or specification correctness.
+
+**Challenge Status**:
+Whether an item is subject to an outstanding substantive challenge, independently of its **Acceptance Status**.
 
 **Requirement**:
 A **Specification Item** expressing a proposed or accepted obligation on the intended system, including required behavior, constraints, or eventual outcomes.
@@ -81,12 +84,18 @@ _Avoid_: Implementation requirement (when referring to the underlying rule)
 A **Specification Item** expressing a proposition about the relevant context or system on which the **Specification** relies, whose truth must not be presumed solely because it appears in the specification.
 _Avoid_: Verified fact (unless independently established)
 
+**Authorized Reliance**:
+Explicitly or traceably authorized reliance on an **Assumption** within defined scope and conditions, without establishing its factual truth.
+
 **Unestablished Premise**:
 A relied-upon proposition whose truth or falsity has not been established by applicable **Evidence** or reasoning.
 
 **Unknown**:
 A **Specification Item** expressing an unresolved question or uncertainty relevant to the **Specification** that may require investigation or a human decision.
 _Avoid_: Assumption (when no proposition has been adopted)
+
+**Unknown Resolution**:
+The evidenced or authorized resolution of an **Unknown**, preserving its history and links to resulting conclusions or **Specification Items**. An **Unknown** has the **Acceptance Status** Not applicable; its resolution is a distinct lifecycle.
 
 **Formal Representation**:
 An optional machine-checkable or mathematical expression of one or more **Specification Items**, traceable to the items it represents. Verification of the representation does not by itself validate the underlying human intent.
