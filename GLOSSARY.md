@@ -712,6 +712,15 @@ Authorized, versioned change of a **Validation Policy**, preserving historical p
 **Policy Relaxation**:
 Reduction of applicable acceptance or assurance requirements relative to an earlier **Validation Policy** for comparable circumstances. Post-review relaxation for an unchanged material **Assurance Context** is prohibited; a legitimately different context may justify a new policy and distinct evaluation without rewriting the earlier result.
 
+**Policy Impact Assessment**:
+Assessment of how **Policy Evolution** affects existing evidence, examinations, decisions, **Risk Acceptance Records**, applicable gate conditions and assurance obligations. Historical records retain their original policy provenance; continued applicability is established rather than assumed.
+
+**Condition Correspondence**:
+A traceable relationship between predecessor and successor **Gate Conditions**, distinguishing unchanged, modified, newly introduced and no-longer-applicable conditions and their evidence dependencies. Correspondence alone does not establish satisfaction of a successor condition.
+
+**Evidence Reuse Assessment**:
+Evidence-based determination of whether earlier **Evidence** remains applicable and sufficient for a successor requirement, considering provenance, scope, premises, conditions, reliability and the actual examination or assessment that produced it. Evidence reuse is distinct from transferring a prior condition assessment or **Validation Result**.
+
 **Validation Result**:
 A recorded outcome of evaluating a **Validation Gate**, bound to its specification snapshot, policy, scope and supporting assurance package. Pass means all applicable mandatory conditions are established as satisfied; Fail means at least one is demonstrably violated; Unresolved means satisfaction is insufficiently established without an established failing condition. Not evaluated is distinct from Unresolved.
 
