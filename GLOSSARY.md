@@ -231,7 +231,7 @@ A **Defect Claim** supported by class-appropriate evidence or examinable reasoni
 The relevance of an alleged flaw to intended behavior, applicable constraints, or the assurance provided by a specification. It is distinct from the magnitude of potential consequences.
 
 **Severity**:
-The magnitude or seriousness of the potential consequences of a **Specification Defect**, assessed in its context independently of defect classification and evidential support.
+The magnitude or seriousness of the potential consequences of a **Specification Defect** if the claim is valid, assessed in its context independently of classification and evidential support.
 
 **Root Cause**:
 An evidenced underlying defect or condition that gives rise to one or more **Defect Manifestations**.
@@ -334,3 +334,24 @@ A recorded determination about how a **Finding** is to be handled, distinct from
 
 **Finding Resolution**:
 The state or outcome of addressing the underlying concern represented by a **Finding**. A disposition such as **Risk Acceptance** does not by itself establish that the underlying defect has been corrected.
+
+**Finding Identity**:
+An identifiable reference to a **Finding** that remains stable as its classification, evidence, or disposition evolves.
+
+**Finding Claim**:
+The precise assertion or concern expressed by a **Finding**, including relevant conditions, assumptions, expected behavior or governing constraint, alleged divergence, and material consequences. It is distinguishable from the evidence and reasoning offered in its support.
+
+**Evidence Record**:
+An identifiable record of **Evidence** with **Provenance** and any relevant access limitations, capable of being referenced by multiple findings. Claim-specific **Evidence Assessments** preserve how that evidence bears on each distinct claim.
+
+**Counterexample Record**:
+An identifiable account of a proposed or demonstrated **Counterexample**, preserving its premises, applicable conditions, scenario, resulting behavior, violated property, and reproducibility or limitations where relevant. Its conditional, hypothetical, or demonstrated nature remains explicit.
+
+**Evidential State**:
+A qualitative characterization of **Evidential Support**: unassessed, insufficient, substantiated, or refuted, with a supporting rationale. **Evidence Conflicts** and **Reasoned Dissent** remain independently visible; insufficient support does not imply refutation.
+
+**Severity Assessment**:
+A contextually justified assessment of **Severity** assuming the alleged defect claim is valid, expressed as critical, high, medium, low, or unknown. Severity is not a measure of evidential confidence.
+
+**Proposed Next Action**:
+A suggested investigation, clarification, human decision, specification revision, or formal analysis associated with a **Finding**, distinct from authorized action or **Finding Resolution**.
