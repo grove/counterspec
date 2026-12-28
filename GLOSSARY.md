@@ -739,3 +739,32 @@ An evidence-based assessment of a **Harness Adapter** against its applicable **H
 
 **Portability Invariant**:
 A required property of the **Portable Core** and its applicable execution and integration realizations protecting dependency direction, canonical semantics, artifact identity, authority, independence, limitation disclosure, continuity and evidence-bounded compatibility claims.
+
+## Optional formalization
+
+**Formal Analysis**:
+Examination of a **Formal Representation** and specified properties through explicit mathematical reasoning or machine-checkable methods. Its **Logical Assurance** is bounded by the model, premises, analysis scope and method, rather than establishing empirical or normative assurance.
+
+**Formalization Target**:
+An identified specification property or logical relationship selected for optional **Formal Analysis**, such as consistency, safety, reachability, progress, non-vacuity or logical implication.
+
+**Formalization Scope**:
+The explicitly bounded specification items, selected interpretations, premises, environmental assumptions, modeled behaviors and excluded aspects to which a **Formal Representation** and associated analysis apply.
+
+**Consistency**:
+The joint satisfiability of applicable modeled constraints under identified premises and conditions. Consistency in a representation does not itself establish external feasibility, completeness or alignment with intent.
+
+**Safety Property**:
+A property requiring that an identified prohibited condition, event or behavior never occur within the applicable modeled scope and premises.
+
+**Reachability Property**:
+A property concerning whether a specified state or scenario can be reached through an admissible modeled behavior from the applicable starting conditions. Possibility of reaching an outcome is distinct from a guarantee of eventual progress.
+
+**Progress Property**:
+A property requiring an identified outcome to occur eventually under applicable modeled conditions and assumptions. Its assurance is conditional on the relevant environmental and execution premises.
+
+**Non-vacuity Check**:
+An examination of whether a claimed property meaningfully exercises its intended guarantee, including whether relevant triggering conditions or required scenarios can occur. Syntactic satisfaction alone does not establish meaningful assurance.
+
+**Logical Implication**:
+A logical relationship in which a conclusion holds whenever its identified premises hold under the applicable interpretation and scope. Establishing the implication does not independently establish the truth or authorization of those premises.
