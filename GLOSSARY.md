@@ -44,6 +44,9 @@ The state of acceptance, challenge, or unresolvedness of a **Specification Item*
 A **Specification Item** expressing a proposed or accepted obligation on the intended system, including required behavior, constraints, or eventual outcomes.
 _Avoid_: Goal, preference (when an obligation is intended)
 
+**Requirement Modality**:
+The normative force of an obligation, prohibition, recommendation or permission expressed by a specification provision.
+
 **Invariant**:
 A **Requirement** expressing a property that must always hold within its applicable scope.
 _Avoid_: Requirement (when the always-holds distinction matters)
@@ -91,6 +94,12 @@ _Avoid_: Requirement (when only describing behavior)
 **Normative Claim**:
 A statement about what ought to be, such as a desired outcome, governing rule, or system obligation. Its authority or acceptance is distinct from the truth of any factual premises on which it relies.
 _Avoid_: Descriptive Claim
+
+**Normative Provision**:
+A specification provision expressing an obligation, prohibition, recommendation or permission within an applicable scope.
+
+**Informative Provision**:
+Specification material providing description, explanation, rationale or illustration without independently imposing an obligation.
 
 **Derivation**:
 A conclusion inferred from identifiable premises through a stated reasoning or formal relationship, with an applicable scope. Its validity does not establish that the premises are factually true or authorized.
