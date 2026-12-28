@@ -754,6 +754,12 @@ A snapshot-specific plan identifying predecessor and successor snapshots, applic
 **Stopping Reason**:
 The recorded reason a review examination stops or pauses, such as planned work accounted for, no further justified investigation within the plan, awaiting a human decision, exhausted resource budget, or external limitation. It does not itself establish specification validation.
 
+**Pre-adjudication Decision Request**:
+A **Decision Request** requiring authorized human determination before applicable adjudication, routed without bypassing disclosure or authority boundaries.
+
+**Review Blocker**:
+An unresolved condition preventing authorized or meaningful continuation of affected review work.
+
 **Review Checkpoint**:
 A preserved account of review progress sufficient to resume responsibly across sessions, including baseline, plan, completed and sealed examinations, findings, evidence, gaps, pending investigations or decisions, and applicable resource and information boundaries.
 
@@ -1085,6 +1091,9 @@ A review of accumulated decisions and an evolving specification, bounded to an i
 
 **Specification Review**:
 A review of an identified **Specification Snapshot** within a stated scope, including preparation for a **Validation Gate** where applicable. Review completion is distinct from a passing **Validation Result**.
+
+**Referral Eligibility**:
+Established satisfaction of the applicable adjudication, record preservation, disclosure and authority requirements for transferring a **Decision Need** to a **Decision Workflow Integration**.
 
 **Decision Referral**:
 A structured handoff of an identified **Decision Need** to a decision-making workflow, preserving its question, originating snapshot, affected items, related findings, evidence and uncertainty, relevant alternatives, material consequences, authority and dependencies.
