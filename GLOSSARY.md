@@ -96,6 +96,9 @@ A claim-specific evaluation of **Evidence** considering authority, applicability
 **Evidence Conflict**:
 An apparent incompatibility between evidence or conclusions relevant to the same claim. A conflict may reflect differences in version, scope, applicability, or actual inconsistency and remains unresolved until appropriately reconciled.
 
+**Material Uncertainty**:
+Insufficiently established information or interpretation whose resolution could materially affect a **Specification** or its assurance. Establishing the existence of uncertainty does not itself establish an underlying defect.
+
 **Evidence Independence**:
 The degree to which distinct pieces of **Evidence** provide support that does not depend on a shared underlying source or premise. Independent agents citing the same source do not thereby provide independent evidence.
 
@@ -199,8 +202,11 @@ A **Coverage Defect** in which the system can satisfy its specified constraints 
 A **Grounding Defect** in which applicable **Evidence** establishes that a relied-upon **Assumption** is false.
 _Avoid_: Unverified assumption (when falsity is not established)
 
+**Grounding Obligation**:
+An applicable requirement concerning the justification, provenance or verification of a specification claim.
+
 **Grounding Gap**:
-A **Grounding Defect** in which justification necessary to substantiate a material claim is absent or insufficient. The gap does not establish that the underlying claim is false.
+A **Grounding Defect** involving an established failure to satisfy an applicable **Grounding Obligation**. A gap does not establish that the underlying claim is false; an unverified premise alone does not establish an obligation violation.
 
 **Unsupported Inference**:
 A **Grounding Defect** in which a purported **Derivation** does not follow from its stated premises or sources.
