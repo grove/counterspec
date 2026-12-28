@@ -1,0 +1,47 @@
+{
+  "V01": {
+    "conv_id": "3ef60c5b-1f38-40d8-bd11-a29920204ea3",
+    "models_seen": [
+      "gemini-helium-high"
+    ],
+    "parts": 2,
+    "read_calls": 39,
+    "search_web_count": 0,
+    "bad_queries": [],
+    "other_tools": [],
+    "bytes": 46282,
+    "lines": 225,
+    "sha256": "33e4444285f9186876949e23d6b21080e13a6d903b2af7707f5d5a99c85f244c",
+    "git_blob": "ecfb6f651bccfcce37d8ac3d7ecf996d0901b5e7"
+  },
+  "V02": {
+    "conv_id": "4874a8ef-09b0-429a-876b-c1e76df68c54",
+    "models_seen": [
+      "gemini-4-neon-high"
+    ],
+    "parts": 2,
+    "read_calls": 29,
+    "search_web_count": 9,
+    "bad_queries": [],
+    "other_tools": [],
+    "bytes": 70619,
+    "lines": 345,
+    "sha256": "102259488f688fae94270bf73aed1657e908c7e7fc5a258886ca2d7165b21614",
+    "git_blob": "c692bd0efc8b317c4a597eba478a0562f2d94ee3"
+  },
+  "V03": {
+    "conv_id": "4a377d6e-b351-42b6-a05c-115a3cd683b1",
+    "models_seen": [
+      "gemini-helium-high"
+    ],
+    "parts": 3,
+    "read_calls": 29,
+    "search_web_count": 0,
+    "bad_queries": [],
+    "other_tools": [],
+    "bytes": 49607,
+    "lines": 308,
+    "sha256": "32849bcde6fd9d6e61c54869b07763f3309d91d5bf8459ed2bde82e09e64b565",
+    "git_blob": "f6f12560574dbfe4dbbb6dfc21b07b5a2b2af6bb"
+  }
+}
