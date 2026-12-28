@@ -86,3 +86,22 @@ _Avoid_: Descriptive Claim
 **Derivation**:
 A conclusion inferred from identifiable premises through a stated reasoning or formal relationship, with an applicable scope. Its validity does not establish that the premises are factually true or authorized.
 _Avoid_: Verified fact (when the premises are unestablished)
+
+**Provenance**:
+The traceable origin of **Evidence**, including source identity, relevant location, version or date, conditions, and known limitations where applicable. Missing or unverifiable provenance is distinct from established provenance.
+
+**Evidence Assessment**:
+A claim-specific evaluation of **Evidence** considering authority, applicability, reliability, reproducibility, currency, and independence where relevant. It records whether evidence supports, contradicts, qualifies, or is insufficient to establish the claim without treating uncertainty as falsity.
+
+**Evidence Conflict**:
+An apparent incompatibility between evidence or conclusions relevant to the same claim. A conflict may reflect differences in version, scope, applicability, or actual inconsistency and remains unresolved until appropriately reconciled.
+
+**Evidence Independence**:
+The degree to which distinct pieces of **Evidence** provide support that does not depend on a shared underlying source or premise. Independent agents citing the same source do not thereby provide independent evidence.
+
+**Hypothesis**:
+A proposed claim, explanation, or suspected defect that warrants examination but is not yet established by sufficient **Evidence**.
+_Avoid_: Established finding (when support is still insufficient)
+
+**Counterexample**:
+A case that violates a universal claim within its applicable scope and conditions, supported by independently examinable premises and reasoning. A hypothetical case resting on unverified premises is not an established counterexample to the claim as applied.
