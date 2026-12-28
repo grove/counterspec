@@ -841,6 +841,12 @@ A passing **Validation Result** bounded by its applicable intended use, scope, p
 **Proceed Authorization**:
 An **Authorized Decision** permitting a downstream activity within the decision-maker's mandate, potentially notwithstanding a non-passing **Validation Result**. It does not alter the evidence, gate criteria, or original validation result.
 
+**Proceed Authorization Record**:
+An auditable **Decision Record** establishing permitted downstream activities, authority, applicable constraints, validation context, restrictions and reconsideration triggers.
+
+**Authorization Boundary**:
+The limits of activities permitted by an applicable authorization, including scope, conditions, resources and validity.
+
 **Gate Condition**:
 An individual criterion of a **Validation Policy** whose applicability and satisfaction are evaluated against the identified **Specification Snapshot**, use, scope and supporting evidence.
 
