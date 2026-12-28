@@ -99,6 +99,9 @@ A claim-specific evaluation of **Evidence** considering authority, applicability
 **Evidence Conflict**:
 An apparent incompatibility between evidence or conclusions relevant to the same claim. A conflict may reflect differences in version, scope, applicability, or actual inconsistency and remains unresolved until appropriately reconciled.
 
+**Evidential Dispute**:
+A reasoned disagreement concerning the support, applicability or logical implications of **Evidence** relevant to a claim.
+
 **Material Uncertainty**:
 Insufficiently established information or interpretation whose resolution could materially affect a **Specification** or its assurance. Establishing the existence of uncertainty does not itself establish an underlying defect.
 
@@ -379,6 +382,12 @@ The extent to which different **Critics** contribute additional distinct, valida
 
 **Reasoned Dissent**:
 A supported objection or alternative interpretation that remains unresolved despite other reviewers' conclusions. Its evidential merits remain examinable independently of the number of critics holding either position.
+
+**Dissent Record**:
+A traceable account of a reasoned objection, supporting evidence, contested assessment, provenance and current reconciliation status.
+
+**Dissent Assessment**:
+An examination of the evidential merits, materiality and assurance implications of preserved **Reasoned Dissent**.
 
 ## Findings model
 
