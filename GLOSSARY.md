@@ -434,6 +434,15 @@ A severity-category boundary at which an applicable **Validation Policy** assign
 **Consequential Severity Change**:
 A revision of a **Severity Assessment** that materially affects applicable blocking, risk acceptance or disposition requirements.
 
+**Severity Reassessment**:
+Evidence-based reconsideration of an earlier **Severity Assessment**.
+
+**Severity Challenge**:
+Substantive examination of a **Severity Assessment** or proposed change against applicable evidence, contextual consequences and authority.
+
+**Severity Downgrade Confirmation**:
+Explicit confirmation by an authorized human of an independently assessed **Consequential Severity Change** that lowers the assessed severity and relaxes applicable policy requirements. It is distinct from factual substantiation and **Risk Acceptance**.
+
 **Proposed Next Action**:
 A suggested investigation, clarification, human decision, specification revision, or formal analysis associated with a **Finding**, distinct from authorized action or **Finding Resolution**.
 
