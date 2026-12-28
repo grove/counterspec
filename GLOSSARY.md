@@ -283,6 +283,9 @@ Sufficiently established non-authorship for an identified **Review Scope**, base
 **Critic Mandate**:
 A **Critic**'s designated focus and methodological responsibility within a review, potentially derived from one or more classes in the **Defect Taxonomy**. It is an emphasis, not an exclusive restriction on relevant discoveries.
 
+**Coverage-Driven Mandate**:
+A **Critic Mandate** derived from an identified coverage gap, expressed neutrally without disclosing prior findings or suspected conclusions. Its targeted scope remains distinguishable from an untargeted examination.
+
 **Independent Initial Examination**:
 A **Critic**'s initial examination of the **Review Baseline** without exposure to the conclusions of peer critics, producing a record before collaborative review.
 
@@ -302,7 +305,7 @@ Support for a conclusion through meaningfully independent examinations or eviden
 Structured scrutiny of recorded initial findings, their supporting evidence, premises, and reasoning by other critics after the **Independent Initial Examination**. Newly substantiated conclusions and reasoned dissent remain distinguishable from original records.
 
 **Context Isolation**:
-A review information boundary that prevents a **Critic** from receiving peer conclusions or verdicts before its **Independent Initial Examination** is recorded, while preserving access to the shared **Review Baseline** and authorized investigative context. It does not establish independence of models or underlying evidence.
+A review information boundary that prevents a **Critic** from receiving peer conclusions or verdicts before its **Independent Initial Examination** is recorded, while preserving access to the shared **Review Baseline** and authorized investigative context. It does not establish independence of models or underlying evidence. Earlier peer conclusions remain withheld from newly isolated attempts unless necessary shared context includes them; such exposure is recorded and examination of disclosed claims is distinguished from **Independent Discovery**.
 
 **Sealed Review Record**:
 The preserved original record of a critic's **Independent Initial Examination**, including its available findings and coverage, before disclosure of peer findings. Post-disclosure confirmations, challenges and revisions remain distinguishable from the initial record; sealing does not require cryptographic storage.
@@ -454,8 +457,14 @@ An individually identifiable execution of a **Critic**'s examination against an 
 **Disclosure Boundary**:
 The information boundary of an **Examination Attempt** separating initially isolated examination from exposure to peer conclusions. Disclosure and exposure history remain attributable to the attempt and participant; a new **Review Round** does not erase prior exposure.
 
+**Exposure History**:
+The traceable record of information made available to a participant or **Examination Attempt**, including relevant prior exposure to peer findings, reasoning or verdicts. Exposure remains attributable across review rounds.
+
 **Disclosure Cohort**:
 A planned group of initially isolated **Examination Attempts** sharing a **Collective Sealing Barrier**.
+
+**Concurrent Disclosure Cohorts**:
+**Disclosure Cohorts** operating at overlapping times while maintaining their separate **Disclosure Boundaries** and **Collective Sealing Barriers**, including when one cohort is in collaborative examination while another remains isolated.
 
 **Collective Sealing Barrier**:
 The condition that all planned initial attempts in a **Disclosure Cohort** are accounted for and their available original records preserved before releasing peer conclusions to its critics for collaborative examination.
