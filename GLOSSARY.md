@@ -253,8 +253,17 @@ The degree to which specification critics examine a common review subject withou
 **Review Baseline**:
 The shared, versioned review contract identifying a **Specification Snapshot**, **Review Scope**, and applicable constraints and relevant context. Independent critics examine the same baseline even when their investigations or methods differ.
 
+**Specification Author**:
+A human or agent participant that materially shapes the semantic content of a **Specification**. Attribution concerns the actual contributor and relevant session continuity, not merely a shared underlying AI model, formal ownership, **Authority**, or the person committing the text.
+
+**Authorship**:
+The relationship between a **Specification Author** and the material in a **Specification** to which that participant made a substantive semantic contribution. Approval, coordination or shared model identity alone does not establish authorship.
+
 **Critic**:
 A review role whose purpose is to identify and substantiate material specification defects and uncertainty rather than independently approve intent or seek agreement or disagreement for its own sake.
+
+**Non-Author Critic**:
+A **Critic** without **Authorship** of the material being independently examined. Non-authorship is distinct from **Context Isolation**, **Model Diversity** and other dimensions of **Adversarial Independence**; it alone does not establish independent examination.
 
 **Critic Mandate**:
 A **Critic**'s designated focus and methodological responsibility within a review, potentially derived from one or more classes in the **Defect Taxonomy**. It is an emphasis, not an exclusive restriction on relevant discoveries.
@@ -263,7 +272,7 @@ A **Critic**'s designated focus and methodological responsibility within a revie
 A **Critic**'s initial examination of the **Review Baseline** without exposure to the conclusions of peer critics, producing a record before collaborative review.
 
 **Self-Review**:
-Examination performed by the author of the material under review. It can contribute useful feedback but does not count as independent criticism of the author's own work.
+Examination performed by a **Specification Author** of the material under review. It can contribute useful feedback but does not count as independent criticism of the author's own work.
 
 **Methodological Diversity**:
 The use of different investigative and reasoning techniques or **Critic Mandates** to examine the same **Review Baseline**, distinct from differences in agent or model identity.
