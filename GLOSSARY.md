@@ -325,6 +325,15 @@ A record of actual execution events and operation of controls relevant to establ
 **Isolation Assessment**:
 An evidence-based assessment of **Context Isolation** for an identified **Examination Attempt** or **Disclosure Cohort**, evaluating applicable **Isolation Evidence** against the relevant **Isolation Evidence Threshold** and distinguishing established satisfaction, demonstrated violation and insufficient establishment.
 
+**Equivalent Isolation Evidence**:
+Alternative **Isolation Evidence** that establishes the same applicable isolation requirement under the **Isolation Evidence Threshold**, including evidence from mixed **Execution Modes**. Equivalence concerns evidential sufficiency rather than identical representations and does not follow merely from an unsupported assertion.
+
+**Isolation Evidence Gap**:
+Missing, insufficient or conflicting evidence material to establishing **Context Isolation**. It is distinct from a demonstrated **Disclosure Breach** or other established mandatory violation.
+
+**Isolation Assessment Record**:
+The traceable record of an **Isolation Assessment**, including applicable scope and **Isolation Evidence Threshold**, assessed evidence and alternatives, rationale, outcome, conflicts and limitations, assessment provenance, and reassessment triggers. Historical assessment and evidence remain traceable when applicability changes.
+
 **Sealed Review Record**:
 The preserved original record of a critic's **Independent Initial Examination**, including its available findings and coverage, before disclosure of peer findings. Post-disclosure confirmations, challenges and revisions remain distinguishable from the initial record; sealing does not require cryptographic storage.
 
