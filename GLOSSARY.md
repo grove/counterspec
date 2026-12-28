@@ -636,3 +636,29 @@ The provision of an identified **Specification Snapshot**, its applicable **Vali
 
 **Validation Invariant**:
 A required property of applicable CounterSpec validation gates protecting baseline identity, mandatory acceptance criteria, epistemic integrity, truthful examination records, authority, traceability, evolution or bounded assurance claims.
+
+## Decision workflow integration
+
+**Decision Workflow Integration**:
+An optional connection between CounterSpec and an external decision-making workflow, such as Wayfinder, that exchanges traceable references to decision needs, findings, resolutions and other relevant artifacts while preserving each system's authority and canonical records.
+
+**Decision Map**:
+In Wayfinder, a shared index of a defined planning destination, decision tickets, their dependencies, resolved decisions, unexplored questions and scope boundaries. It does not replace the individual tickets' resolution records or the **Specification**.
+
+**Decision Ticket**:
+In Wayfinder, an identifiable question to resolve on the route toward a **Decision Map**'s destination, including supported prerequisite investigations or tasks that unblock a decision. It is distinct from a **Finding** or implementation work item.
+
+**Decision Need**:
+An outstanding question requiring an applicable authorized determination, such as clarification of intent, resolution of a governing conflict or permitted risk acceptance. A **Finding** may expose one or more decision needs, but an evidence gap or correction under established intent does not necessarily require a new decision.
+
+**Fog of War**:
+In Wayfinder, in-scope planning uncertainty that is not yet sufficiently sharp to express as an actionable **Decision Ticket**. It is distinct from questions already ticketed or work outside the destination.
+
+**Decision Review**:
+A review of a proposed decision and its relevant specification context before the decision is finalized, with an identified **Review Baseline** and bounded **Review Scope**.
+
+**Incremental Review**:
+A review of accumulated decisions and an evolving specification, bounded to an identified snapshot, context and scope. It does not automatically inherit or establish whole-specification coverage.
+
+**Specification Review**:
+A review of an identified **Specification Snapshot** within a stated scope, including preparation for a **Validation Gate** where applicable. Review completion is distinct from a passing **Validation Result**.
