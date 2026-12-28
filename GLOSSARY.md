@@ -322,6 +322,12 @@ Evidence-based examination of whether an **External Dependency** satisfies a **D
 **Dependency Evidence Gap**:
 Insufficient applicable evidence to establish or refute a **Dependency Reliance Claim**, distinct from an established dependency mismatch or **Grounding Gap**.
 
+**Dependency Assessment Record**:
+A traceable account of an **External Dependency**, its boundary, reliance claims, applicable conditions, evidence, reasoning and affected **Specification Items**.
+
+**Dependency Scope Integrity**:
+Preservation of ownership-neutral classification, meaningful dependency boundaries, evidential integrity and condition-specific applicability throughout external dependency examination.
+
 **Invalid External Dependency**:
 A **Grounding Defect** in which applicable evidence or examinable reasoning establishes that a relied-upon **External Dependency** does not provide the capability, behavior or constraint assumed by the specification under applicable conditions.
 
