@@ -833,6 +833,9 @@ Benchmark cases reserved for evaluating frozen configurations and predefined cri
 **Active Held-Out Corpus**:
 A **Held-Out Evaluation Corpus** reserved for current or planned controlled evaluation whose required exposure protections remain in effect.
 
+**Corpus Retirement**:
+The recorded end of a corpus's protected held-out role for an identified evaluation purpose, preserving its exposure history and limitations on future use.
+
 **Evaluation Storage Boundary**:
 The enforced separation between publishable evaluation assets, protected benchmark material and restricted **Reference Assessments**.
 
@@ -848,8 +851,14 @@ Evidence supporting the claim that reference answers remained inaccessible to ev
 **Public Evaluation Asset**:
 Evaluation material authorized for publication without compromising active held-out evaluation integrity.
 
+**Evaluation Publication Review**:
+Assessment of proposed evaluation disclosures against authorization, confidentiality, scientific transparency and ongoing held-out exposure requirements.
+
 **Benchmark Contamination**:
 Exposure to or dependence on benchmark cases, reference answers, or related development material that undermines the intended independence of an evaluation. Possible contamination remains an evaluation limitation rather than being presumed absent.
+
+**Evaluation Contamination Incident**:
+An event or credible suspected event that compromises the required exposure boundaries of an evaluation and requires assessment of its affected scope and validity.
 
 **Blinded Assessment**:
 Assessment of defect claims without disclosure of their producing experimental configuration where practical, using predefined semantic matching and substantiation criteria and preserving evaluator uncertainty or disagreement.
