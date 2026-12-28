@@ -494,3 +494,32 @@ The auditable collection or references to the **Review Package**, current findin
 
 **Adjudication Invariant**:
 A required property of applicable CounterSpec adjudications, including integrity of decision authority, status, dissent, verified resolution, risk acceptance, evolution, and validation handoff.
+
+## Evaluation methodology
+
+**Evaluation Hypothesis**:
+A falsifiable claim about CounterSpec's comparative detection, reliability, critic complementarity, or efficiency to be tested against appropriate alternatives.
+
+**Protocol Conformance**:
+The extent to which a **Review Run** follows the applicable CounterSpec protocol, independence contract and invariants, distinct from its defect detection effectiveness.
+
+**Empirical Effectiveness**:
+The observed ability of a review methodology to identify and substantiate meaningful specification defects while avoiding incorrect or unsupported findings under the evaluated conditions.
+
+**Practical Efficiency**:
+The relationship between review outcomes and computational cost, elapsed time, and human effort under the evaluated conditions. Greater defect detection alone does not establish greater efficiency.
+
+**Specification Mutation**:
+A deliberate, traceable alteration to a specification intended to introduce or remove an identifiable target defect for evaluation against specified intent, constraints, and conditions.
+
+**Benchmark Case**:
+A fixed, identifiable review subject and relevant context paired with an independently established **Reference Assessment** for controlled evaluation. The reference answers are not disclosed to critics during the evaluated review.
+
+**Reference Assessment**:
+The evaluation reference for a **Benchmark Case**, identifying known target defects, scoped negative controls, applicable intent and supporting evidence or counterexamples, and criteria for recognizing valid discoveries. It need not be exhaustive for an open-world specification.
+
+**Reference Defect**:
+An independently established target defect within a **Reference Assessment**, identifiable separately from the findings produced by evaluated reviewers.
+
+**Dogfooding Case Study**:
+A longitudinal examination of CounterSpec's use on its own evolving specification, capturing practical discoveries, decisions, effort and workflow limitations. It is distinct from a controlled, answer-withheld benchmark.
