@@ -129,3 +129,30 @@ Support for the conclusion that a descriptive claim or factual premise is consis
 
 **Logical Assurance**:
 Support for the validity of a **Derivation** or formal relationship given its identified premises and scope. It does not by itself establish normative or empirical assurance.
+
+## Defect taxonomy
+
+**Specification Defect**:
+A flaw in a **Specification** that materially compromises its ability to express intended behavior, respect applicable constraints, or provide a coherent basis for implementation and verification. A defect may concern one or more **Specification Items**, missing items, their external context, or their evolution.
+_Avoid_: Implementation bug (when the flaw is in the specification itself)
+
+**Intentional Freedom**:
+Behavior or design choices deliberately left unconstrained within a **Review Scope** because prescribing them is unnecessary to satisfy the intended outcomes and obligations. It is distinct from a material omission or underspecification.
+
+**Defect Classification**:
+One or more descriptive categories assigned to a **Specification Defect** according to the nature of the flaw. Classification is distinct from severity, evidential support, and resolution status.
+
+**Semantic Defect**:
+A **Specification Defect** in the clarity, precision, or consistency of expressed meaning.
+
+**Logical Defect**:
+A **Specification Defect** in the coherence, satisfiability, or adequacy of the specification's logical properties under applicable premises.
+
+**Coverage Defect**:
+A **Specification Defect** arising when required behavior or boundaries are insufficiently specified, undesirable behavior is permitted, or legitimate behavior is unnecessarily prohibited.
+
+**Grounding Defect**:
+A **Specification Defect** in the factual premises, evidence, assumptions, derivations, or external dependencies on which the specification relies.
+
+**Intent Alignment Defect**:
+A **Specification Defect** in the correspondence between expressed requirements or policies and the authorized intent or desired outcomes they are meant to capture.
