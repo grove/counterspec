@@ -686,3 +686,29 @@ A restriction, failure or unresolved discrepancy of a **Decision Workflow Integr
 
 **Integration Invariant**:
 A required property of applicable decision workflow integrations protecting independence, canonical ownership, authority, traceability, identity, lifecycle distinctions, scope and integrity.
+
+## Portability
+
+**Portable Core**:
+The harness-independent collection of CounterSpec skills, role mandates, specification and assurance artifact contracts, review protocols, validation policies and evaluation methodology. Its semantics and applicable invariants do not depend on an individual **Agent Harness** or **Harness Adapter**.
+
+**Agent Harness**:
+An environment that provides agents with instruction loading, context, tools, execution and coordination capabilities. Its native features are distinct from the semantic responsibilities and assurance requirements of the **Portable Core**.
+
+**Harness Adapter**:
+A harness-specific realization of the **Portable Core**'s required execution and interaction semantics using the capabilities of an identified **Agent Harness**. It depends on the core rather than redefining the core's obligations or invariants.
+
+**Portable Skill**:
+A reusable CounterSpec capability described using the open Agent Skills standard, with instructions and supporting resources that express harness-independent responsibilities and outcomes. Native invocation or configuration extensions do not replace its canonical instructions.
+
+**Agent Role Mandate**:
+The portable responsibilities of an agent role, including intended examination or decision-support behavior, permitted inputs and actions, information exposure boundaries, required artifacts and handoff obligations. A **Critic Mandate** specifies a critic's particular examination focus; native configuration and model selection are distinct from the role's semantics.
+
+**Portable Artifact**:
+An identifiable specification or assurance artifact whose meaning, applicable scope, identity, provenance and relevant version can be preserved across execution environments. Human-readable representations and structured records remain distinguishable from their canonical source.
+
+**Artifact Schema**:
+A versioned structural contract for representing a type of structured **Portable Artifact**, including its required fields and relationships. Structural conformance does not establish the truth, authority or epistemic adequacy of its contents.
+
+**Execution Mode**:
+The way the CounterSpec protocol is coordinated, such as human-mediated manual execution, native agent-harness coordination or external automated execution. Applicable protocol and independence requirements remain in force regardless of mode.
