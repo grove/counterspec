@@ -1104,8 +1104,17 @@ A review of an identified **Specification Snapshot** within a stated scope, incl
 **Referral Eligibility**:
 Established satisfaction of the applicable adjudication, record preservation, disclosure and authority requirements for transferring a **Decision Need** to a **Decision Workflow Integration**.
 
+**Request–Referral Correspondence**:
+Traceable semantic relationships between **Decision Requests**, **Decision Needs** and **Decision Referrals**, preserving common context, identities and workflow distinctions.
+
+**Decision Request Reconciliation**:
+Assessment of outstanding and answered **Decision Requests** against applicable authority, scope, evidence, existing decisions and remaining **Decision Needs**.
+
 **Decision Referral**:
 A structured handoff of an identified **Decision Need** to a decision-making workflow, preserving its question, originating snapshot, affected items, related findings, evidence and uncertainty, relevant alternatives, material consequences, authority and dependencies.
+
+**Escalation Integrity**:
+Preservation of timing, disclosure, authority, review continuity, traceability and reconciliation requirements throughout decision escalation.
 
 **Decision Matching**:
 Semantic assessment of whether a **Decision Need** corresponds to an existing decision question or resolution within the applicable scope and context. Matching can identify equivalent, related, distinct or previously resolved questions without conflating individual findings or relying solely on wording.
