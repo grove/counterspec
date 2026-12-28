@@ -700,8 +700,17 @@ An evidence-based evaluation of whether an identified **Specification Snapshot**
 **Validation Evaluator**:
 The logical role responsible for assessing **Gate Conditions** against applicable evidence and deriving the **Validation Result** for the identified snapshot, scope, intended use and **Validation Policy**. It is distinct from the **Adjudicator**, experimental evaluation roles and human authority over intent, trade-offs or risk.
 
+**Assurance Context**:
+The intended use, scope and material governing conditions to which a validation claim applies. A materially changed context establishes a distinct bounded assurance claim rather than modifying the meaning of an earlier result.
+
 **Validation Policy**:
-A versioned, authorized set of acceptance criteria for a defined intended use and scope, including required examination and independence, blocking conditions, permitted residual risk and revalidation requirements. It is established before review and cannot be silently weakened to obtain a passing result.
+A versioned, authorized set of acceptance criteria for an identified **Assurance Context**, including required examination and independence, blocking conditions, permitted residual risk and revalidation requirements. It is established before review; an authorized version remains immutable and is not retroactively substituted for another policy.
+
+**Policy Evolution**:
+Authorized, versioned change of a **Validation Policy**, preserving historical policy identity, authorization and evaluation records. A successor policy is authorized before new examinations intended to satisfy its requirements; prior examinations retain their original policy provenance.
+
+**Policy Relaxation**:
+Reduction of applicable acceptance or assurance requirements relative to an earlier **Validation Policy** for comparable circumstances. Post-review relaxation for an unchanged material **Assurance Context** is prohibited; a legitimately different context may justify a new policy and distinct evaluation without rewriting the earlier result.
 
 **Validation Result**:
 A recorded outcome of evaluating a **Validation Gate**, bound to its specification snapshot, policy, scope and supporting assurance package. Pass means all applicable mandatory conditions are established as satisfied; Fail means at least one is demonstrably violated; Unresolved means satisfaction is insufficiently established without an established failing condition. Not evaluated is distinct from Unresolved.
