@@ -1,0 +1,240 @@
+{
+  "C01": {
+    "conv_id": "55b43a02-7f1c-49d4-8f2b-6b6d62c7d918",
+    "assigned_model": "Gemini Neon (High)",
+    "models_seen_in_log": {
+      "gemini-4-neon-high": 12
+    },
+    "tx_bytes": 851528,
+    "tx_events": 39,
+    "start_utc": "2026-12-28T20:15:55Z",
+    "end_utc": "2026-12-28T20:27:41Z",
+    "tool_counts": {
+      "read_file": 24,
+      "send_message": 2
+    },
+    "unique_read_files": 5,
+    "bad_reads": [],
+    "search_web_count": 0,
+    "bad_queries": [],
+    "send_message_parts": 2,
+    "bad_recipients": [],
+    "other_tools": [],
+    "original_bytes": 94878,
+    "original_lines": 416,
+    "original_sha256": "72e3304ff3dee12e1326e9b14c760f4e2af4dd67411a345d028ab0f0bac7b8a4",
+    "finding_ids": [
+      "CS-REV-002-C01-F001",
+      "CS-REV-002-C01-F002",
+      "CS-REV-002-C01-F003",
+      "CS-REV-002-C01-F004",
+      "CS-REV-002-C01-F005",
+      "CS-REV-002-C01-F006",
+      "CS-REV-002-C01-F007",
+      "CS-REV-002-C01-F008",
+      "CS-REV-002-C01-F009"
+    ],
+    "finding_count": 9,
+    "queries": [],
+    "original_git_blob": "421206544e1c5743817563580010f91d537f94b2"
+  },
+  "C02": {
+    "conv_id": "7465d290-9676-44e6-bd3e-2c299a74744c",
+    "assigned_model": "Gemini Helium (High)",
+    "models_seen_in_log": {
+      "gemini-helium-high": 11
+    },
+    "tx_bytes": 743726,
+    "tx_events": 35,
+    "start_utc": "2026-12-28T20:15:56Z",
+    "end_utc": "2026-12-28T20:20:42Z",
+    "tool_counts": {
+      "read_file": 21,
+      "send_message": 2
+    },
+    "unique_read_files": 5,
+    "bad_reads": [],
+    "search_web_count": 0,
+    "bad_queries": [],
+    "send_message_parts": 2,
+    "bad_recipients": [],
+    "other_tools": [],
+    "original_bytes": 74481,
+    "original_lines": 361,
+    "original_sha256": "bcf0c290a532bb3a0185c9d0ace79f5797aa8315d3da4d269fa864051a585a2a",
+    "finding_ids": [
+      "CS-REV-002-C02-F001",
+      "CS-REV-002-C02-F002",
+      "CS-REV-002-C02-F003",
+      "CS-REV-002-C02-F004",
+      "CS-REV-002-C02-F005",
+      "CS-REV-002-C02-F006",
+      "CS-REV-002-C02-F007",
+      "CS-REV-002-C02-F008"
+    ],
+    "finding_count": 8,
+    "queries": [],
+    "original_git_blob": "b59b5bff995b151ee214dd1a6e0df0daae3dc738"
+  },
+  "C03": {
+    "conv_id": "1d1ea90f-1610-471b-8e11-a501e3b04731",
+    "assigned_model": "Gemini Helium (High)",
+    "models_seen_in_log": {
+      "gemini-helium-high": 14
+    },
+    "tx_bytes": 860984,
+    "tx_events": 44,
+    "start_utc": "2026-12-28T20:15:56Z",
+    "end_utc": "2026-12-28T20:21:07Z",
+    "tool_counts": {
+      "read_file": 27,
+      "send_message": 2
+    },
+    "unique_read_files": 5,
+    "bad_reads": [],
+    "search_web_count": 0,
+    "bad_queries": [],
+    "send_message_parts": 2,
+    "bad_recipients": [],
+    "other_tools": [],
+    "original_bytes": 97398,
+    "original_lines": 482,
+    "original_sha256": "428114a4bb543708a58b8fd1f6c18635a351be3d52393f9031dd643198ba761a",
+    "finding_ids": [
+      "CS-REV-002-C03-F001",
+      "CS-REV-002-C03-F002",
+      "CS-REV-002-C03-F003",
+      "CS-REV-002-C03-F004",
+      "CS-REV-002-C03-F005",
+      "CS-REV-002-C03-F006",
+      "CS-REV-002-C03-F007",
+      "CS-REV-002-C03-F008",
+      "CS-REV-002-C03-F009",
+      "CS-REV-002-C03-F010",
+      "CS-REV-002-C03-F011",
+      "CS-REV-002-C03-F012",
+      "CS-REV-002-C03-F013",
+      "CS-REV-002-C03-F014"
+    ],
+    "finding_count": 14,
+    "queries": [],
+    "original_git_blob": "d814567bbba19ecc95d6508b68fac2427b4a30bc"
+  },
+  "C04": {
+    "conv_id": "093cd98e-f300-46f2-8a14-4ce01e2e470c",
+    "assigned_model": "Gemini Neon (High)",
+    "models_seen_in_log": {
+      "gemini-4-neon-high": 14
+    },
+    "tx_bytes": 879296,
+    "tx_events": 50,
+    "start_utc": "2026-12-28T20:15:56Z",
+    "end_utc": "2026-12-28T20:26:28Z",
+    "tool_counts": {
+      "read_file": 23,
+      "search_web": 10,
+      "send_message": 2
+    },
+    "unique_read_files": 5,
+    "bad_reads": [],
+    "search_web_count": 10,
+    "bad_queries": [],
+    "send_message_parts": 2,
+    "bad_recipients": [],
+    "other_tools": [],
+    "original_bytes": 80288,
+    "original_lines": 300,
+    "original_sha256": "5dd087ee61cf0dedf9ddb2e2b56b4fd93db1dbbb3e4b562644478f5926e7d599",
+    "finding_ids": [
+      "CS-REV-002-C04-F001",
+      "CS-REV-002-C04-F002",
+      "CS-REV-002-C04-F003",
+      "CS-REV-002-C04-F004",
+      "CS-REV-002-C04-F005",
+      "CS-REV-002-C04-F006"
+    ],
+    "finding_count": 6,
+    "queries": [
+      [
+        "",
+        "\"agentskills.io/specification\" OR \"agentskills/agentskills\" \"specification.mdx\" \"one level deep\" \"SKILL.md\""
+      ],
+      [
+        "",
+        "\"mattpocock/skills\" \"wayfinder\" \"SKILL.md\" \"Fog of War\" OR \"Decision Map\""
+      ],
+      [
+        "developers.openai.com",
+        "codex skills subagents TOML custom agents SKILL.md"
+      ],
+      [
+        "code.claude.com",
+        "skills sub-agents SKILL.md YAML frontmatter context isolation"
+      ],
+      [
+        "github.com",
+        "\"agentskills/agentskills\" \"217be548739f21d6008915c29aefe320ea1a90af\" OR \"specification.mdx\" \"File references\" \"one level deep\""
+      ],
+      [
+        "github.com",
+        "\"mattpocock/skills\" \"wayfinder/SKILL.md\" \"61703f8f71d668e40369940cc95e0d758d02e67b\" OR \"prerequisite\" \"grilling\" \"Fog of War\""
+      ],
+      [
+        "code.claude.com",
+        "\"sub-agents\" \"context\" \"memory\" \"CLAUDE.md\" \"inherit\" \"fresh\" \"permission\""
+      ],
+      [
+        "developers.openai.com",
+        "\"codex/subagents\" \"context\" \"isolation\" \"TOML\" \"AGENTS.md\" \"sandbox\" \"memory\""
+      ],
+      [
+        "",
+        "\"217be548739f21d6008915c29aefe320ea1a90af\" OR (\"agentskills/agentskills\" \"docs/specification.mdx\" \"frontmatter\" \"relative paths\")"
+      ],
+      [
+        "",
+        "\"61703f8f71d668e40369940cc95e0d758d02e67b\" OR (\"mattpocock/skills\" \"skills/engineering/wayfinder/SKILL.md\" \"wayfinder:task\" OR \"Part of\" OR \"Blocked by\")"
+      ]
+    ],
+    "original_git_blob": "ca3045e8a184876f74d673032f0a3b395ba8bec8"
+  },
+  "C05": {
+    "conv_id": "b9be43df-b2bf-4dcf-9e14-b5cb90205928",
+    "assigned_model": "Gemini Helium (High)",
+    "models_seen_in_log": {
+      "gemini-helium-high": 14
+    },
+    "tx_bytes": 856584,
+    "tx_events": 51,
+    "start_utc": "2026-12-28T20:15:56Z",
+    "end_utc": "2026-12-28T20:20:18Z",
+    "tool_counts": {
+      "read_file": 34,
+      "send_message": 2
+    },
+    "unique_read_files": 5,
+    "bad_reads": [],
+    "search_web_count": 0,
+    "bad_queries": [],
+    "send_message_parts": 2,
+    "bad_recipients": [],
+    "other_tools": [],
+    "original_bytes": 68125,
+    "original_lines": 347,
+    "original_sha256": "3e7847dd5913cc7ce2af466a7dde4a128cd007de1737d065911b5320f0be1bc5",
+    "finding_ids": [
+      "CS-REV-002-C05-F001",
+      "CS-REV-002-C05-F002",
+      "CS-REV-002-C05-F003",
+      "CS-REV-002-C05-F004",
+      "CS-REV-002-C05-F005",
+      "CS-REV-002-C05-F006",
+      "CS-REV-002-C05-F007",
+      "CS-REV-002-C05-F008",
+      "CS-REV-002-C05-F009"
+    ],
+    "finding_count": 9,
+    "queries": [],
+    "original_git_blob": "d79a59a7d4ed2c39611d6ca1e79f644fd178ef07"
+  }
+}
