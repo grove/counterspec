@@ -56,6 +56,15 @@ An authorized, explicitly bounded departure from an otherwise applicable **Norma
 **Modality Conflict**:
 An incompatibility or ambiguity concerning the normative force of potentially applicable specification provisions.
 
+**Normative Drafting Convention**:
+Rules governing how specification material expresses normative force, applicability, exceptions and informative content.
+
+**Modality Assessment**:
+Evidence- and authority-based determination of a provision's intended normative force, applicability and consistency with authorized decisions.
+
+**Modality Migration Record**:
+A traceable account of drafting changes, original authority, semantic equivalence assessments, material differences and unresolved decisions.
+
 **Invariant**:
 A **Requirement** expressing a property that must always hold within its applicable scope.
 _Avoid_: Requirement (when the always-holds distinction matters)
