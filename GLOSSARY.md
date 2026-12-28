@@ -310,6 +310,18 @@ A relied-upon capability, behavior or constraint supplied outside the applicable
 **Third-party Dependency**:
 An **External Dependency** supplied by an organizationally independent party.
 
+**Transitive External Dependency**:
+An **External Dependency** relied upon indirectly through one or more materially relevant dependency relationships.
+
+**Dependency Reliance Claim**:
+An assertion that a specification relies on an identified dependency to supply a capability, behavior or constraint under defined conditions.
+
+**Dependency Applicability Assessment**:
+Evidence-based examination of whether an **External Dependency** satisfies a **Dependency Reliance Claim** under applicable conditions.
+
+**Dependency Evidence Gap**:
+Insufficient applicable evidence to establish or refute a **Dependency Reliance Claim**, distinct from an established dependency mismatch or **Grounding Gap**.
+
 **Invalid External Dependency**:
 A **Grounding Defect** in which applicable evidence or examinable reasoning establishes that a relied-upon **External Dependency** does not provide the capability, behavior or constraint assumed by the specification under applicable conditions.
 
