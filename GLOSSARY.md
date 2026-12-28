@@ -257,7 +257,7 @@ The shared, versioned review contract identifying a **Specification Snapshot**, 
 A review role whose purpose is to identify and substantiate material specification defects and uncertainty rather than independently approve intent or seek agreement or disagreement for its own sake.
 
 **Critic Mandate**:
-A **Critic**'s designated focus and methodological responsibility within a review, potentially derived from one or more classes in the **Defect Taxonomy**.
+A **Critic**'s designated focus and methodological responsibility within a review, potentially derived from one or more classes in the **Defect Taxonomy**. It is an emphasis, not an exclusive restriction on relevant discoveries.
 
 **Independent Initial Examination**:
 A **Critic**'s initial examination of the **Review Baseline** without exposure to the conclusions of peer critics, producing a record before collaborative review.
@@ -272,4 +272,26 @@ The use of different investigative and reasoning techniques or **Critic Mandates
 Support for a conclusion through meaningfully independent examinations or evidence, with dependencies and exposure made explicit. Repetition of a conclusion or reliance on the same premises does not by itself establish independent corroboration.
 
 **Cross-Examination**:
-Structured scrutiny of recorded initial findings, their supporting evidence, premises, and reasoning by other critics after the **Independent Initial Examination**.
+Structured scrutiny of recorded initial findings, their supporting evidence, premises, and reasoning by other critics after the **Independent Initial Examination**. Newly substantiated conclusions and reasoned dissent remain distinguishable from original records.
+
+**Context Isolation**:
+A review information boundary that prevents a **Critic** from receiving peer conclusions or verdicts before its **Independent Initial Examination** is recorded, while preserving access to the shared **Review Baseline** and authorized investigative context. It does not establish independence of models or underlying evidence.
+
+**Sealed Review Record**:
+The preserved original record of a critic's **Independent Initial Examination** before disclosure of peer findings. Post-disclosure confirmations, challenges and revisions remain distinguishable from the initial record; sealing does not require cryptographic storage.
+
+**Common Evidence Dependency**:
+An underlying source, premise, shared tool output, or other evidential dependency on which multiple examinations rely. Shared dependencies limit what may be claimed as **Evidence Independence**.
+
+**Model Diversity**:
+Use of different underlying AI models or providers in a review configuration. It is an optional experimental dimension of **Adversarial Independence**, not a guarantee of independent reasoning or evidence.
+
+**Independent Discovery**:
+Identification of a defect or hypothesis by a **Critic** without prior exposure to that finding.
+
+**Independent Verification**:
+Examination of a disclosed **Defect Claim** using independently substantiated evidence or reasoning. It may support or challenge the claim but is distinct from **Independent Discovery**.
+_Avoid_: Independent discovery (after exposure to the finding)
+
+**Derivative Agreement**:
+Acceptance or repetition of an existing conclusion without independently substantiating it. It is not **Independent Corroboration**.
