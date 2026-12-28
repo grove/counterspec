@@ -127,6 +127,9 @@ A determination made by a human with the relevant **Authority** over intent, pol
 **Risk Acceptance**:
 An **Authorized Decision** accepting specified residual risk or uncertainty within applicable policy and the decision-maker's **Authority**, preserving the finding, evidence, severity, rationale and residual uncertainty. It is distinct from **Proceed Authorization**. It does not transform an unverified **Assumption** or **Hypothesis** into an established fact, establish correction, or automatically pass a validation gate.
 
+**Critical Risk Acceptance**:
+An explicitly authorized **Risk Acceptance** of Critical residual risk under an applicable **Adapted Validation Policy**, subject to heightened evidential, authority and assurance requirements.
+
 **Informational Authority**:
 A source's legitimate relevance to establishing a rule, fact, or constraint within its domain. It does not confer **Operational Authority** over CounterSpec or its agents.
 
@@ -850,6 +853,9 @@ A **Gate Condition** that cannot be treated as satisfied through **Risk Acceptan
 **Assurance Integrity Condition**:
 A foundational **Non-waivable Condition** governing the truthfulness and evidential integrity of an assurance claim.
 
+**Policy-Specific Non-waivable Condition**:
+A mandatory **Gate Condition** that cannot be satisfied through exceptions or **Risk Acceptance** under the applicable **Validation Policy**, distinct from universally protected assurance integrity requirements.
+
 **Blocking Finding**:
 A **Finding** that prevents a passing **Validation Result** under the applicable **Validation Policy**, because it establishes a violation or leaves a mandatory condition unresolved. Blocking is distinct from the finding's **Severity Assessment** or **Finding Disposition**.
 
@@ -864,6 +870,9 @@ An assessment of individual, cumulative and interacting **Residual Risks**, incl
 
 **Default Validation Policy**:
 CounterSpec's conservative baseline **Validation Policy** for independent adversarial review, requiring sufficient coverage, adjudication and risk-sensitive treatment of findings and uncertainty. Explicitly authorized, versioned policies may adapt the baseline without waiving foundational integrity requirements.
+
+**Adapted Validation Policy**:
+An explicitly authorized, versioned **Validation Policy** that modifies default acceptance criteria for a justified **Assurance Context** while preserving foundational integrity.
 
 **Validation Coverage Assessment**:
 Evaluation of evidenced **Review Coverage**, examination methods and limitations against the coverage and independence requirements of the applicable **Validation Policy**. A justified focused scope is distinct from inadequate examination of a mandatory scope.
