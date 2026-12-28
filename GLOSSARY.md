@@ -443,7 +443,16 @@ The independence of an evidential or validation assessment from conflicting cont
 An assessment in which a **Specification Author** evaluates material within their **Authorship Scope**. It may contribute useful evidence and reasoning but is not itself an independent assessment of that material.
 
 **Independent Assessment Review**:
-Substantive scrutiny of an assessment, its evidence and reasoning by a participant with **Non-Author Eligibility** for the assessed scope and applicable **Assessment Independence**. It independently assesses the merits rather than merely endorsing the conclusion.
+Substantive scrutiny of an assessment, its evidence and reasoning by a participant with **Non-Author Eligibility** for the assessed scope and applicable **Assessment Independence**. It independently assesses the merits rather than merely endorsing the conclusion. It considers relevant contrary evidence and conflicting contributions or responsibilities; post-disclosure assessment is distinct from independent initial examination.
+
+**Provisional Assessment**:
+A preliminary or limited assessment not yet established as satisfying the applicable requirements for a definitive evidential judgment or **Validation Result**. It may preserve useful evidence and reasoning without claiming definitive or independent assurance.
+
+**Assessment Independence Record**:
+Traceable information and **Evidence** concerning material assessment participants, actual roles, assessed scope, **Authorship**, relevant **Role Overlap**, configurations and dependencies where relevant, independent scrutiny and limitations. Declaring a role independent does not establish its independence.
+
+**Assessment Independence Limitation**:
+An **Independence Limitation** affecting the independence of an evidential or validation assessment, such as an established or unassessed material author conflict, other conflicting responsibilities, or unavailable or insufficient independent scrutiny.
 
 **Role Overlap**:
 Participation by the same actor in multiple logical roles within an assurance workflow. It is distinct from decision authority and does not by itself establish or invalidate independence.
