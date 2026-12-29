@@ -590,6 +590,9 @@ Examination of a finding's applicability or resolution against an explicitly ide
 **Correction Verification**:
 Evidence-based examination of whether a claimed revision addresses an existing finding against a specified successor **Specification Snapshot**, including affected dependencies and potential regressions where relevant. Author-supplied evidence may contribute but does not on its own constitute independent verification.
 
+**Correction Acceptance Matrix**:
+A revision-planning record linking proposed corrections to their adjudicated findings, applicable authority, expected outcomes and regression cases, including preservation of previously correct semantics. It supplies acceptance criteria for subsequent **Correction Verification**; agreement on the criteria is not evidence that a correction has been made or verified.
+
 **Revalidation Assessor**:
 A participant responsible for assessing a finding's applicability or verified resolution against an identified successor **Specification Snapshot**. Eligibility to provide independent assurance is determined by the applicable non-author and independence requirements.
 
@@ -1028,10 +1031,10 @@ A **Finding** that prevents a passing **Validation Result** under the applicable
 Assessment of a **Finding**'s applicability, evidential support, severity, resolution and remaining risk against applicable risk eligibility requirements.
 
 **Validation Blocking Matrix**:
-The explicit decision rules mapping finding and risk assessment inputs to condition-level outcomes under the applicable **Validation Policy**.
+The explicit ordered decision rules mapping finding and risk assessment inputs, including **Risk Acceptance Eligibility** and **Risk Acceptance Applicability** under the applicable authorized **Validation Policy**, to condition-level outcomes. The matrix consumes policy permissions rather than independently defining them; its risk-condition assessments are distinct from the aggregate **Validation Result**.
 
 **Risk Eligibility Record**:
-A traceable account of individual and cumulative risk assessments, applicable decision rules, acceptance determinations and resulting condition assessments.
+A traceable account of individual and cumulative risk assessments, applicable authorized policy and decision rules, separate **Risk Acceptance Eligibility** and **Risk Acceptance Applicability** assessments, acceptance determinations and resulting condition assessments.
 
 **Blocking Uncertainty**:
 **Material Uncertainty** that prevents establishing satisfaction of an applicable mandatory **Gate Condition**.
