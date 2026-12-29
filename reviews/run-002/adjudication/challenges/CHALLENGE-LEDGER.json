@@ -1,0 +1,107 @@
+{
+  "ledger_id": "CS-ADJ-002-CHALLENGE-LEDGER",
+  "adjudication_id": "CS-ADJ-002",
+  "a1_seal_commit": "3766a2c2896824761dd3349863aa5918b64846f2",
+  "a1_adjudication_register_blob": "a038adc468dea0266d9371f91cc94277dd8f9051",
+  "a1_predecessor_register_blob": "0fcdf3ebbc01caf128b1e594cbbca92bc77d9f81",
+  "sealed_utc": "2026-12-29T06:27:37Z",
+  "validation_gate_status": "Not evaluated",
+  "challengers": {
+    "TCR-01": {
+      "conversation_id": "f3c85a8f-e0c3-4a2f-93d1-476f340bfc8a",
+      "mandate": "Validation, Risk, Severity & Matrix",
+      "assigned_model": "Gemini Helium (High)",
+      "models_observed_in_log": {
+        "gemini-helium-high": 16
+      },
+      "start_utc": "2026-12-29T06:21:21Z",
+      "end_utc": "2026-12-29T06:23:50Z",
+      "tx_events": 70,
+      "tx_bytes": 1395079,
+      "tool_counts": {
+        "read_file": 51,
+        "send_message": 2
+      },
+      "unique_files_read": 28,
+      "web_queries": 0,
+      "bad_recipients": [],
+      "sibling_contact": false,
+      "other_tools": [],
+      "send_message_parts": 2,
+      "sealed_file": "reviews/run-002/adjudication/challenges/TCR-01-challenge.md",
+      "git_blob_sha": "b8a9e92b0412445b8cf08ffe0cd3d42de0dca0ff",
+      "sha256": "3b5c40d5c5b1848300adbdae4bc318c44483065dbc617bc986562e471f564680",
+      "bytes": 36044,
+      "lines": 225,
+      "telemetry_observed_tokens": {
+        "input_tokens": 393585,
+        "cache_read_tokens": 3484527,
+        "output_tokens": 29113
+      }
+    },
+    "TCR-02": {
+      "conversation_id": "71022702-8009-4347-bdf9-26d702bd11cf",
+      "mandate": "Independence, Protocol, Lifecycle & Authority",
+      "assigned_model": "Gemini Neon (High)",
+      "models_observed_in_log": {
+        "gemini-4-neon-high": 15
+      },
+      "start_utc": "2026-12-29T06:21:21Z",
+      "end_utc": "2026-12-29T06:27:21Z",
+      "tx_events": 66,
+      "tx_bytes": 1647465,
+      "tool_counts": {
+        "read_file": 48,
+        "send_message": 2
+      },
+      "unique_files_read": 32,
+      "web_queries": 0,
+      "bad_recipients": [],
+      "sibling_contact": false,
+      "other_tools": [],
+      "send_message_parts": 2,
+      "sealed_file": "reviews/run-002/adjudication/challenges/TCR-02-challenge.md",
+      "git_blob_sha": "b18dd4c3741261f70429a4ac2db21716cdd8e83a",
+      "sha256": "230cac670487d630a7e2dfe48d904583956f9a72fd1c811667563ac2bb2f0813",
+      "bytes": 38019,
+      "lines": 186,
+      "telemetry_observed_tokens": {
+        "input_tokens": 664325,
+        "cache_read_tokens": 3249822,
+        "output_tokens": 44994
+      }
+    },
+    "TCR-03": {
+      "conversation_id": "5abaa3ba-0754-4b98-89c5-24bf4ccf98ec",
+      "mandate": "Fidelity, Provenance, Evaluation, Portability, Formal & Correction Verification",
+      "assigned_model": "Gemini Helium (High)",
+      "models_observed_in_log": {
+        "gemini-helium-high": 14
+      },
+      "start_utc": "2026-12-29T06:21:21Z",
+      "end_utc": "2026-12-29T06:23:51Z",
+      "tx_events": 69,
+      "tx_bytes": 1503726,
+      "tool_counts": {
+        "read_file": 52,
+        "send_message": 2
+      },
+      "unique_files_read": 30,
+      "web_queries": 0,
+      "bad_recipients": [],
+      "sibling_contact": false,
+      "other_tools": [],
+      "send_message_parts": 2,
+      "sealed_file": "reviews/run-002/adjudication/challenges/TCR-03-challenge.md",
+      "git_blob_sha": "81b6f49f364bb390714e4fc2a860112319142b2e",
+      "sha256": "0f285fa80e13da3ad430d10be027c645086bc7905e289a60277adc7bdf24b3e3",
+      "bytes": 38478,
+      "lines": 151,
+      "telemetry_observed_tokens": {
+        "input_tokens": 438452,
+        "cache_read_tokens": 2935711,
+        "output_tokens": 33555
+      }
+    }
+  }
+}
