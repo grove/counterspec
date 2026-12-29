@@ -564,7 +564,10 @@ Evidence-based reconsideration of an earlier **Severity Assessment**.
 Substantive examination of a **Severity Assessment** or proposed change against applicable evidence, contextual consequences and authority. An independent Severity Challenge is performed by an eligible non-author assessor distinct from the proposer, with latitude to disagree. Reassessments from Unknown Severity to Medium or Low require substantive independent Severity Challenge.
 
 **Severity Downgrade Confirmation**:
-Explicit confirmation by an authorized human of an independently assessed **Consequential Severity Change** that lowers the assessed severity and relaxes applicable policy requirements. It is distinct from factual substantiation and **Risk Acceptance**.
+Explicit confirmation by an authorized human, after a substantive independent **Severity Challenge** supports the proposed assessment, of a consequential relaxing severity downgrade or a specially governed reassessment from **Uncontested Unknown Severity**. The Default Validation Policy requires confirmation for Unknown to Low, not for genuinely uncontested Unknown to Medium after supported independent challenge; under an Adapted Validation Policy the additional confirmation depends on whether the resulting category permits a disposition-only route without verified correction or valid Risk Acceptance. The ordinary safeguards for materially supported competing ratings and consequential relaxing downgrades remain applicable. Confirmation is distinct from factual substantiation and **Risk Acceptance**.
+
+**Effective Severity Treatment**:
+The applicable policy treatment of a **Severity Assessment**, considering supported earlier ratings, disputes and required independent challenges and human confirmations. A supported proposed reassessment awaiting required confirmation does not replace the prior effective treatment; its evidence, proposed rating and pending confirmation remain visible rather than implying that no evidence exists. Effective severity treatment is distinct from the aggregate **Validation Result**.
 
 **Severity Dispute**:
 An unresolved, reasoned disagreement concerning the contextual consequences of a **Finding** or its appropriate **Severity Assessment**.
@@ -573,7 +576,7 @@ An unresolved, reasoned disagreement concerning the contextual consequences of a
 Uncertainty or disagreement about **Severity** that materially affects the treatment required by the applicable **Validation Policy**.
 
 **Severity Assessment Record**:
-The auditable account of a **Severity Assessment** or **Severity Reassessment**, including evidence, rationale, authority, policy implications, challenge history and applicable confirmation.
+The auditable account of a **Severity Assessment** or **Severity Reassessment**, preserving the initial, proposed and established ratings, evidence and consequence rationale, applicable authority, policy implications and **Effective Severity Treatment**, challenge history, dissent, and required confirmation and its status.
 
 **Proposed Next Action**:
 A suggested investigation, clarification, human decision, specification revision, or formal analysis associated with a **Finding**, distinct from authorized action or **Finding Resolution**.
