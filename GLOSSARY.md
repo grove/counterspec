@@ -540,7 +540,13 @@ An identifiable account of a proposed or demonstrated **Counterexample**, preser
 A qualitative characterization of **Evidential Support**: unassessed, insufficient, substantiated, or refuted, with a supporting rationale. **Evidence Conflicts** and **Reasoned Dissent** remain independently visible; insufficient support does not imply refutation.
 
 **Severity Assessment**:
-A contextually justified assessment of **Severity** assuming the alleged defect claim is valid, expressed as critical, high, medium, low, or unknown. Severity is not a measure of evidential confidence.
+A contextually justified assessment of **Severity** assuming the alleged defect claim is valid, expressed as Critical, High, Medium, Low, or the non-ordinal state **Unknown Severity**. Severity is not a measure of evidential confidence.
+
+**Unknown Severity**:
+An unestablished assessment of the consequence magnitude of a **Finding**, assuming its claim is valid. It is a non-ordinal state, not a severity magnitude above Critical or below Low, and is distinct from an **Unknown** specification item.
+
+**Uncontested Unknown Severity**:
+**Unknown Severity** for which no materially supported competing severity assessment or unresolved credible **Severity Dispute** across a policy-relevant threshold is being bypassed. Unsupported allegations alone do not establish such a dispute; relabelling a supported assessment Unknown does not erase its history or applicable severity governance.
 
 **Adjudicated Severity Assessment**:
 A **Severity Assessment** established through evidence-based adjudication under applicable authority and independence requirements.
@@ -555,7 +561,7 @@ A revision of a **Severity Assessment** that materially affects applicable block
 Evidence-based reconsideration of an earlier **Severity Assessment**.
 
 **Severity Challenge**:
-Substantive examination of a **Severity Assessment** or proposed change against applicable evidence, contextual consequences and authority.
+Substantive examination of a **Severity Assessment** or proposed change against applicable evidence, contextual consequences and authority. An independent Severity Challenge is performed by an eligible non-author assessor distinct from the proposer, with latitude to disagree. Reassessments from Unknown Severity to Medium or Low require substantive independent Severity Challenge.
 
 **Severity Downgrade Confirmation**:
 Explicit confirmation by an authorized human of an independently assessed **Consequential Severity Change** that lowers the assessed severity and relaxes applicable policy requirements. It is distinct from factual substantiation and **Risk Acceptance**.
