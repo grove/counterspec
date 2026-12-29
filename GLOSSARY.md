@@ -191,7 +191,7 @@ A determination made by a human with the relevant **Authority** over intent, pol
 An **Authorized Decision** accepting specified residual risk or uncertainty within applicable policy and the decision-maker's **Authority**, preserving the finding, evidence, severity, rationale and residual uncertainty. It is distinct from **Proceed Authorization**. It does not transform an unverified **Assumption** or **Hypothesis** into an established fact, establish correction, or automatically pass a validation gate.
 
 **Risk Acceptance Eligibility**:
-Whether the applicable **Validation Policy** permits acceptance of an identified residual risk under its established severity, conditions and applicable constraints.
+Whether the applicable authorized **Validation Policy** explicitly permits acceptance of an identified residual risk under its established severity, scope, conditions and applicable constraints. Eligibility is established by the applicable policy rule, not inferred from policy silence or a human's willingness to accept risk. It is distinct from the actual **Risk Acceptance** decision and **Risk Acceptance Applicability**.
 
 **Risk Acceptance Applicability**:
 Established validity of a **Risk Acceptance** for the current snapshot, **Assurance Context**, policy, authority, conditions and residual risk.
@@ -1046,7 +1046,7 @@ Risk or material uncertainty remaining after examination, adjudication, correcti
 An assessment of individual, cumulative and interacting **Residual Risks**, including their applicability, materiality, consequences, permitted acceptance, mitigations, conditions and reassessment triggers.
 
 **Default Validation Policy**:
-CounterSpec's conservative baseline **Validation Policy** for independent adversarial review, requiring sufficient coverage, adjudication and risk-sensitive treatment of findings and uncertainty. Explicitly authorized, versioned policies may adapt the baseline without waiving foundational integrity requirements.
+CounterSpec's predefined, directly usable conservative baseline **Validation Policy** for independent adversarial review, requiring sufficient coverage, adjudication and risk-sensitive treatment of findings and uncertainty. For applicable, substantiated, unaddressed defects, the default prohibits **Risk Acceptance** of Critical and High residual risk, permits consideration of Medium and Low residual risk subject to applicable conditions and constraints, and does not establish eligibility from Unknown severity alone. Its identified version must be explicitly authorized and bound to the **Assurance Context** before review; selecting the baseline is not itself authorization, Risk Acceptance or validation. Explicitly authorized, versioned **Adapted Validation Policies** may adapt the baseline without waiving foundational integrity requirements.
 
 **Adapted Validation Policy**:
 An explicitly authorized, versioned **Validation Policy** that modifies default acceptance criteria for a justified **Assurance Context** while preserving foundational integrity.
