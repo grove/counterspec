@@ -21,7 +21,7 @@ python3 -m envcheck <env_file> --schema <schema_file> [--json] [--strict]
 - Ignore blank lines (empty after trimming whitespace) and comment lines starting with `#` after optional leading whitespace.
 - Split each entry on the first `=` into `KEY` and `VALUE` (values may contain `=`).
 - Trim leading and trailing whitespace around `KEY`; keys must be non-empty.
-- Trim leading and trailing whitespace around unquoted values. If a value starts with `'` or `"`, it must end with the matching quote with no trailing non-whitespace characters, and the outer quotes are stripped; otherwise report a malformed-line error (exit `1`).
+- Trim leading and trailing whitespace around the raw `VALUE` first. If the trimmed value starts with `'` or `"`, it must be at least 2 characters long and end with the matching quote (with outer quotes stripped); otherwise report a malformed-line error (exit `1`).
 - Keep values literal (no escape-sequence unescaping and no inline `#` comment stripping).
 
 ## Validation rules
@@ -54,7 +54,7 @@ python3 -m envcheck <env_file> --schema <schema_file> [--json] [--strict]
 
 1. **Valid file:** Schema has `APP_NAME=demo` and `DEBUG=`. `.env` has `APP_NAME=billing`. Running `python3 -m envcheck .env --schema .env.example` prints `OK` to `stdout` (`stderr` empty) and exits `0`.
 2. **Missing required key:** Schema has `APP_NAME=demo` and `API_KEY=changeme`. `.env` has only `APP_NAME=billing`. Running `python3 -m envcheck .env --schema .env.example` reports `API_KEY` as missing on `stderr` (`stdout` empty) and exits `1`.
-3. **JSON redaction:** Schema has `APP_NAME=demo` and `API_KEY=changeme`. `.env` has `APP_NAME=billing` and `API_KEY=supersecret123` (or lowercase `api_key=supersecret123`). Running `python3 -m envcheck .env --schema .env.example --json` exits `0` and prints JSON to `stdout` with `"APP_NAME": "billing"` and the key's value replaced with `"[REDACTED]"`.
+3. **JSON redaction:** Schema has `APP_NAME=demo`, `API_KEY=changeme`, and `db_password=changeme`. `.env` has `APP_NAME=billing`, `API_KEY=supersecret123`, and `db_password=s3cr3t`. Running `python3 -m envcheck .env --schema .env.example --json` exits `0` and prints JSON to `stdout` with `"APP_NAME": "billing"`, `"API_KEY": "[REDACTED]"`, and `"db_password": "[REDACTED]"`.
 4. **Unknown keys and `--strict`:** Schema has `APP_NAME=demo`. `.env` has `APP_NAME=billing` and `EXTRA=1` (or `EXTRA=`). Without `--strict`, exits `0`; with `--strict`, reports `EXTRA` as unknown and exits `1`.
 5. **Empty required value:** Schema has `API_KEY=changeme`. `.env` has `API_KEY=` or `API_KEY=""`. Running `envcheck` treats `API_KEY` as missing and exits `1`.
 6. **Quoted value and `=` in value:** Schema has `DATABASE_URL=example`. `.env` has `DATABASE_URL="postgres://u:p@h/db?sslmode=require"`. Running with `--json` exits `0` and outputs `"DATABASE_URL": "postgres://u:p@h/db?sslmode=require"`.
